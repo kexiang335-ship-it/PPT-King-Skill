@@ -1,0 +1,17 @@
+{
+  "signature": {
+    "primary_component": "rect",
+    "component_family": [
+      "rect",
+      "image"
+    ],
+    "component_count": 12,
+    "grouped": false,
+    "symmetry": "none",
+    "dominant_effect": "fade",
+    "text_orientation": "horizontal",
+    "background": "photo_darkened",
+    "transition": "fade",
+    "motion_driver": "per_element_entrance"
+  }
+}

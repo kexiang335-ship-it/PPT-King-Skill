@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-11-26",
+  "root": "D:/PPT-Order-Studio/library/effects",
+  "techniques": [
+    {
+      "id": "E01", "folder": "E01-圆盘四等分旋转", "name": "圆盘四等分旋转",
+      "status": "done", "difficulty": 2, "pages": 8,
+      "engine": "editor_sdk",
+      "effect": "rotation", "transition": "morph",
+      "primary_component": "donut", "symmetry": "4fold_radial",
+      "scene": ["四段式目录", "四个并列卖点", "四季度"],
+      "keywords": ["圆盘", "圆环", "四等分", "旋转", "平滑切换", "PART", "目录页", "morph"],
+      "verified": { "entry_effect": 3954, "render_checked": true }
+    },
+    { "id": "E02", "folder": null, "name": "元素依次飞入", "status": "planned", "difficulty": 1, "effect": "entrance_stagger", "keywords": ["依次入场", "逐个飞入", "stagger", "入场动画"] },
+    { "id": "E03", "folder": null, "name": "放大镜聚焦", "status": "planned", "difficulty": 3, "effect": "zoom_focus", "keywords": ["放大镜", "局部放大", "聚焦", "细节展示"] },
+    { "id": "E04", "folder": null, "name": "毛玻璃虚化卡片", "status": "planned", "difficulty": 3, "effect": "frosted_glass", "keywords": ["毛玻璃", "虚化", "高斯模糊", "玻璃卡片", "磨砂"] },
+    { "id": "E05", "folder": null, "name": "滚动数字", "status": "planned", "difficulty": 2, "effect": "number_roll", "keywords": ["数字跳动", "滚动数字", "数据增长", "计数器"] },
+    { "id": "E06", "folder": null, "name": "图片分割九宫格", "status": "planned", "difficulty": 2, "effect": "grid_reveal", "keywords": ["九宫格", "图片分割", "拼图", "网格"] },
+    { "id": "E07", "folder": null, "name": "饼图分段旋转", "status": "planned", "difficulty": 2, "effect": "pie_sweep", "keywords": ["饼图", "扇形", "占比", "数据环"] },
+    { "id": "E08", "folder": null, "name": "打字机文字", "status": "planned", "difficulty": 2, "effect": "typewriter", "keywords": ["打字机", "逐字出现", "typewriter", "打字效果"] },
+    { "id": "E09", "folder": null, "name": "平滑形状变形", "status": "planned", "difficulty": 3, "effect": "shape_morph", "keywords": ["变形", "shape morph", "矩形变圆", "平滑过渡"] },
+    { "id": "E10", "folder": null, "name": "3D 翻转卡片", "status": "planned", "difficulty": 3, "effect": "flip_3d", "keywords": ["3D翻转", "翻卡片", "翻转", "三维"] },
+    { "id": "E11", "folder": null, "name": "粒子散开聚拢", "status": "planned", "difficulty": 4, "effect": "particle", "keywords": ["粒子", "散开", "聚拢", "碎片"] },
+    { "id": "E12", "folder": null, "name": "高光扫过", "status": "planned", "difficulty": 3, "effect": "light_sweep", "keywords": ["扫光", "高光", "光效", "金属质感"] },
+    { "id": "E13", "folder": null, "name": "地图路径生长", "status": "planned", "difficulty": 4, "effect": "path_grow", "keywords": ["地图", "路径", "路线生长", "轨迹"] },
+    { "id": "E14", "folder": null, "name": "时间轴滚动", "status": "planned", "difficulty": 2, "effect": "timeline_scroll", "keywords": ["时间轴", "历程", "发展史", "滚动"] },
+    { "id": "E15", "folder": null, "name": "图文左右推拉", "status": "planned", "difficulty": 2, "effect": "push_transition", "keywords": ["推拉", "左右切换", "位移", "并列对比"] },
+    { "id": "E16", "folder": null, "name": "蒙版镂空透视", "status": "planned", "difficulty": 4, "effect": "knockout_mask", "keywords": ["镂空", "挖空", "文字透图", "蒙版文字"] },
+    { "id": "E17", "folder": null, "name": "折页展开", "status": "planned", "difficulty": 3, "effect": "fold_unfold", "keywords": ["折页", "展开", "折叠", "翻页"] },
+    { "id": "E18", "folder": null, "name": "立方体轮播", "status": "planned", "difficulty": 4, "effect": "cube_rotate", "keywords": ["立方体", "轮播", "四面", "立体旋转"] },
+    { "id": "E19", "folder": null, "name": "人物抠像穿插", "status": "planned", "difficulty": 4, "effect": "cutout_layer", "keywords": ["抠像", "人物", "穿插", "前后景"] },
+    { "id": "E20", "folder": null, "name": "图表逐条生长", "status": "planned", "difficulty": 2, "effect": "chart_grow", "keywords": ["柱状图生长", "图表动画", "逐条", "数据可视化"] }
+  ]
+}

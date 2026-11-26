@@ -1,0 +1,35 @@
+{
+  "id": "E01",
+  "signature": {
+    "primary_component": "donut",
+    "component_family": ["donut", "photo", "textbox", "line"],
+    "component_count": 7,
+    "grouped": true,
+    "symmetry": "4fold_radial",
+    "dominant_effect": "rotation",
+    "text_orientation": "radial",
+    "background": "photo_darkened",
+    "transition": "morph",
+    "motion_driver": "group_rotation_increment"
+  },
+  "weight": {
+    "primary_component": 0.22,
+    "symmetry": 0.18,
+    "dominant_effect": 0.18,
+    "motion_driver": 0.18,
+    "transition": 0.08,
+    "grouped": 0.05,
+    "component_count": 0.05,
+    "text_orientation": 0.03,
+    "background": 0.03
+  },
+  "discriminators": [
+    "环带（内部镂空）占画面近满高",
+    "两条正交对角线把环带切成 4 段",
+    "四段文字各自旋转 0/90/180/270 贴附环带中线",
+    "整套元素打成一个 group，逐页 group 旋转 +90"
+  ],
+  "confusable_with": [
+    { "id": "E07", "why": "饼图分段旋转", "how_to_tell": "饼图是实心扇形且数据驱动，无环带镂空与径向文字" }
+  ]
+}

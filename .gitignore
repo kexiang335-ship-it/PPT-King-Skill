@@ -1,0 +1,28 @@
+# 系统与编辑器产生的临时文件
+~$*.pptx
+~$*.docx
+~$*.xlsx
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 反推的临时工作区（每次任务产物不入库）
+reverse/_work/
+reverse/*/raw/
+reverse/*/*.png
+
+# 项目产出（体积大，且多为客户件）
+projects/
+input/raw/
+logs/
+
+# 本地覆盖配置
+*.local.json
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

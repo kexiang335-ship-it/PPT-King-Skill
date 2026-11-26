@@ -1,0 +1,58 @@
+{
+  "id": "E01",
+  "name": "圆盘四等分旋转",
+  "name_en": "Quad-Disc Morph Rotation",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7602194972120485146",
+    "duration_s": 98.6,
+    "author_tool": "WPS",
+    "replicated_at": "2026-11-26"
+  },
+  "canvas": { "w": 960, "h": 540, "ratio": "16:9", "unit": "px@96dpi" },
+  "geometry": {
+    "mask": { "shape": "rect", "x": 0, "y": 0, "w": 960, "h": 540, "color": "0B1118", "alpha": 40 },
+    "disc": {
+      "shape": "donut", "x": 10, "y": 12, "w": 520, "h": 520,
+      "center": [270, 272], "inner_ratio": 0.615, "adj0": 0.195,
+      "fill": { "color": "FFFFFF", "alpha": 12 },
+      "border": { "color": "FFFFFF", "width_pt": 0.9 }
+    },
+    "dividers": {
+      "type": "line", "count": 2, "layout": "diagonal_cross_45",
+      "endpoints": [[86.2, 88.2, 453.8, 455.8], [453.8, 88.2, 86.2, 455.8]],
+      "color": "FFFFFF", "width_pt": 0.9
+    }
+  },
+  "shadow": {
+    "target": "disc", "angle_deg": 45, "blur_radius_pt": 46,
+    "distance_pt": 30, "alpha": 28, "color": "000000"
+  },
+  "text": {
+    "labels": {
+      "content": "PART 01..04", "font": "Arial Black", "size_pt": 20, "color": "FFFFFF",
+      "anchor": "ring_midline", "rotation_deg": [0, 90, 180, 270],
+      "positions": [[215, 65], [410, 260], [215, 455], [20, 260]]
+    },
+    "title": { "font": "Arial Black", "size_pt": 36, "color": "FFFFFF", "x": 556, "y": 318, "w": 380, "h": 56 },
+    "body": { "font": "Arial", "size_pt": 12, "color": "E8ECEF", "x": 556, "y": 392, "w": 380, "h": 130, "line_spacing": 1.55, "space_after_pt": 5 }
+  },
+  "grouping": { "member_count": 7, "members": ["disc", "divider1", "divider2", "label1", "label2", "label3", "label4"] },
+  "animation": {
+    "page_count": 8,
+    "group_rotation_deg": [0, 90, 180, 270, 360, 450, 540, 630],
+    "note": "必须写单调递增值，禁止归一化为 0/90/180/270，否则 4→5 页反向回转 270 度"
+  },
+  "transition": {
+    "type": "morph", "match": "byObject", "duration_ms": 1200,
+    "ooxml": "mc:AlternateContent/p159:morph",
+    "verified_entry_effect": 3954
+  },
+  "assets": {
+    "background": "Windows 系统壁纸 C:/Windows/Web/Wallpaper/ThemeC/img28-31.jpg",
+    "generated": false,
+    "note": "背景为实拍摄影素材，非 AI 生图"
+  }
+}

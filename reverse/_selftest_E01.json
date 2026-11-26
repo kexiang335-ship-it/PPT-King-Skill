@@ -1,0 +1,19 @@
+{
+  "signature": {
+    "primary_component": "donut",
+    "component_family": [
+      "donut",
+      "photo",
+      "textbox",
+      "line"
+    ],
+    "component_count": 7,
+    "grouped": true,
+    "symmetry": "4fold_radial",
+    "dominant_effect": "rotation",
+    "text_orientation": "radial",
+    "background": "photo_darkened",
+    "transition": "morph",
+    "motion_driver": "group_rotation_increment"
+  }
+}

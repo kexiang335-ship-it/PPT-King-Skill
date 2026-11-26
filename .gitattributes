@@ -1,0 +1,12 @@
+# 统一换行，避免跨平台 diff 噪声
+* text=auto eol=lf
+
+# 二进制资产不要当文本处理
+*.pptx binary
+*.docx binary
+*.xlsx binary
+*.pdf binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
