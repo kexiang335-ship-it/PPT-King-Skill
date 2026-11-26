@@ -24,3 +24,15 @@
 ## 待学（88 个）
 
 按 plan.json 的 day1–day10 分批，定时任务每天 21:00 学一批。
+
+## 同步状态（2026-11-27）
+
+- **GitHub**：私有仓库 `kexiang335-ship-it/PPT-King-Skill`，main 分支
+  - commit `ddf2675` — 首次推送（README/docs/agents/INDEX + E02–E08）
+  - commit `0419f9e` — E09–E11 + INDEX + learning 更新（160 文件，REST Git Data API）
+  - commit `b6543fd` — 11 卡三维度复刻手册
+  - 推送方式：`D:/temp/pptlearn/gh_push.py`（全量）/ `gh_push_delta.py`（增量，只传变化文件）
+- **IMA**：知识库 `PPT接单`（`ima_kb_mcb1aaxH`）→ 文件夹 `PPTKING`（`folder_7531712766569532`）
+  - 已写入并验证：`PPTKING-效果库-11卡完整复刻手册.md`（22590 字节，含 11 卡的复刻过程/问题解决/工具步骤）
+- **定时任务**：`PPT效果库·每日学10个教程`，ID `e5b6e3fe-288b-4a2f-9f0a-d5517d0eb0dc`，每天 21:00，ACTIVE
+- **待补**：E06 旋转切换需 PowerPoint UI 手动加；E11 完整 9 页模板待扩展
