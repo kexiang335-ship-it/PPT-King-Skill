@@ -1,0 +1,75 @@
+{
+  "id": "E08",
+  "name": "圆环四段弧目录",
+  "name_en": "four_arc_ring_menu",
+  "source": {
+    "url": "https://www.douyin.com/video/7692728200643857714",
+    "author": "@早晨PPT教学",
+    "duration_s": 95,
+    "likes": 39600,
+    "theme": "山湖 · 目录"
+  },
+  "canvas": { "w": 960, "h": 540, "unit": "pt" },
+  "assets": { "bg": "assets/bg3.jpg" },
+  "rings": [
+    { "cx": 100, "cy": 252, "size": 150, "num": "01", "label": "坚守初心" },
+    { "cx": 320, "cy": 252, "size": 136, "num": "02", "label": "攻坚克难" },
+    { "cx": 540, "cy": 252, "size": 122, "num": "03", "label": "实干笃行" },
+    { "cx": 760, "cy": 252, "size": 108, "num": "04", "label": "矢志超越" }
+  ],
+  "arc": {
+    "segments": 4,
+    "gap_deg": 9,
+    "angle_formula": "(k*90 + gap/2, (k+1)*90 - gap/2)",
+    "ratio_in": 0.72,
+    "samples_per_arc": 26,
+    "geometry": "a:custGeom 自由多边形（build_freeform），可在 PPT 编辑顶点",
+    "gap_rule": "5°–15°。小于 5° 看不出断口，大于 15° 变成四个独立逗号"
+  },
+  "shadow": { "blur_pt": 60, "dist_pt": 0, "alpha_pct": 20, "dir": 2700000, "type": "居中柔光" },
+  "title_bar": { "x": 0, "y": 0, "w": 960, "h": 78, "color": "000000", "alpha_pct": 70 },
+  "title": { "x": 0, "y": 16, "w": 960, "h": 48, "text": "目  录", "size_pt": 32, "font": "Microsoft YaHei", "bold": true },
+  "numbers": { "size_pt": 30, "font": "Arial", "color": "FFFFFF", "position": "环心" },
+  "labels": { "size_pt": 11, "font": "Microsoft YaHei", "y": 336, "color": "FFFFFF" },
+  "pages": {
+    "count": 3,
+    "p1": "正常：4 环 + 数字 + 标签",
+    "p2": "去数字标签，环放大 1.15x，逐环旋转 30°+i*15°",
+    "p3": "环放大 1.30x，逐环旋转 60°+i*15°，成风车"
+  },
+  "motion": {
+    "type": "morph",
+    "option": "byObject",
+    "duration_ms": 1500,
+    "applies_to": [1, 2, 3]
+  },
+  "capability_gap": {
+    "missing": "COM ShapesSubtract 对 DONUT（自带孔预设形状）剪除不稳定，且多选 Select(0) 累加不可靠",
+    "workaround": "build_freeform 画 4 段 a:custGeom 扇环，原生可编辑，等价效果",
+    "cross_page_issue": "深拷贝 shape 不复制 relationship，图片会变白；需对每个 a:blip 用 relate_to(target, RT.IMAGE) 重绑 rId"
+  },
+  "verified": {
+    "entry_effect": 3954,
+    "entry_effect_name": "ppEffectMorphByObject",
+    "duration_s": 1.5,
+    "slides_checked": 3,
+    "tool": "COM SlideShowTransition.EntryEffect"
+  },
+  "selfcheck": {
+    "ring_count": { "ref": 4, "tolerance": 0 },
+    "arcs_per_ring": { "ref": 4, "tolerance": 0 },
+    "gap_deg": { "ref": 9, "min": 5, "max": 15 },
+    "ratio_in": { "ref": 0.72, "tolerance": 0.05 },
+    "shadow_blur_pt": { "ref": 60, "tolerance": 0 },
+    "shadow_alpha_pct": { "ref": 20, "tolerance": 5 },
+    "morph_entry_effect": { "ref": 3954, "tolerance": 0 }
+  },
+  "pitfalls": [
+    "COM 剪除 DONUT 不稳定（剪不开或残留黑线），改用 freeform 画扇环",
+    "R['x'] 是环右边界不是中心，环心 = x - size/2，坐标搞错十字就不重叠",
+    "4 段弧的 gap 要均分：每段 (k*90+gap/2, (k+1)*90-gap/2)",
+    "跨页深拷贝 shape 必须重绑图片 r:embed 关系，否则背景变白、报『无法更改此图片』",
+    "放大弧段要以环心为不动点改 a:off/a:ext，否则环会漂移出画面",
+    "60pt 模糊 × 4 段弧叠加会很重，alpha 保持 20% 不要再高"
+  ]
+}

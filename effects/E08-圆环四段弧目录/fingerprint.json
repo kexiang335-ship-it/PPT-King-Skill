@@ -1,0 +1,45 @@
+{
+  "id": "E08",
+  "signature": {
+    "primary_component": "freeform",
+    "component_family": ["freeform", "textbox", "picture", "rect"],
+    "component_count": 27,
+    "grouped": false,
+    "symmetry": "4fold_radial",
+    "dominant_effect": "segmented_ring",
+    "text_orientation": "horizontal",
+    "background": "photo_landscape",
+    "transition": "morph",
+    "motion_driver": "rotation_scale"
+  },
+  "weight": {
+    "primary_component": 0.18,
+    "symmetry": 0.16,
+    "dominant_effect": 0.24,
+    "motion_driver": 0.18,
+    "transition": 0.10,
+    "grouped": 0.02,
+    "component_count": 0.04,
+    "text_orientation": 0.03,
+    "background": 0.05
+  },
+  "discriminators": [
+    "4 个大小递减的圆环，每个切成 4 段弧、断口在上下左右正方向",
+    "每段弧带 60pt 居中柔光阴影（dist=0），形成悬浮感",
+    "环心是大号两位数字，环下是中文标签",
+    "顶部黑色半透明横条承标题『目录』",
+    "后两页环体放大旋转成风车，靠平滑切换串联"
+  ],
+  "confusable_with": [
+    {
+      "id": "E01",
+      "why": "都是圆环 + 平滑切换 + 旋转",
+      "how_to_tell": "E01 是单个实心圆盘四等分自转、无断口、无数字标签；E08 是 4 个大小递减的空心四段弧环，环心有数字、环下有中文标签，且有顶部黑条"
+    },
+    {
+      "id": "E03",
+      "why": "都是 4 重对称 + 居中排布",
+      "how_to_tell": "E03 是白色卡片上的 4 个泪滴镂空、无切换动画；E08 是 4 个独立圆环、有平滑切换和风车旋转"
+    }
+  ]
+}

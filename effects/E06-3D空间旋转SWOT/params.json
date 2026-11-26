@@ -1,0 +1,70 @@
+{
+  "id": "E06",
+  "name": "3D空间旋转SWOT",
+  "name_en": "swot_letter_cutout_rotate",
+  "source": {
+    "url": "https://www.douyin.com/video/7604856054442151211",
+    "author": "@早晨PPT",
+    "duration_s": 102.9,
+    "likes": 7976,
+    "theme": "森林 · SWOT"
+  },
+  "canvas": { "w": 960, "h": 540, "unit": "pt" },
+  "assets": { "bg": "assets/bg3.jpg" },
+  "rect": {
+    "x": 188, "y": 60, "w": 584, "h": 420,
+    "corner_ratio": 0.18,
+    "fill": "FFFFFF",
+    "alpha_pct": 70,
+    "line": "none",
+    "note": "教程说透明度 30% = 不透明度 70%"
+  },
+  "letters": {
+    "items": ["S", "W", "O", "T"],
+    "font": "Arial Black",
+    "size_pt": 260,
+    "color": "1A1A1A",
+    "align": "center+middle",
+    "box": "与矩形同宽高，确保重叠"
+  },
+  "copy": {
+    "titles": ["Strengths", "Weaknesses", "Opportunities", "Threats"],
+    "subs": ["优势", "劣势", "机会", "威胁"],
+    "x": 58, "title_y": 118, "title_size_pt": 22,
+    "sub_y": 168, "sub_size_pt": 12,
+    "body_y": 198, "body_size_pt": 10,
+    "page_y": 480, "page_size_pt": 9
+  },
+  "boolean_cut": {
+    "channel": "COM CommandBars.ExecuteMso(\"ShapesSubtract\")",
+    "rounds": 4,
+    "shape_count": "7 -> 6 per slide"
+  },
+  "transition": {
+    "target": "旋转（Spin/Rotate）",
+    "not": "立方体（Cube）",
+    "status": "未注入成功",
+    "attempts": [
+      "XML mc:AlternateContent > p:transition > p14:{orbit,spin,cube,galaxy,switch,flip,conveyor,lightSpeed,spiralIn,spiralOut,panLeft,pushLeft} —— COM 回读 EntryEffect=0 或文件损坏",
+      "COM SlideShowTransition.EntryEffect=50 —— Invalid enumeration value",
+      "结论：本机 PowerPoint 3D 切换未暴露为可写枚举值，需在 UI 手动加"
+    ]
+  },
+  "verified": {
+    "cut": "4/4 页字母镂空透出背景",
+    "transition": "未验证（需手动）"
+  },
+  "selfcheck": {
+    "slide_count": { "ref": 4, "tolerance": 0 },
+    "corner_ratio": { "ref": 0.18, "tolerance": 0.05 },
+    "rect_alpha_pct": { "ref": 70, "tolerance": 5 },
+    "letter_size_pt": { "ref": 260, "tolerance": 20 },
+    "cutout": { "ref": "透出背景", "must": true }
+  },
+  "pitfalls": [
+    "切换『旋转』COM 无法注入，必须在 PowerPoint UI 手动加",
+    "ShowWithAnimation 不是 PowerPoint COM 的有效属性",
+    "字母文本框必须居中且宽高等于矩形，否则剪除时两者不重叠",
+    "教程说『合并形状可选组合也可选剪除』——两者视觉等价，但剪除更干净"
+  ]
+}

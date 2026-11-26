@@ -1,0 +1,44 @@
+{
+  "id": "E06",
+  "signature": {
+    "primary_component": "roundRect",
+    "component_family": ["roundRect", "textbox", "picture"],
+    "component_count": 7,
+    "grouped": false,
+    "symmetry": "none",
+    "dominant_effect": "letter_cutout",
+    "text_orientation": "horizontal",
+    "background": "photo_landscape",
+    "transition": "spin_rotate",
+    "motion_driver": "page_rotate"
+  },
+  "weight": {
+    "primary_component": 0.18,
+    "symmetry": 0.04,
+    "dominant_effect": 0.28,
+    "motion_driver": 0.20,
+    "transition": 0.16,
+    "grouped": 0.04,
+    "component_count": 0.04,
+    "text_orientation": 0.03,
+    "background": 0.03
+  },
+  "discriminators": [
+    "满幅背景图上叠一个半透明白色圆角矩形（透明度 30%）",
+    "矩形上剪掉一个巨大字母（S/W/O/T），透出背景",
+    "左侧一组小字（标题+副标+正文+页码），4 页对应 SWOT 四组",
+    "4 页之间用「旋转」切换做 3D 翻转（不是立方体）"
+  ],
+  "confusable_with": [
+    {
+      "id": "E02",
+      "why": "都是文字剪除透出背景",
+      "how_to_tell": "E02 是满幅黑幕把整行字剪成镂空、靠平滑切换位移；E06 是单个圆角矩形剪掉一个字母、靠旋转切换翻页"
+    },
+    {
+      "id": "E03",
+      "why": "都用剪除把背景露出来",
+      "how_to_tell": "E03 是白色卡片上的 4 个泪滴镂空、静态无切换；E06 是矩形上的字母镂空、多页旋转切换"
+    }
+  ]
+}

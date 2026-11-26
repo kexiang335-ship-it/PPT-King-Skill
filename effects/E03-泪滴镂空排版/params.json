@@ -1,0 +1,83 @@
+{
+  "id": "E03",
+  "name": "泪滴镂空创意排版",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "author": "感觉鹿PPT",
+    "url": "https://www.douyin.com/video/7696323860635146467",
+    "duration_s": 45.7,
+    "digg": 331939,
+    "replicated_at": "2026-11-26"
+  },
+  "canvas": { "w": 960, "h": 540, "ratio": "16:9", "unit": "pt" },
+  "geometry": {
+    "card": { "x": 40, "y": 40, "w": 880, "h": 460, "fill": "FFFFFF", "fill_alpha_pct": 85, "line": false },
+    "card_coverage_pct": 81,
+    "holes": [
+      { "role": "left-top",  "x": 452, "y": 130, "w": 152, "h": 152, "rotation": 90 },
+      { "role": "right-top", "x": 626, "y": 128, "w": 132, "h": 132, "rotation": 180 },
+      { "role": "left-bot",  "x": 448, "y": 300, "w": 132, "h": 132, "rotation": 0 },
+      { "role": "right-bot", "x": 612, "y": 296, "w": 176, "h": 176, "rotation": 270 }
+    ],
+    "hole_shape": "teardrop",
+    "hole_size_ratio_max_min": 1.33,
+    "boolean_op": "Subtract",
+    "boolean_objects": "1 底板 + 4 泪滴，一次剪除"
+  },
+  "shadow": {
+    "card": {
+      "type": "outer",
+      "blur_pt": 10,
+      "dist_pt": 7,
+      "dir_deg": 45,
+      "alpha_pct": 42,
+      "impl": "手写 a:effectLst/a:outerShdw（python-pptx 无阴影 API）"
+    }
+  },
+  "text": {
+    "eyebrow": { "text": "Design Skills", "x": 88, "y": 150, "size_pt": 12, "font": "Arial", "color": "3C3C3C" },
+    "title":   { "text": "Gold Shore", "x": 86, "y": 180, "size_pt": 40, "font": "Georgia", "color": "1E4834" },
+    "body":    { "x": 88, "y": 258, "size_pt": 9, "font": "Arial", "color": "464646", "line_spacing": 1.5 },
+    "footer":  { "text": "PRESENTER  2026.11.26", "x": 88, "y": 448, "size_pt": 8, "font": "Arial", "color": "6E6E6E" }
+  },
+  "animation": {
+    "target": "BG_IMAGE",
+    "anim_type": "SCALE",
+    "anim_type_value": 3,
+    "duration_ms": 10000,
+    "scale_to_pct": 118,
+    "trigger": "with_previous",
+    "impl": "editor_sdk 生成 → tune_anim.py 改 XML（编辑器不支持时长/自动播放）",
+    "xml_patches": [
+      "nodeType clickPar -> withGroup, delay indefinite -> 0",
+      "nodeType clickEffect -> withEffect",
+      "p:cTn dur 2000 -> 10000",
+      "p:by 150000 -> 118000"
+    ]
+  },
+  "transition": {
+    "type": "none",
+    "note": "单页，靠对象动画而非页间切换"
+  },
+  "assets": {
+    "background": "bg1.jpg（16:9 风景照，森林/山水最佳）",
+    "generated": false
+  },
+  "selfcheck": {
+    "card_coverage_range": [0.78, 0.84],
+    "card_alpha_range": [82, 88],
+    "hole_count": 4,
+    "hole_size_ratio_min": 1.3,
+    "shadow_blur_pt_range": [8, 12],
+    "anim_duration_ms_range": [9500, 10500],
+    "scale_to_pct_range": [115, 120]
+  },
+  "pitfalls": [
+    "teardrop 默认尖端朝右上，四瓣必须按位置设 rotation 90/180/0/270",
+    "视频里的『透明度15』= 不透明度 85%，本引擎 fill_alpha 指不透明度",
+    "python-pptx 没有阴影 API，必须手写 effectLst",
+    "editor_sdk 的动画固定 2000ms / 150%，慢动画必须事后改 XML"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "E04",
+  "name": "抽拉错位动画",
+  "name_en": "drawer_stagger",
+  "source": {
+    "url": "https://www.douyin.com/video/7611922616660513167",
+    "author": "@感觉鹿PPT",
+    "duration_s": 80.9,
+    "likes": 51400,
+    "theme": "灰调山湖 · Annual Plan / Prepare"
+  },
+  "canvas": { "w": 960, "h": 540, "unit": "pt" },
+  "assets": {
+    "bg": "assets/bg2.jpg",
+    "fit": "stretch_to_canvas"
+  },
+  "background_dim": { "type": "rect_black_alpha", "alpha_pct": 62 },
+  "strip": {
+    "x": 122,
+    "y": 0,
+    "w": 129,
+    "h": 540,
+    "fill": "FFFFFF",
+    "alpha_pct": 38,
+    "note": "教程用「形状填充 → 幻灯片背景填充 → 白色透明度 40」；editor_sdk 无该填充，用白 38 等效"
+  },
+  "strip_shadow": {
+    "x_offset": -24,
+    "w": 24,
+    "gradient": [
+      { "pos": 0, "color": "000000", "alpha_pct": 0 },
+      { "pos": 100, "color": "000000", "alpha_pct": 42 }
+    ],
+    "angle_deg": 0,
+    "note": "教程用「椭圆填黑 + 柔化边缘 25 磅 + 转图片 + 裁剪一半」；此处用横向渐变矩形等效，软度 = 过渡宽度 × alpha 落差"
+  },
+  "lines": {
+    "x": 122,
+    "h": 1.0,
+    "color": "FFFFFF",
+    "alpha_pct": 52,
+    "items": [
+      { "y": 87, "w": 107 },
+      { "y": 183, "w": 107 },
+      { "y": 229, "w": 251 },
+      { "y": 364, "w": 251 },
+      { "y": 450, "w": 107 }
+    ],
+    "note": "5 条线、2 档长度、y 不等距 —— 手摆痕迹，不要对齐成网格"
+  },
+  "numbers": {
+    "font": "Arial Black",
+    "bold": true,
+    "size_pt": 120,
+    "color": "FFFFFF",
+    "box_y_offset": -26,
+    "box_w": 260,
+    "box_h": 160,
+    "items": [
+      { "n": 1, "x": 171, "cap_top_y": 82 },
+      { "n": 2, "x": 160, "cap_top_y": 189 },
+      { "n": 3, "x": 309, "cap_top_y": 283, "outside_strip": true },
+      { "n": 4, "x": 160, "cap_top_y": 389 }
+    ]
+  },
+  "copy": {
+    "title": { "x": 470, "y": 138, "size_pt": 54, "font": "Arial", "bold": true, "color": "FFFFFF" },
+    "pill": { "x": 470, "y": 228, "w": 128, "h": 22, "radius": 0.5, "line_pt": 0.75, "line_color": "FFFFFF" },
+    "subtitle": { "x": 470, "y": 232, "w": 128, "size_pt": 6.5, "color": "D9D9D9", "letterspace": "full_width_space" },
+    "body": { "x": 470, "y": 282, "w": 362, "size_pt": 8.5, "line_spacing": 1.75, "color": "E6E6E6", "alpha_pct": 92 }
+  },
+  "motion": {
+    "type": "morph",
+    "option": "byObject",
+    "duration_ms": 1200,
+    "pages": 2,
+    "page_dx": [
+      [0, 0, 0, 0],
+      [-26, -18, 0, 0]
+    ],
+    "rule": "每页只移动其中几个数字：第 2 页移 1/2，第 3 号恒在条外不动 —— 切页时总有一个不跟，才像抽屉被拉开",
+    "dx_constraint": "单页位移绝对值必须小于数字距竖条左沿的内边距（本卡 49pt），否则数字会越出竖条"
+  },
+  "verified": {
+    "entry_effect": 3954,
+    "entry_effect_name": "ppEffectMorphByObject",
+    "duration_s": 1.2,
+    "slides_checked": 2,
+    "tool": "COM SlideShowTransition.EntryEffect"
+  },
+  "selfcheck": {
+    "strip_w_ratio": { "ref": 0.134, "tolerance": 0.005 },
+    "strip_x_ratio": { "ref": 0.127, "tolerance": 0.003 },
+    "num_height_ratio": { "ref": 0.162, "tolerance": 0.008 },
+    "strip_alpha_pct": { "ref": 40, "tolerance": 5 },
+    "line_count": { "ref": 5, "tolerance": 0 },
+    "morph_entry_effect": { "ref": 3954, "tolerance": 0 }
+  },
+  "pitfalls": [
+    "位移幅度超过内边距会把数字挤出竖条，抽拉关系会反",
+    "python-pptx fill.gradient() 不给角度控制，渐变方向不可控 —— 手写 a:gradFill + a:lin@ang",
+    "手写 gradFill 必须插在 a:prstGeom 之后（spPr 子元素顺序：xfrm → prstGeom → fill → ln → effectLst），否则 PowerPoint 报需修复",
+    "横线不要做成等长等距网格，原片就是 5 条不等长的手摆线",
+    "软阴影的软度 = 渐变过渡宽度 × alpha 落差，只降 alpha 不改宽度仍然是硬边",
+    "小号全大写副标题要用全角空格拉字距，普通空格在 6.5pt 下不可见",
+    "数字被横线横切是原片特征，不要当成 bug 去对齐"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "E05",
+  "signature": {
+    "primary_component": "freeform",
+    "component_family": ["freeform", "picture", "textbox", "roundRect"],
+    "component_count": 9,
+    "grouped": false,
+    "symmetry": "none",
+    "dominant_effect": "torn_reveal",
+    "text_orientation": "horizontal",
+    "background": "pattern_dense",
+    "transition": "none",
+    "motion_driver": "static"
+  },
+  "weight": {
+    "primary_component": 0.20,
+    "symmetry": 0.02,
+    "dominant_effect": 0.26,
+    "motion_driver": 0.14,
+    "transition": 0.06,
+    "grouped": 0.02,
+    "component_count": 0.04,
+    "text_orientation": 0.06,
+    "background": 0.20
+  },
+  "discriminators": [
+    "存在 a:custGeom 自由多边形（不是预设形状），顶点步长约 8pt",
+    "纸带上下两边都是撕裂边，各带一条淡褐厚度暗边与稀疏纤维",
+    "纸带右端收在一卷圆柱明暗的纸卷里",
+    "背景是密图（国画/织物/肌理），纸面是纯色米白，靠图案密度对比而非明度",
+    "无切换、无对象动画 —— 静态版式"
+  ],
+  "confusable_with": [
+    {
+      "id": "E02",
+      "why": "都是「用形状遮住背景、露出想要的区域」",
+      "how_to_tell": "E02 的切口是文字轮廓 + 直角横幅，且靠平滑切换动；E05 的切口是手撕不规则曲线 + 有纸卷道具 + 完全静态"
+    },
+    {
+      "id": "E07",
+      "why": "都是曲线剪除 + 米白/亮色卡片",
+      "how_to_tell": "E07 用「合并形状·剪除」做成孔洞（卡片上挖空，透出下层），E05 是叠在上层的一张整纸（不是挖空），且纸有厚度暗边与纤维"
+    }
+  ]
+}

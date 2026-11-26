@@ -6,31 +6,82 @@
     {
       "id": "E01", "folder": "E01-圆盘四等分旋转", "name": "圆盘四等分旋转",
       "status": "done", "difficulty": 2, "pages": 8,
-      "engine": "editor_sdk",
-      "effect": "rotation", "transition": "morph",
+      "engine": "editor_sdk", "effect": "rotation", "transition": "morph",
       "primary_component": "donut", "symmetry": "4fold_radial",
       "scene": ["四段式目录", "四个并列卖点", "四季度"],
       "keywords": ["圆盘", "圆环", "四等分", "旋转", "平滑切换", "PART", "目录页", "morph"],
-      "verified": { "entry_effect": 3954, "render_checked": true }
+      "verified": { "entry_effect": 3954, "render_checked": true },
+      "source": "@早晨PPT / 7602194972120485146"
     },
-    { "id": "E02", "folder": null, "name": "元素依次飞入", "status": "planned", "difficulty": 1, "effect": "entrance_stagger", "keywords": ["依次入场", "逐个飞入", "stagger", "入场动画"] },
-    { "id": "E03", "folder": null, "name": "放大镜聚焦", "status": "planned", "difficulty": 3, "effect": "zoom_focus", "keywords": ["放大镜", "局部放大", "聚焦", "细节展示"] },
-    { "id": "E04", "folder": null, "name": "毛玻璃虚化卡片", "status": "planned", "difficulty": 3, "effect": "frosted_glass", "keywords": ["毛玻璃", "虚化", "高斯模糊", "玻璃卡片", "磨砂"] },
-    { "id": "E05", "folder": null, "name": "滚动数字", "status": "planned", "difficulty": 2, "effect": "number_roll", "keywords": ["数字跳动", "滚动数字", "数据增长", "计数器"] },
-    { "id": "E06", "folder": null, "name": "图片分割九宫格", "status": "planned", "difficulty": 2, "effect": "grid_reveal", "keywords": ["九宫格", "图片分割", "拼图", "网格"] },
-    { "id": "E07", "folder": null, "name": "饼图分段旋转", "status": "planned", "difficulty": 2, "effect": "pie_sweep", "keywords": ["饼图", "扇形", "占比", "数据环"] },
-    { "id": "E08", "folder": null, "name": "打字机文字", "status": "planned", "difficulty": 2, "effect": "typewriter", "keywords": ["打字机", "逐字出现", "typewriter", "打字效果"] },
-    { "id": "E09", "folder": null, "name": "平滑形状变形", "status": "planned", "difficulty": 3, "effect": "shape_morph", "keywords": ["变形", "shape morph", "矩形变圆", "平滑过渡"] },
-    { "id": "E10", "folder": null, "name": "3D 翻转卡片", "status": "planned", "difficulty": 3, "effect": "flip_3d", "keywords": ["3D翻转", "翻卡片", "翻转", "三维"] },
-    { "id": "E11", "folder": null, "name": "粒子散开聚拢", "status": "planned", "difficulty": 4, "effect": "particle", "keywords": ["粒子", "散开", "聚拢", "碎片"] },
-    { "id": "E12", "folder": null, "name": "高光扫过", "status": "planned", "difficulty": 3, "effect": "light_sweep", "keywords": ["扫光", "高光", "光效", "金属质感"] },
-    { "id": "E13", "folder": null, "name": "地图路径生长", "status": "planned", "difficulty": 4, "effect": "path_grow", "keywords": ["地图", "路径", "路线生长", "轨迹"] },
-    { "id": "E14", "folder": null, "name": "时间轴滚动", "status": "planned", "difficulty": 2, "effect": "timeline_scroll", "keywords": ["时间轴", "历程", "发展史", "滚动"] },
-    { "id": "E15", "folder": null, "name": "图文左右推拉", "status": "planned", "difficulty": 2, "effect": "push_transition", "keywords": ["推拉", "左右切换", "位移", "并列对比"] },
-    { "id": "E16", "folder": null, "name": "蒙版镂空透视", "status": "planned", "difficulty": 4, "effect": "knockout_mask", "keywords": ["镂空", "挖空", "文字透图", "蒙版文字"] },
-    { "id": "E17", "folder": null, "name": "折页展开", "status": "planned", "difficulty": 3, "effect": "fold_unfold", "keywords": ["折页", "展开", "折叠", "翻页"] },
-    { "id": "E18", "folder": null, "name": "立方体轮播", "status": "planned", "difficulty": 4, "effect": "cube_rotate", "keywords": ["立方体", "轮播", "四面", "立体旋转"] },
-    { "id": "E19", "folder": null, "name": "人物抠像穿插", "status": "planned", "difficulty": 4, "effect": "cutout_layer", "keywords": ["抠像", "人物", "穿插", "前后景"] },
-    { "id": "E20", "folder": null, "name": "图表逐条生长", "status": "planned", "difficulty": 2, "effect": "chart_grow", "keywords": ["柱状图生长", "图表动画", "逐条", "数据可视化"] }
+    {
+      "id": "E02", "folder": "E02-电影级镂空文字", "name": "电影级镂空文字",
+      "status": "done", "difficulty": 3, "pages": 3,
+      "engine": "python-pptx+COM", "effect": "reveal", "transition": "morph",
+      "primary_component": "rect", "symmetry": "none",
+      "scene": ["电影感开场", "大标题", "封面"],
+      "keywords": ["镂空文字", "电影级", "黑带", "错位", "剪除", "平滑切换", "POWERPOINT"],
+      "verified": { "entry_effect": 3954, "render_checked": true },
+      "source": "@感觉鹿PPT / 7680547043051375881"
+    },
+    {
+      "id": "E03", "folder": "E03-泪滴镂空排版", "name": "泪滴镂空排版",
+      "status": "done", "difficulty": 2, "pages": 1,
+      "engine": "python-pptx+COM", "effect": "reveal", "transition": "none",
+      "primary_component": "tear", "symmetry": "4fold_radial",
+      "scene": ["高级感封面", "图文排版", "作品集"],
+      "keywords": ["泪滴", "镂空", "四叶草", "白卡", "柔光阴影", "剪除"],
+      "verified": { "render_checked": true, "anim_duration_s": 10 },
+      "source": "教程 / 7696323860635146467"
+    },
+    {
+      "id": "E04", "folder": "E04-抽拉错位动画", "name": "抽拉错位动画",
+      "status": "done", "difficulty": 2, "pages": 2,
+      "engine": "python-pptx", "effect": "parallax_stagger", "transition": "morph",
+      "primary_component": "rect", "symmetry": "none",
+      "scene": ["年度计划", "四步流程", "目录", "四季"],
+      "keywords": ["抽拉", "抽屉", "玻璃竖条", "大数字", "错位", "平滑切换", "Prepare"],
+      "verified": { "entry_effect": 3954, "render_checked": true },
+      "source": "@感觉鹿PPT / 7611922616660513167"
+    },
+    {
+      "id": "E05", "folder": "E05-撕纸风纸带", "name": "撕纸风纸带",
+      "status": "done", "difficulty": 3, "pages": 1,
+      "engine": "python-pptx-freeform", "effect": "torn_reveal", "transition": "none",
+      "primary_component": "freeform", "symmetry": "none",
+      "scene": ["国风封面", "文艺章节页", "卷首语", "文化提案"],
+      "keywords": ["撕纸", "撕边", "纸带", "纸卷", "自由多边形", "云亭归鹤", "custGeom"],
+      "verified": { "render_checked": true, "geometry": "a:custGeom" },
+      "source": "@猫创PPT / 7640657567937741753"
+    },
+    {
+      "id": "E06", "folder": "E06-3D空间旋转SWOT", "name": "3D空间旋转SWOT",
+      "status": "partial", "difficulty": 2, "pages": 4,
+      "engine": "python-pptx+COM", "effect": "letter_cutout", "transition": "spin_rotate_manual",
+      "primary_component": "roundRect", "symmetry": "none",
+      "scene": ["SWOT", "四象限", "四步法", "品牌四要素"],
+      "keywords": ["SWOT", "立体旋转", "字母镂空", "圆角矩形", "剪除", "旋转切换", "立方体"],
+      "verified": { "cut": "4/4", "transition": "需在 PowerPoint 手动加" },
+      "source": "@早晨PPT / 7604856054442151211"
+    },
+    {
+      "id": "E07", "folder": "E07-层次镂空波浪", "name": "层次镂空波浪",
+      "status": "done", "difficulty": 4, "pages": 1,
+      "engine": "python-pptx-freeform+COM", "effect": "layered_wave_cutout", "transition": "none",
+      "primary_component": "freeform", "symmetry": "none",
+      "scene": ["品牌提案封面", "文旅", "地产", "美妆"],
+      "keywords": ["层次镂空", "波浪", "曲线剪除", "三层色带", "米白金青", "8秒直线动画", "motion path"],
+      "verified": { "cut_rounds": 3, "anim_duration_s": 8, "effect_type": 0, "render_checked": true },
+      "source": "@感觉鹿PPT / 7690891054883936866"
+    },
+    {
+      "id": "E08", "folder": "E08-圆环四段弧目录", "name": "圆环四段弧目录",
+      "status": "done", "difficulty": 3, "pages": 3,
+      "engine": "python-pptx-freeform", "effect": "segmented_ring", "transition": "morph",
+      "primary_component": "freeform", "symmetry": "4fold_radial",
+      "scene": ["目录页", "四大板块", "年度规划", "SWOT概览"],
+      "keywords": ["圆环", "四段弧", "断口", "目录", "坚守初心", "风车旋转", "平滑切换", "custGeom"],
+      "verified": { "entry_effect": 3954, "slides": 3, "render_checked": true },
+      "source": "@早晨PPT教学 / 7692728200643857714"
+    }
   ]
 }

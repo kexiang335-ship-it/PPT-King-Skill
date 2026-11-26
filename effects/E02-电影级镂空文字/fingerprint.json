@@ -1,0 +1,44 @@
+{
+  "id": "E02",
+  "signature": {
+    "primary_component": "rect",
+    "component_family": ["rect", "textbox", "picture"],
+    "component_count": 3,
+    "grouped": false,
+    "symmetry": "none",
+    "dominant_effect": "reveal",
+    "text_orientation": "horizontal",
+    "background": "photo_darkened",
+    "transition": "morph",
+    "motion_driver": "shape_shift"
+  },
+  "weight": {
+    "primary_component": 0.18,
+    "symmetry": 0.10,
+    "dominant_effect": 0.20,
+    "motion_driver": 0.22,
+    "transition": 0.10,
+    "grouped": 0.04,
+    "component_count": 0.04,
+    "text_orientation": 0.06,
+    "background": 0.06
+  },
+  "discriminators": [
+    "画面近乎全黑，只有文字轮廓透出背景照片",
+    "文字被水平切成上下两段，两段有水平错位",
+    "无对象动画，纯靠 2–3 页位移 + 平滑切换制造动势",
+    "末页黑幕整体滑出画布，露出完整照片"
+  ],
+  "confusable_with": [
+    {
+      "id": "E07",
+      "why": "同样是剪除 + 图片置底",
+      "how_to_tell": "E07 是曲线切口 + 亮色卡片层叠；E02 是直边横幅 + 全黑幕 + 文字孔洞"
+    },
+    {
+      "id": "E03",
+      "why": "都用剪除把图片露出来",
+      "how_to_tell": "E03 的孔洞是泪滴形、卡片是白色半透明、无切换动画；E02 的孔洞是文字轮廓、无卡片"
+    }
+  ]
+}

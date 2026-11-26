@@ -1,0 +1,83 @@
+{
+  "id": "E02",
+  "name": "电影级镂空文字",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "author": "WPS PPT办公技巧",
+    "url": "https://www.douyin.com/video/7680547043051375881",
+    "duration_s": 84.8,
+    "digg": 64500,
+    "replicated_at": "2026-11-26"
+  },
+  "canvas": { "w": 960, "h": 540, "ratio": "16:9", "unit": "pt" },
+  "geometry": {
+    "bands": [
+      { "role": "top", "x": 0, "y": 0, "w": 960, "h": 280, "fill": "000000" },
+      { "role": "bottom", "x": 0, "y": 260, "w": 960, "h": 280, "fill": "000000" }
+    ],
+    "band_overlap_pt": 20,
+    "band_dx_by_page": [
+      { "page": 1, "top": 90, "bottom": -90 },
+      { "page": 2, "top": 0, "bottom": 0 },
+      { "page": 3, "top": "off-canvas", "bottom": "off-canvas" }
+    ],
+    "cutout_text_box": { "x": 0, "y": 200, "w": 960, "h": 140 },
+    "cutout_text": "POWERPOINT",
+    "cutout_font": "Arial Black",
+    "cutout_size_pt": 96,
+    "cutout_color": "FFFFFF",
+    "cutout_align": "center",
+    "cutout_anchor": "middle",
+    "shapes_per_cutout": 1,
+    "boolean_op": "Subtract"
+  },
+  "shadow": {
+    "band": { "enabled": false },
+    "note": "黑带不加阴影；层叠感靠纯黑与背景的对比"
+  },
+  "text": {
+    "title": { "text": "CINEMATIC", "size_pt": 52, "font": "Arial Black", "color": "FFFFFF", "y": 196 },
+    "subtitle": { "text": "电 影 级 镂 空 开 场", "size_pt": 15, "font": "思源黑体 CN Normal", "color": "D6D6D6", "y": 286 }
+  },
+  "dim_overlay": {
+    "page": 3,
+    "fill": "000000",
+    "alpha_pct": 28,
+    "reason": "末页背景为亮天空，标题若不压暗则对比度不足"
+  },
+  "animation": {
+    "object_anims": [],
+    "note": "本卡无对象动画，全靠 3 页 + 平滑切换实现"
+  },
+  "transition": {
+    "type": "morph",
+    "option": "byObject",
+    "duration_ms": 1400,
+    "verified_entry_effect": 3954
+  },
+  "assets": {
+    "background": "bg3.jpg（1920×1080 裁好的 16:9 风景照）",
+    "generated": false,
+    "background_scale_by_page": [
+      { "page": 1, "x": 0, "y": 0, "w": 960, "h": 540 },
+      { "page": 2, "x": -134, "y": -75, "w": 1228, "h": 691 },
+      { "page": 3, "x": 0, "y": 0, "w": 960, "h": 540 }
+    ]
+  },
+  "selfcheck": {
+    "black_cover_ratio_min": 0.96,
+    "band_overlap_pt_range": [15, 30],
+    "text_height_over_band_ratio_range": [0.55, 0.65],
+    "text_width_over_canvas_ratio_range": [0.70, 0.78],
+    "page1_offset_pt_range": [80, 100],
+    "entry_effect": 3954
+  },
+  "pitfalls": [
+    "带子必须重叠，不能留缝——留缝会形成横贯全屏的亮带，把字劈成两半",
+    "文字字号受画布宽度限制：Arial Black 每字符约 0.72 倍字号，10 字母必须 ≤ 96pt",
+    "一个字只能被剪一次，所以每条带子都要有自己的一份同位文字",
+    "剪除后形状名会变成 Freeform，必须重命名，否则下一轮会被重复处理"
+  ]
+}

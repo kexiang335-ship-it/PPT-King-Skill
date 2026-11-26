@@ -1,0 +1,81 @@
+{
+  "id": "E07",
+  "name": "层次镂空波浪",
+  "name_en": "layered_wave_cutout",
+  "source": {
+    "url": "https://www.douyin.com/video/7690891054883936866",
+    "author": "@感觉鹿PPT",
+    "duration_s": 45.8,
+    "likes": 470000,
+    "theme": "Green hills · Gold Shore"
+  },
+  "canvas": { "w": 960, "h": 540, "unit": "pt" },
+  "assets": { "bg": "assets/bg2.jpg", "requirement": "柔光、大面积中间调的照片，不要高对比强光" },
+  "card": {
+    "x": -30, "y": -28, "w": 1020, "h": 596,
+    "bleed_rule": "卡片必须比画布各边大 30pt 以上，否则错位后会露出背景缝"
+  },
+  "wave": {
+    "control_points": [[878, 0], [766, 58], [708, 148], [744, 232], [856, 300],
+                       [900, 372], [814, 440], [744, 500], [792, 540]],
+    "interp": "catmull_rom",
+    "samples": 260,
+    "samples_min": 80,
+    "close_offset_pt": 40,
+    "close_rule": "闭合点必须伸到卡片外 ≥40pt，否则曲线与矩形只相切、布尔剪除无效"
+  },
+  "layers": [
+    { "name": "teal",  "color": "17556B", "wave_dx": 26, "shadow": { "blur_pt": 20, "dist_pt": 0, "alpha_pct": 38 } },
+    { "name": "gold",  "color": "A08744", "wave_dx": 13, "shadow": { "blur_pt": 20, "dist_pt": 0, "alpha_pct": 38 } },
+    { "name": "cream", "color": "EDE3D0", "wave_dx": 0,  "shadow": { "blur_pt": 20, "dist_pt": 0, "alpha_pct": 38 } }
+  ],
+  "band_rule": "wave_dx 的差值就是色带宽度（本卡 13pt）。波浪越倾斜，法向宽度 ≈ dx·cosθ，θ>25° 时要修正",
+  "z_order": "创建顺序即 z 序，先建在下。必须按 teal → gold → cream 建，米白在最上",
+  "copy": {
+    "eyebrow": { "x": 88, "y": 150, "size_pt": 11, "color": "5A5145" },
+    "title": { "x": 84, "y": 178, "size_pt": 46, "font": "Georgia", "color": "1D2B22" },
+    "body": { "x": 88, "y": 262, "w": 330, "size_pt": 9, "line_spacing": 1.7, "color": "4B443B" },
+    "footer": { "x": 88, "y": 470, "size_pt": 8, "color": "6E6558" }
+  },
+  "motion": {
+    "type": "motion_path",
+    "shape": "BG_IMAGE",
+    "path": "M 0 0 L 0.023 0",
+    "duration_ms": 8000,
+    "trigger": "withEffect",
+    "delay_ms": 0,
+    "gap": "editor_sdk 的 16 种动画没有 motion path，必须手写 p:animMotion"
+  },
+  "boolean_cut": {
+    "channel": "COM CommandBars.ExecuteMso(\"ShapesSubtract\")",
+    "rounds": 3,
+    "rule": "先选矩形（主体）再 Ctrl 加选曲线；顺序反了得到的是废片",
+    "shape_count": "11 -> 8"
+  },
+  "verified": {
+    "anims": 1,
+    "effect_type": 0,
+    "duration_s": 8,
+    "tool": "COM TimeLine.MainSequence.Item(k).Timing.Duration（单位是秒，不是毫秒）"
+  },
+  "selfcheck": {
+    "window_ratio": { "ref": 0.24, "tolerance": 0.03 },
+    "inflection_points": { "min": 2, "ref": 3 },
+    "band_count": { "ref": 3, "min": 2, "max": 3 },
+    "band_width_pt": { "ref": 13, "tolerance": 4 },
+    "shadow_blur_pt": { "ref": 20, "tolerance": 0 },
+    "shadow_dist_pt": { "ref": 0, "max": 4 },
+    "anim_duration_ms": { "ref": 8000, "tolerance": 0 },
+    "cut_rounds": { "ref": 3, "tolerance": 0 }
+  },
+  "pitfalls": [
+    "python-pptx 无贝塞尔；Catmull-Rom 采样少于 80 点时拐点会露折角",
+    "曲线闭合点必须伸出卡片外 ≥40pt，只相切的话布尔剪除会失败或只剩一条边",
+    "z 序 = 创建顺序，先建在下；三层必须按 teal→gold→cream 建",
+    "卡片必须比画布各边大 30pt 以上，否则错位后露背景缝",
+    "wave_dx 的差值是色带宽度，不是法向宽度；波浪倾斜超过 25° 要按 cosθ 修正",
+    "editor_sdk 16 种动画里没有 motion path，最近似的 FLY_IN 是一次性位移而非持续路径",
+    "COM 的 Timing.Duration 单位是秒，回读 8 就是 8000ms",
+    "三层都用 dist=0 的全向阴影，alpha 要压到 38%，否则叠加成脏黑边"
+  ]
+}

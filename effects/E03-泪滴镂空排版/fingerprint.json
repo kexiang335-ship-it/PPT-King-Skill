@@ -1,0 +1,45 @@
+{
+  "id": "E03",
+  "signature": {
+    "primary_component": "rect",
+    "component_family": ["rect", "teardrop", "picture", "textbox"],
+    "component_count": 6,
+    "grouped": false,
+    "symmetry": "4fold_radial",
+    "dominant_effect": "reveal",
+    "text_orientation": "horizontal",
+    "background": "photo",
+    "transition": "none",
+    "motion_driver": "per_element_entrance"
+  },
+  "weight": {
+    "primary_component": 0.16,
+    "symmetry": 0.16,
+    "dominant_effect": 0.18,
+    "motion_driver": 0.14,
+    "transition": 0.06,
+    "grouped": 0.04,
+    "component_count": 0.06,
+    "text_orientation": 0.10,
+    "background": 0.10
+  },
+  "discriminators": [
+    "白/浅色半透明大卡片覆盖画面八成，能透出背景",
+    "卡片上 4 个水滴形孔洞，尖端汇聚成十字，构成四瓣花",
+    "孔洞大小不等（最大/最小约 1.33），有刻意的大小对比",
+    "左侧竖排文字栈：小眉标 + 衬线大标题 + 小段落 + 署名",
+    "唯一动效是背景图 10 秒极缓慢放大"
+  ],
+  "confusable_with": [
+    {
+      "id": "E02",
+      "why": "都用剪除把图片露出来",
+      "how_to_tell": "E02 是黑幕 + 文字轮廓孔洞 + 三页平滑；E03 是白卡 + 固定形状孔洞 + 单页慢放大"
+    },
+    {
+      "id": "E07",
+      "why": "都是卡片 + 镂空 + 图片置底",
+      "how_to_tell": "E07 的切口是自由曲线且卡片分三层错位；E03 是规则泪滴四孔且卡片只有一层"
+    }
+  ]
+}

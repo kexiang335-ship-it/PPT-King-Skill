@@ -1,0 +1,79 @@
+{
+  "id": "E05",
+  "name": "撕纸风纸带",
+  "name_en": "torn_paper_band",
+  "source": {
+    "url": "https://www.douyin.com/video/7640657567937741753",
+    "author": "@猫创PPT",
+    "duration_s": 26.9,
+    "likes": 3397,
+    "theme": "国画 · 云亭归鹤"
+  },
+  "canvas": { "w": 960, "h": 540, "unit": "pt" },
+  "assets": {
+    "bg": "assets/bg6.jpg",
+    "torn_top": "assets/torn_top.png",
+    "torn_bottom": "assets/torn_bottom.png",
+    "bg_requirement": "必须是密图（国画/织物/肌理/繁复摄影），纯色底不成立"
+  },
+  "paper": {
+    "right_x": 560,
+    "fill": "EDE3D0",
+    "alpha_pct": 100,
+    "note": "教程说「透明度 10」= 不透明度 90；此处取 100 更接近原片的实纸感",
+    "geometry": "a:custGeom 自由多边形（build_freeform），可在 PPT 里编辑顶点",
+    "vertex_step_pt": 8
+  },
+  "tear": {
+    "top": { "y0": 66, "y1": 137, "amp": 5.0, "seed": 11 },
+    "bottom": { "y0": 440, "y1": 414, "amp": 4.2, "seed": 23 },
+    "profile": "3 个低频正弦 (k≈2/5/11, 权重 0.52/0.30/0.12) + 1 个高频微量 (k=47, 权重 0.10)",
+    "amp_rule": "振幅必须 ≤ 画面高的 2%（本卡 5pt/540=0.9%）。超过 2% 就变成锯齿梳",
+    "depth_pt": 46,
+    "rim": { "color": "CBBFA8", "width_pt": 2.2, "offset_pt": 1.6 },
+    "fiber": { "count": "每 23 个采样点一根", "length_pt": [1.5, 4.0], "color": "EDE3D0", "alpha_pct": 190 }
+  },
+  "roll": {
+    "x": 556, "y": 158, "w": 126, "h": 330,
+    "radius_ratio": 0.16,
+    "rotation_deg": 2,
+    "gradient_stops": [
+      { "pos": 0, "color": "B7A98D" },
+      { "pos": 14, "color": "FBF5E9" },
+      { "pos": 38, "color": "FFFFFF" },
+      { "pos": 66, "color": "F3EADA" },
+      { "pos": 88, "color": "C6B79A" },
+      { "pos": 100, "color": "EFE6D4" }
+    ],
+    "shadow": { "blur_pt": 14, "dist_pt": 9, "dir_deg": 270, "alpha_pct": 46 }
+  },
+  "copy": {
+    "title": { "x": 60, "y": 168, "text": "云亭归鹤", "size_pt": 92, "font": "思源宋体 CN Bold", "color": "1F2A24", "orientation": "horizontal" },
+    "seal": { "x": 486, "y": 182, "w": 30, "h": 40, "color": "9C2B22", "text_size_pt": 7, "text_color": "F2E9DA" },
+    "body": { "x": 96, "y": 330, "w": 370, "size_pt": 7.5, "line_spacing": 1.8, "color": "3C4A42" }
+  },
+  "capability_gap": {
+    "missing": "editor_sdk 无任意多边形 / freeform / 编辑顶点；80 个 slide_* 里形状相关只有 slide_add_shape（预设）与 slide_add_line_shape",
+    "workaround": "python-pptx shapes.build_freeform() → 真正的 a:custGeom，PowerPoint 里右键可编辑顶点",
+    "rejected": "COM AddPolyline（坐标单位混乱、写不了透明度）"
+  },
+  "selfcheck": {
+    "tear_amp_ratio": { "ref": 0.010, "max": 0.020 },
+    "top_left_y_ratio": { "ref": 0.109, "tolerance": 0.02 },
+    "top_right_y_ratio": { "ref": 0.257, "tolerance": 0.02 },
+    "bottom_left_y_ratio": { "ref": 0.820, "tolerance": 0.02 },
+    "bottom_right_y_ratio": { "ref": 0.771, "tolerance": 0.02 },
+    "paper_right_x_ratio": { "ref": 0.600, "tolerance": 0.03 },
+    "roll_aspect": { "ref": 0.39, "tolerance": 0.05 }
+  },
+  "pitfalls": [
+    "撕口用随机游走生成会变成锯齿梳 —— 必须低频为主、高频权重 ≤0.10",
+    "撕边素材只能画「撕口 + 窄带」，画成半平面时两条素材并集会铺满画布",
+    "自由多边形的几何元素是 a:custGeom 不是 a:prstGeom，set_fill 的插入锚点要两种都试",
+    "PPT 的「透明度 10」= 保留 90% 不透明度，别当成 alpha 10",
+    "圆角矩形 adjustments[0]=0.42 就是胶囊，纸卷要 0.16",
+    "纤维方向必须跟着纸面所在侧翻转（sign）",
+    "两条撕边不能共用 seed，否则像复印",
+    "构图要先看成品帧，别照着中间步骤帧推 —— 我第一版把纸带做成了底部色块"
+  ]
+}

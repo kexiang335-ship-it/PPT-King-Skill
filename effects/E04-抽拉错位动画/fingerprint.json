@@ -1,0 +1,45 @@
+{
+  "id": "E04",
+  "signature": {
+    "primary_component": "rect",
+    "component_family": ["rect", "textbox", "picture", "roundRect"],
+    "component_count": 12,
+    "grouped": false,
+    "symmetry": "none",
+    "dominant_effect": "parallax_stagger",
+    "text_orientation": "horizontal",
+    "background": "photo_darkened",
+    "transition": "morph",
+    "motion_driver": "shape_shift"
+  },
+  "weight": {
+    "primary_component": 0.14,
+    "symmetry": 0.06,
+    "dominant_effect": 0.24,
+    "motion_driver": 0.24,
+    "transition": 0.12,
+    "grouped": 0.03,
+    "component_count": 0.05,
+    "text_orientation": 0.04,
+    "background": 0.08
+  },
+  "discriminators": [
+    "画面左侧一条通高、13%-15% 宽、半透明的玻璃竖条",
+    "竖条左缘有黑到透明的软阴影，无硬边",
+    "竖条内叠 4 个超大纯白数字，字高约占画面 16%，其中至少一个被推到条外",
+    "3-5 条细白横线，长度分两档、y 不等距（手摆痕迹，非网格）",
+    "换页时竖条不动、数字错位平移，靠平滑切换实现"
+  ],
+  "confusable_with": [
+    {
+      "id": "E01",
+      "why": "都是深色照片底 + 白色大字 + 平滑切换",
+      "how_to_tell": "E01 的动势是圆盘自转（旋转插值），E04 是竖直竖条 + 数字横向错位平移，没有圆形元素"
+    },
+    {
+      "id": "E02",
+      "why": "都用平滑切换做位移，都是白字深底",
+      "how_to_tell": "E02 是满幅黑幕把字剪成镂空、末页黑幕整块滑出；E04 是窄玻璃条 + 数字各自错位，黑幕不参与"
+    }
+  ]
+}
