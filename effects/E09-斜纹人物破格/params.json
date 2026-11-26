@@ -1,0 +1,11 @@
+{
+  "id": "E09",
+  "name": "斜纹人物破格",
+  "source": { "url": "https://www.douyin.com/video/7676662175171113913", "author": "@猫创PPT", "duration_s": 34, "likes": 348000 },
+  "canvas": { "w": 960, "h": 540 },
+  "slash": { "from": [0.52, 0], "to": [0.78, 1], "angle_deg": 14, "fill": "person_worker.jpg", "geometry": "a:custGeom + a:blipFill" },
+  "gray_bg": { "image": "gray_person.jpg", "alpha_pct": 18, "saturation": 0 },
+  "copy": { "title": "筑 城 念 家", "title_size_pt": 62, "title_color": "B81C22", "title_font": "STKaiti", "body_size_pt": 11, "pill_count": 2 },
+  "assets": ["person_worker.jpg", "gray_person.jpg"],
+  "pitfalls": ["从成品帧裁素材必须避开文字区，否则文字鬼影", "get_or_add_image_part 返回 ImagePart，rId 要 relate_to", "手写 blipFill 必须声明 xmlns:r"]
+}

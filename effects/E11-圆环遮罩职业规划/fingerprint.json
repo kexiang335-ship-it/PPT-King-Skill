@@ -1,0 +1,7 @@
+{
+  "id": "E11",
+  "signature": { "primary_component": "freeform", "component_family": ["freeform","picture","textbox"], "symmetry": "none", "dominant_effect": "ring_mask", "transition": "morph", "motion_driver": "shape_shift", "background": "night_mountain", "text_orientation": "horizontal" },
+  "weight": { "primary_component": 0.18, "symmetry": 0.06, "dominant_effect": 0.24, "motion_driver": 0.18, "transition": 0.14, "grouped": 0.02, "component_count": 0.04, "text_orientation": 0.04, "background": 0.10 },
+  "discriminators": ["深蓝夜雪山背景+巨大黑色圆环，环内透出雪山", "环内大号白色章节数字", "橙色标题+左侧英文副标", "平滑切换连招"],
+  "confusable_with": [{ "id": "E08", "why": "都是圆环+平滑切换", "how_to_tell": "E08 是4个大小递减的四段弧环、白底山湖；E11 是单个巨大黑色实心环带、深蓝夜雪山、环内有大数字" }]
+}

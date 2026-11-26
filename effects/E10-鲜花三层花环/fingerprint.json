@@ -1,0 +1,7 @@
+{
+  "id": "E10",
+  "signature": { "primary_component": "picture", "component_family": ["picture","textbox"], "symmetry": "4fold_radial", "dominant_effect": "layered_floral", "transition": "none", "motion_driver": "static", "background": "white", "text_orientation": "horizontal" },
+  "weight": { "primary_component": 0.18, "symmetry": 0.18, "dominant_effect": 0.28, "motion_driver": 0.10, "transition": 0.04, "grouped": 0.02, "component_count": 0.06, "text_orientation": 0.04, "background": 0.10 },
+  "discriminators": ["白底四角鲜花，每簇三层亮度叠加", "三层缩放1.10/1.00/0.90、角度各异形成3D花环", "中间紫色书法标题+诗句"],
+  "confusable_with": []
+}

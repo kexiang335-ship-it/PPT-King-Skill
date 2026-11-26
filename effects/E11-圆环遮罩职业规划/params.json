@@ -1,0 +1,13 @@
+{
+  "id": "E11",
+  "name": "圆环遮罩职业规划",
+  "source": { "url": "https://www.douyin.com/video/7698951349879580323", "author": "@猫创PPT", "duration_s": 50, "likes": 61019, "narration": false },
+  "canvas": { "w": 960, "h": 540 },
+  "pages": 3,
+  "ring": { "cx": 620, "cy": 270, "r_out": 340, "ratio_in": 0.78, "color": "0A121C", "geometry": "a:custGeom 环带" },
+  "bg": { "image": "night_mountain.jpg", "generated": "PIL 渐变夜空+三层山脊+橙色雪顶", "dim_alpha_pct": 38 },
+  "copy": { "title_color": "E8823A", "title_size_pt": 36, "num_size_pt": 76, "cover_title_size_pt": 42 },
+  "motion": { "type": "morph", "option": "byObject", "duration_ms": 1400 },
+  "verified": { "entry_effect": 3954, "slides": 3 },
+  "pitfalls": ["完整模板视频每帧都带文字，裁背景必带字，改用程序化生成", "内径比0.78是关键", "无旁白视频步骤是推断，须标注"]
+}

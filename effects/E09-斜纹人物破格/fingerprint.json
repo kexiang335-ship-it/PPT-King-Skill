@@ -1,0 +1,11 @@
+{
+  "id": "E09",
+  "signature": {
+    "primary_component": "freeform", "component_family": ["freeform", "picture", "textbox"],
+    "symmetry": "none", "dominant_effect": "slash_cutout", "transition": "none",
+    "motion_driver": "static", "background": "white", "text_orientation": "horizontal"
+  },
+  "weight": { "primary_component": 0.22, "symmetry": 0.02, "dominant_effect": 0.30, "motion_driver": 0.12, "transition": 0.04, "grouped": 0.02, "component_count": 0.04, "text_orientation": 0.04, "background": 0.20 },
+  "discriminators": ["右侧彩色人物以斜切边界破格", "中部灰度淡底同一人物", "左侧红色书法大字", "红色胶囊标签 ×2"],
+  "confusable_with": [{ "id": "E05", "why": "都有斜切/撕边", "how_to_tell": "E05 是米白纸带+国画；E09 是彩色人物破格+灰底+红字" }]
+}

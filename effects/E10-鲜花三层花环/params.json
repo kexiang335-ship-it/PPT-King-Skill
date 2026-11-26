@@ -1,0 +1,15 @@
+{
+  "id": "E10",
+  "name": "鲜花三层花环",
+  "source": { "url": "https://www.douyin.com/video/7686696125311871354", "author": "@猫创PPT", "duration_s": 44, "likes": 78343 },
+  "canvas": { "w": 960, "h": 540 },
+  "corners": ["tl", "tr", "bl", "br"],
+  "layers": [
+    { "suffix": "d", "scale": 1.10, "brightness": 0.62, "rot": [8,-8,-8,8], "note": "亮度-40 暗层最大" },
+    { "suffix": "m", "scale": 1.00, "brightness": 0.82, "rot": [-6,6,6,-6], "note": "亮度-20 中层" },
+    { "suffix": "l", "scale": 0.90, "brightness": 1.00, "rot": [4,-4,-4,4], "note": "亮度0 亮层最小" }
+  ],
+  "copy": { "title": "花下遇倾心", "title_color": "7A3B8C", "title_size_pt": 38, "body_size_pt": 15 },
+  "assets": ["flower_{corner}_{d,m,l}.png × 4角"],
+  "pitfalls": ["裁花材必须避开中央文字区", "白底转透明：min>235全透明，210-235渐隐", "三层亮度差要够大"]
+}
