@@ -1,0 +1,34 @@
+{
+  "id": "E27",
+  "name": "S形曲线镂空中国风",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7670340957632802745",
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7670340957632802745",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 插入曲线画波浪形状闭合 | sin 采样 31 点 S 曲线 |\n| 2 | 画矩形剪除曲线 | 白底 + S 裁切 |\n| 3 | 曲线左水平复制两个填色 | 层次色块 |\n| 4 | 加右阴影，加文案 | shadow + 书法标题 |\n| 5 | 图片放大动画8秒 | 静态近似 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

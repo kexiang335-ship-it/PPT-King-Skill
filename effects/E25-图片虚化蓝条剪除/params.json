@@ -1,0 +1,34 @@
+{
+  "id": "E25",
+  "name": "图片虚化蓝条剪除",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7705994913699864933",
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7705994913699864933",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 右键剪切图片，图片或纹理填充剪贴板 | 用同图+半透明白模拟虚化 |\n| 2 | 艺术效果模糊半径50 | alpha 叠层近似 |\n| 3 | 画矩形复制多个错落排列 | 4 根蓝色竖条 |\n| 4 | 幻灯片背景填充，加阴影 | gradient + shadow |\n| 5 | 加文案 | 标题/正文/CTA |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

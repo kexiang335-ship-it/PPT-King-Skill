@@ -1,0 +1,42 @@
+{
+  "id": "E21",
+  "signature": {
+    "primary_component": "freeform",
+    "component_family": [
+      "freeform",
+      "picture",
+      "textbox"
+    ],
+    "symmetry": "4fold_radial",
+    "dominant_effect": "morph_shape",
+    "transition": "morph",
+    "motion_driver": "group_rotation",
+    "background": "image",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "山景底图",
+    "半透明嵌套菱形",
+    "书法标题",
+    "几何镂空目录"
+  ],
+  "discriminators_text": "山景底图；半透明嵌套菱形；书法标题；几何镂空目录。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E11",
+      "why": "同为职业规划",
+      "how_to_tell": "E11 是巨大黑环；E21 是嵌套菱形"
+    }
+  ]
+}

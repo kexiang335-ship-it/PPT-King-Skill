@@ -1,0 +1,34 @@
+{
+  "id": "E21",
+  "name": "职业生涯规划几何镂空",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7696111941723839226",
+    "replicated_at": "2026-11-27",
+    "narration": false,
+    "video_id": "7696111941723839226",
+    "note": "无旁白，步骤为推断"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | （无旁白，步骤为推断）山景底图铺满 | `pic_cover(SUNSET)` |\n| 2 | 半透明几何菱形层层嵌套 | `polygon` 四角顶点 + alpha |\n| 3 | 书法标题置于几何中心 | `text` STKaiti |\n| 4 | 复制页做目录，四个菱形横排编号 | 第二页四组 polygon + 文字 |\n| 5 | THANKS 结尾页图片镂空字 | 黑底 + 图片填充文字 |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 1400,
+    "verified_entry_effect": 3954
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 2,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "E40",
+  "name": "烫金书法字",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7670467506616323195",
+    "replicated_at": "2026-11-27",
+    "narration": false,
+    "video_id": "7670467506616323195",
+    "note": "无旁白，步骤为推断（联系表显示：毛笔字+金色渐变图片填充文字）"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 选毛笔字体，敲出文案，字号拉大 | `font=\"STKaiti\"` 96pt |\n| 2 | 生成金色渐变图片（金箔） | PIL 生成 GOLD 渐变（非AI生图） |\n| 3 | 图片填充文字 | `text_picture_fill(GOLD)` |\n| 4 | 调整大小位置 | 居中对齐 |\n| 5 | 黑底突出金箔质感 | 深色底 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

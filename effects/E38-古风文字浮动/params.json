@@ -1,0 +1,34 @@
+{
+  "id": "E38",
+  "name": "古风文字浮动",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7678597375556535286",
+    "replicated_at": "2026-11-27",
+    "narration": false,
+    "video_id": "7678597375556535286",
+    "note": "无旁白，步骤为推断（联系表字幕：插入古风图+文字组合+直线动画20秒）"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 插入古风图片作背景 | 绿景 alpha25 |\n| 2 | 文字组合，复制一份 | 6 行错落文案 |\n| 3 | 缩放文字到合适大小 | 22–30pt |\n| 4 | 添加直线动画，持续时间20秒与上一动画同时 | 静态错落近似 |\n| 5 | 插入幻灯片其他素材调整 | 印章 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

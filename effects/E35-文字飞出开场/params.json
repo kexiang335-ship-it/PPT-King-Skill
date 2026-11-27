@@ -1,0 +1,34 @@
+{
+  "id": "E35",
+  "name": "文字飞出开场",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7630754526103120960",
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7630754526103120960",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 将文字排列到画布四周 | 12 个文字分布四周 |\n| 2 | 全选添加缩放动画，效果改为自幻灯片中心 | 静态呈现为离心排布 |\n| 3 | 开始改为与上一动画同时，持续8秒 | 动画参数（PPT中可设） |\n| 4 | 拉动小绿条调整进入时间 | 错位时间差 |\n| 5 | 产生飞出顺序与残影 | 多层文字模拟 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

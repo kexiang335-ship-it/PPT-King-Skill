@@ -1,0 +1,34 @@
+{
+  "id": "E30",
+  "name": "V型人物灰度破格",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7589472145416300794",
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7589472145416300794",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | V型形状来救场 | V 形自由多边形 `v_cut` |\n| 2 | 先选图片再选形状合并形状相交 | 彩色图 + V 裁切 |\n| 3 | 饱和度调0，透明度80 | 灰度残影 alpha28 |\n| 4 | 右键剪切，图片或纹理填充剪贴板 | 白底近似 |\n| 5 | 加文案 | 书法标题 + 标签 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

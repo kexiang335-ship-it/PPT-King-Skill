@@ -1,0 +1,34 @@
+{
+  "id": "E32",
+  "name": "书法封面四排版法",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7677401399533014312",
+    "replicated_at": "2026-11-27",
+    "narration": false,
+    "video_id": "7677401399533014312",
+    "note": "无旁白，步骤为推断（章节要点：错位错落/两行交错/纵横交错/简单背景）"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 将文字逐个拆分 | 原生文本框逐字 |\n| 2 | 大小小大、两边大中间小 | 布局1 positions |\n| 3 | 字号由内向外逐渐放大，搭配国风印章 | 布局2 + seal |\n| 4 | 纵向排版，前后错开，叠加金箔纹理 | 布局3 |\n| 5 | 简单搭配背景 | 布局4 + 半透明底图 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 4,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "E34",
+  "signature": {
+    "primary_component": "textbox",
+    "component_family": [
+      "textbox",
+      "ellipse"
+    ],
+    "symmetry": "none",
+    "dominant_effect": "typography",
+    "transition": "none",
+    "motion_driver": "handwriting",
+    "background": "solid",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "粉色花朵背景",
+    "手写体 sweet 文字",
+    "草书描边感",
+    "装饰文字"
+  ],
+  "discriminators_text": "粉色花朵背景；手写体 sweet 文字；草书描边感；装饰文字。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E31",
+      "why": "同为书法/手写字体",
+      "how_to_tell": "E31 是黑底Chinese拆字；E34 是粉底手写英文"
+    }
+  ]
+}

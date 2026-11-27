@@ -1,0 +1,35 @@
+{
+  "id": "E31",
+  "signature": {
+    "primary_component": "textbox",
+    "component_family": [
+      "textbox",
+      "ellipse"
+    ],
+    "symmetry": "none",
+    "dominant_effect": "typography",
+    "transition": "none",
+    "motion_driver": "size_contrast",
+    "background": "solid",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "黑底",
+    "四字拆成单字",
+    "字号大小不一",
+    "错落布局+三特点标签"
+  ],
+  "discriminators_text": "黑底；四字拆成单字；字号大小不一；错落布局+三特点标签。命中3条即判定。",
+  "confusable_with": []
+}

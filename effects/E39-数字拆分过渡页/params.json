@@ -1,0 +1,34 @@
+{
+  "id": "E39",
+  "name": "数字拆分过渡页",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7698201837481443426",
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7698201837481443426",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 画大矩形，插入文本框输入数字加大倾斜 | 大数字 7 |\n| 2 | 合并形状拆分，删掉多余部分 | 拆成白/粉两块多边形 |\n| 3 | 分别给数字和形状填充颜色 | `polygon` 两色 |\n| 4 | 透明度20无线条，插入图片置底 | 海景图 alpha30 |\n| 5 | 右侧内容组合，加飞入动画自右侧1秒 | 静态右排版 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

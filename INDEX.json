@@ -614,6 +614,566 @@
         "render_checked": true
       },
       "source": "@猫创PPT / 7619662804057281211"
+    },
+    {
+      "id": "E21",
+      "folder": "E21-职业生涯规划几何镂空",
+      "name": "职业生涯规划几何镂空",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 2,
+      "engine": "python-pptx+COM",
+      "effect": "morph_shape",
+      "transition": "morph",
+      "primary_component": "freeform",
+      "symmetry": "4fold_radial",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "山景底图",
+        "半透明嵌套菱形",
+        "书法标题"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7696111941723839226"
+    },
+    {
+      "id": "E22",
+      "folder": "E22-舞台聚光灯人物介绍",
+      "name": "舞台聚光灯人物介绍",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "reveal",
+      "transition": "morph",
+      "primary_component": "image",
+      "symmetry": "mirror",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "红色舞台幕布",
+        "梯形聚光灯",
+        "居中主角+两侧配角"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7577264803426889201"
+    },
+    {
+      "id": "E23",
+      "folder": "E23-SUMMARY几何分层开场",
+      "name": "SUMMARY几何分层开场",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 2,
+      "engine": "python-pptx+COM",
+      "effect": "morph_shape",
+      "transition": "morph",
+      "primary_component": "rect",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "黑底",
+        "上下错位矩形",
+        "大号SUMMARY文字"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7587240851773607217"
+    },
+    {
+      "id": "E24",
+      "folder": "E24-人物拼贴渐变蒙版",
+      "name": "人物拼贴渐变蒙版",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "mask",
+      "transition": "none",
+      "primary_component": "picture",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "六人照片横排",
+        "底部黑色渐变蒙版",
+        "红色姓名标签"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7583891673344740666"
+    },
+    {
+      "id": "E25",
+      "folder": "E25-图片虚化蓝条剪除",
+      "name": "图片虚化蓝条剪除",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "blur",
+      "transition": "none",
+      "primary_component": "rect",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "虚化风景底图",
+        "4根错落蓝色竖条",
+        "白色英文标题"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7705994913699864933"
+    },
+    {
+      "id": "E26",
+      "folder": "E26-曲屏电影结尾",
+      "name": "曲屏电影结尾",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "mirror",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "黑底",
+        "左侧上下内凹曲屏图片",
+        "右侧THANK YOU"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7661514000224369137"
+    },
+    {
+      "id": "E27",
+      "folder": "E27-S形曲线镂空中国风",
+      "name": "S形曲线镂空中国风",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "米白底",
+        "S形曲线镂空绿景",
+        "绿色书法标题"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7670340957632802745"
+    },
+    {
+      "id": "E28",
+      "folder": "E28-海滩圆角条斜切封面",
+      "name": "海滩圆角条斜切封面",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "浅青底",
+        "斜向圆角胶囊条内填海滩",
+        "Holiday Beach标题"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7582956735238245681"
+    },
+    {
+      "id": "E29",
+      "folder": "E29-缺角矩形网格镂空",
+      "name": "缺角矩形网格镂空",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "4fold_radial",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "棕色底",
+        "白色半透明菱形网格",
+        "古风仕女图"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7592056316149171557"
+    },
+    {
+      "id": "E30",
+      "folder": "E30-V型人物灰度破格",
+      "name": "V型人物灰度破格",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "mirror",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "浅灰底",
+        "V形彩色人物",
+        "左侧灰度残影"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7589472145416300794"
+    },
+    {
+      "id": "E31",
+      "folder": "E31-书法拆字大小错落",
+      "name": "书法拆字大小错落",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "typography",
+      "transition": "none",
+      "primary_component": "textbox",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "黑底",
+        "四字拆成单字",
+        "字号大小不一"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7625603464211216305"
+    },
+    {
+      "id": "E32",
+      "folder": "E32-书法封面四排版法",
+      "name": "书法封面四排版法",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 4,
+      "engine": "python-pptx+COM",
+      "effect": "typography",
+      "transition": "none",
+      "primary_component": "textbox",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "书法字拆单字",
+        "四种排版布局",
+        "国风红色印章"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7677401399533014312"
+    },
+    {
+      "id": "E33",
+      "folder": "E33-书法封面渐变金",
+      "name": "书法封面渐变金",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "typography",
+      "transition": "none",
+      "primary_component": "textbox",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "黑底斜纹",
+        "书法字拆单字错落",
+        "金色渐变填充文字"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7112431517552463115"
+    },
+    {
+      "id": "E34",
+      "folder": "E34-手写描边文字",
+      "name": "手写描边文字",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "typography",
+      "transition": "none",
+      "primary_component": "textbox",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "粉色花朵背景",
+        "手写体 sweet 文字",
+        "草书描边感"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7479350730332196159"
+    },
+    {
+      "id": "E35",
+      "folder": "E35-文字飞出开场",
+      "name": "文字飞出开场",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "typography",
+      "transition": "none",
+      "primary_component": "textbox",
+      "symmetry": "4fold_radial",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "深色底",
+        "文字分布画布四周",
+        "中心主标题"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7630754526103120960"
+    },
+    {
+      "id": "E36",
+      "folder": "E36-烫金字",
+      "name": "烫金字",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "typography",
+      "transition": "none",
+      "primary_component": "textbox",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "深灰/黑底",
+        "大号中文文字",
+        "金色渐变图片填充"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7632513892903824292"
+    },
+    {
+      "id": "E37",
+      "folder": "E37-镂空文字电影开场",
+      "name": "镂空文字电影开场",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 2,
+      "engine": "python-pptx+COM",
+      "effect": "typography",
+      "transition": "morph",
+      "primary_component": "textbox",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "深色底",
+        "错位蓝条",
+        "镂空文字透出风景"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7680547043051375881"
+    },
+    {
+      "id": "E38",
+      "folder": "E38-古风文字浮动",
+      "name": "古风文字浮动",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "typography",
+      "transition": "none",
+      "primary_component": "textbox",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "米白/浅绿古风底",
+        "多行错落古风文案",
+        "红色印章"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7678597375556535286"
+    },
+    {
+      "id": "E39",
+      "folder": "E39-数字拆分过渡页",
+      "name": "数字拆分过渡页",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "morph_shape",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "海景底图",
+        "大数字拆成白+粉两块",
+        "右侧研究文案"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7698201837481443426"
+    },
+    {
+      "id": "E40",
+      "folder": "E40-烫金书法字",
+      "name": "烫金书法字",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "typography",
+      "transition": "none",
+      "primary_component": "textbox",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "文字特效",
+        "过渡"
+      ],
+      "keywords": [
+        "黑底",
+        "毛笔书法大字",
+        "金箔渐变填充"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "https://www.douyin.com/video/7670467506616323195"
     }
   ]
 }

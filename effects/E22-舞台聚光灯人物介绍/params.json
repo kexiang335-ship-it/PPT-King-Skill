@@ -1,0 +1,34 @@
+{
+  "id": "E22",
+  "name": "舞台聚光灯人物介绍",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7577264803426889201",
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7577264803426889201",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 人物缩小均匀分布 | 主角居中放大、配角缩小两侧 |\n| 2 | 画大矩形透明度40，梯形剪除柔化边缘 | 梯形聚光灯半透明 |\n| 3 | 舞台置于底层 | 幕布矩形先插入 |\n| 4 | 椭圆模拟聚光灯 | `ellipse` 粉红半透明 |\n| 5 | 复制页换主角，加平滑切换 | Morph |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 1400,
+    "verified_entry_effect": 3954
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

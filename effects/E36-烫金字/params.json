@@ -1,0 +1,34 @@
+{
+  "id": "E36",
+  "name": "烫金字",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7632513892903824292",
+    "replicated_at": "2026-11-27",
+    "narration": false,
+    "video_id": "7632513892903824292",
+    "note": "无旁白，步骤为推断（联系表显示：金色渐变图填充文字）"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 粘贴金色渐变图片到要放字的位置 | 生成 GOLD 渐变图 |\n| 2 | 选中文本，设置文本填充为图片 | `text_picture_fill(GOLD)` |\n| 3 | 图片位置调好铺满文字 | blipFill stretch fillRect |\n| 4 | 另取文字放大编辑，不能二次编辑 | 两层文字叠加高光 |\n| 5 | 黑底突出金字 | 深灰底 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}
