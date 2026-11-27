@@ -174,6 +174,8 @@ maxTurns: 240
 ① 每页六项自检指标（制作专家自查）
 ② tools/deai_check.py <项目>  → BLOCK 必须为 0
 ③ ppt-quality-check 结构检查（空白页/损坏/页数）
+④ 字体与动效专项：font_anim_audit.py → error 必须为 0
+   （拦两类静默失败：中文只写 a:latin 未落地、新建页 EntryEffect=0 硬切）
 ```
 
 ### 第 8 步 · 逐页目检
@@ -193,6 +195,7 @@ PowerPoint COM 导出 1600×900 PNG，**每页都看**：图片压字、文字�
 ### 第 11 步 · 交付与回写
 
 - 交付质检专家打包，产出 final.pptx + final.pdf + 逐页预览 + 质检报告
+- 质检报告必须含两项硬指标：`font_anim_audit.py` 的 `error=0`，以及 COM 抽页回读 `entry=3954 dur=1.2 anims≥1`
 - **回写库**：本单若有新设计或对卡片参数的修正，必须回写 `library/`（新卡或更新 `params.json`），并在 `INDEX.json` 登记
 - 日志写入 `D:/PPT-Order-Studio/logs/`
 

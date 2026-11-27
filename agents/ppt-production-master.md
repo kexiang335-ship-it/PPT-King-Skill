@@ -68,7 +68,8 @@ python scripts/edsdk.py call <工具名> k=v [--json '{...}']
 
 | 缺什么 | 后果 | 补法 |
 |---|---|---|
-| **页面切换（转场）** | 没有 `transition` 工具 | 手写 OOXML `p159:morph`（见第四节） |
+| **页面切换（转场）** | 没有 `transition` 工具，新建页默认 `EntryEffect=0`（硬切） | 手写 OOXML `p159:morph`（见第四节） |
+| **中文字体** | `slide_add_text font_name=` 只写 `a:latin`，中文回落主题字体 | 关文件后写 `a:latin`+`a:ea`+`a:cs`（见第四节 4） |
 | **形状可调点（`adjustments`）** | 圆环内径、圆角半径改不了 | 关文件后 python-pptx 写 `shape.adjustments[0]` |
 | **旋转角保真** | 编辑器把 rot 归一化到 0–359，`360°` 读成 `0°` | 直接写 `a:xfrm@rot` 原始 EMU（见第四节） |
 | 母版/版式新建 | 只能读 | 用默认版式，靠对象堆叠 |
@@ -89,6 +90,7 @@ python scripts/edsdk.py call <工具名> k=v [--json '{...}']
 
 ```
 ① 读卡：打开 effects/<卡号>/card.md，第三节逐步操作 + 第五节自检指标
+①b 读字体：打开 docs/07-文字与字体.md，字体名只从白名单取，字号按四级制
 ② 调参：按定调单「参数微调表」改 params.json 里的值，记下改了哪几项
 ③ 建页面：新建或复制页 → 铺背景 → 压蒙版 → 主对象 → 细节 → 文字
 ④ 逐对象核对：每插一个就 slide_get_page_info 对一次坐标/透明度/层级
@@ -136,7 +138,7 @@ compare/p03_selfcheck.md # 六项指标实测值 + 与参考的差异说明
 
 ---
 
-## 四、引擎外的三处必要补丁（都是实测结论）
+## 四、引擎外的五处必要补丁（都是实测结论）
 
 ### 1 · 圆环内径 / 圆角半径（`adjustments`）
 
@@ -174,7 +176,49 @@ xfrm.set('rot', str(page_index * 5400000))   # 5400000 EMU = 90°
 </mc:AlternateContent>
 ```
 
-**验证**：PowerPoint COM 读 `SlideShowTransition.EntryEffect`，Morph 应为 **3954**。读完不等于生效，必须读回。
+**验证**：PowerPoint COM 读 `SlideShowTransition.EntryEffect`，Morph 应为 **3954**，`Duration` 应为 **1.2**。读完不等于生效，必须读回。
+
+### 4 · 字体落地（必须三写，否则中文不生效）
+
+引擎只写 `a:latin`。**中文按 `a:ea` 分派**，不写就回落到主题字体（通常是等线/宋体），看起来像"没设字体"。
+
+```python
+from pptx.oxml.ns import qn
+from lxml import etree
+
+def set_run_font(run, face):
+    rPr = run._r.get_or_add_rPr()
+    for tag in ("a:latin", "a:ea", "a:cs"):
+        e = rPr.find(qn(tag))
+        if e is None:
+            e = etree.SubElement(rPr, qn(tag))
+        e.set("typeface", face)
+```
+
+- **字名必须来自 `docs/07-文字与字体.md` 白名单**：标题/数字 `HarmonyOS Sans SC Bold`，正文 `HarmonyOS Sans SC`。
+- ⚠️ `STSong` = 华文宋体（细宋），**不是**华文中宋；华文中宋是 `STZhongsong`。
+- `a:latin`/`a:ea`/`a:cs` 必须排在 `a:solidFill`/`a:gradFill`/`a:blipFill` **之后**，否则报"文件损坏"或渐变失效。
+- 写完回读：三个 `typeface` 不能有 `None`。
+
+### 5 · 背景慢放大（静态页"呼吸"的唯一手段）
+
+```xml
+<p:animScale presetID="1" presetClass="emph" presetSubtype="0"
+            accel="0" decel="0" autoRev="0" nodeType="withEffect">
+  <p:cBhvr>
+    <p:cTn id="5" dur="10000" fill="hold"/>
+    <p:tgtEl><p:spTgt spid="<背景图 shape_id>"/></p:tgtEl>
+    <p:attrNameLst><p:attrName>style.scale</p:attrName></p:attrNameLst>
+  </p:cBhvr>
+  <p:by x="118000" y="118000"/>
+</p:animScale>
+```
+
+- `dur=10000`（10s）+ `by=118000`（118%）是实测最稳的一组；`nodeType="withEffect"` 不排队。
+- **触发必须改**：把 `p:cond@delay` 从 `indefinite` 改成 `0`，否则放映时要先点一下才动（评委会当成"没做动画"）。
+- 放大 8% 会裁掉四边约 8.5%，背景主体必须留出这个安全边距。
+
+回读四值：`entryEffect=3954  dur=1.2  anims=1  animDur=10`，缺一项即未生效。
 
 ---
 
@@ -212,6 +256,11 @@ for ($i=1; $i -le $p.Slides.Count; $i++) {
 | 保存失败 | 文件被 PowerPoint 占用 | 先 `close_file`，再杀 POWERPNT |
 | COM 导出 0 字节 | 中文字体缺失或路径非法 | 换英文临时路径，重试 |
 | 动画方向相反 | rot 被归一化 | 写 `a:xfrm@rot` 单调值 |
+| 字体设了但没变 | 只写了 `a:latin`，中文走 `a:ea` | 三写 latin/ea/cs（第四节 4） |
+| 字体回读名与写入不符 | 名字写错或字体未装，静默回退 | 查 `docs/07` 白名单；`STSong`≠华文中宋 |
+| 打开报"文件或目录损坏" | `a:ln@w` / `blurRad` / `dist` 写了浮点（如 `9525.0`） | 全部转 int |
+| 翻页是硬切 | 新建页默认 `EntryEffect=0`，或 `transition` 插错位置 | 读回 3954；插在 `p:clrMapOvr` 之后 |
+| 动画要点击才播 | `p:cond@delay="indefinite"` | 改成 `"0"` |
 
 ---
 
@@ -223,3 +272,4 @@ for ($i=1; $i -le $p.Slides.Count; $i++) {
 4. 不跳过 `compare/pXX.png` 比对
 5. 不擅自改定调单的配色与页型
 6. 不交付没跑完六项自检指标的页
+7. 不交付 `typeface` 读回为 `None` 的页（中文没落地）；不交付 `EntryEffect=0` 的页（没转场）；不交付 `delay="indefinite"` 的动画（要点击才播）

@@ -72,8 +72,9 @@ PPT-King-Skill/
 │   ├── 02-生产流程.md               ← 11 步流程 + 8 条红线 + 关卡
 │   ├── 03-环境部署.md               ← 换机器怎么复原（依赖、路径、验证）
 │   ├── 04-工具手册.md               ← editor_sdk 80 个工具怎么调 + 15 个坑
-│   ├── 05-动效与切换.md             ← 动画工具 + Morph 手写 OOXML
-│   └── 06-卡片规范.md               ← 一张效果卡的七文件标准
+│   ├── 05-动效与切换.md             ← 动画工具 + Morph 手写 OOXML + 自动播放与 Ken Burns
+│   ├── 06-卡片规范.md               ← 一张效果卡的七文件标准
+│   └── 07-文字与字体.md             ← 字体名陷阱 + 三写规则 + 四级字号 + 排版纪律
 ├── _template/
 │   └── card.schema.md              ← 卡模板（新卡从这里复制）
 ├── effects/                        ← 效果卡本体，一张卡一个目录
@@ -91,6 +92,8 @@ PPT-King-Skill/
 │   ├── match.py                    ← 匹配器
 │   └── _selftest_*.json            ← 正负样本（回归测试用）
 ├── agents/                         ← 专家团 v2 角色定义（快照）
+├── skills/                         ← 专家包技能的镜像（仅收录与知识库强相关的）
+│   └── ppt-quality-check/          ← 质检技能：结构检查 + 字体/动效专项审计
 ├── references/
 │   └── skills-registry.md          ← 工具留/停/只读判据
 └── .gitignore

@@ -102,3 +102,20 @@
 - **GitHub**：main 分支 commit `4488dd7`（E21–E40 + 索引 + 构建器 + 比对图）；E37 返工后再推一次。
 - **IMA**：`PPTKING` 文件夹写入 `PPTKING-效果库-day2-E21-E40-完整复刻手册.md`（media_type=7）。
 - **成果目录**：`output/每日学做成品-E21-E40/`（`day2-二十效果合集.pptx` 26 页、`00-二十效果总览.jpg`、`单卡成品/`、`preview/`）。
+
+## 知识回写 · 字体/排版/动效（2026-11-27 14:55）
+
+当天从订单A 三页重制里提炼的结论，已回写进体系（**尚未推送 GitHub / IMA，待下次同步**）：
+
+| 文件 | 变更 |
+|---|---|
+| `docs/07-文字与字体.md` | **新建**：字体名陷阱（STSong≠华文中宋）、本机白名单、三写规则、四级字号、排版纪律、艺术字顺序、回读自检 |
+| `docs/05-动效与切换.md` | 追加 五/六/七：新建页默认无转场、动画默认要点击、Ken Burns 写法、回读四值；修正 `p159` 命名空间（2010→2015/09） |
+| `docs/03-环境部署.md` | 新增「二·五 字体清单（换机必查）」 |
+| `agents/ppt-aesthetic-director.md` | 字体硬标准改为白名单 + `STZhongsong`（原文误写 `STSong`=华文中宋） |
+| `agents/ppt-production-master.md` | 补丁 4（字体三写）/ 5（背景慢放大自动播）；故障表 +6 行；红线 +1 |
+| `agents/ppt-order-studio-team-lead.md` | 过闸门增第 ④ 项：`font_anim_audit.py` error=0 |
+| `agents/ppt-delivery-keeper.md` | 出水印前先跑审计（拦"字体不对/没切换"两类客诉） |
+| `skills/ppt-quality-check/` | 新增 `font_anim_audit.py`、`fix_font_anim.py`；SKILL.md 加专项章节 |
+
+验证：`final_before_polish.pptx` FAIL（6 页无转场 + STSong）→ `fix_font_anim.py` 后 PASS → COM 回读 `entry=3954 dur=1.2 anims=1`。
