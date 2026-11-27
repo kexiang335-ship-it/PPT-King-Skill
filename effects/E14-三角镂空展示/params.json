@@ -1,0 +1,35 @@
+{
+  "id": "E14",
+  "name": "三角镂空展示",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7576891519882803813",
+    "duration_s": null,
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7576891519882803813",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 三角形状拿下，复制一个旋转，垂直翻转调整位置 | 两个 `build_freeform` 三角形 |\n| 2 | 再次复制一个旋转，向右90度，压扁拉大 | 第三/四个三角形，调宽高比 |\n| 3 | 插入全屏矩形置于底层，按住CTRL先选矩形再选三角形，合并形状剪除 | 等效：照片上叠半透明白色多边形负形 |\n| 4 | 填充白色透明度10无线条 | `polygon(..., alpha=10)` |\n| 5 | 插入长图片置于底层，加入文案 | `pic_cover(HILLS)` + 左侧文案 |\n| 6 | 给图片添加直线动画，靠左开始，与上一动画同时持续10秒 | 动画参数写入 params |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

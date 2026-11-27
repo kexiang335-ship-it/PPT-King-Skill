@@ -1,0 +1,35 @@
+{
+  "id": "E19",
+  "name": "2026镂空数字结尾",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7592400040464813233",
+    "duration_s": null,
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7592400040464813233",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 插入矩形画板一半，再复制一个到下半 | 黑底矩形 |\n| 2 | 插入文本加大放中心，复制一个旁边备用 | `text(190pt)` |\n| 3 | 先选矩形再选文字，合并形状剪除备用；拉回来把它也剪了 | 文字镂空：用 `a:blipFill` 给文字填照片 |\n| 4 | 矩形填充黑色无线条，插入图片置于底层 | 黑底 + `SNOW` 照片 |\n| 5 | 复制这一页，矩形上下移出画板，拉大图片 | 第二页数字上移+黑色横条 |\n| 6 | 加入文案，最后加镶金边平滑展示 | Morph |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 1400,
+    "verified_entry_effect": 3954
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 2,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "E12",
+  "signature": {
+    "primary_component": "image",
+    "component_family": [
+      "image",
+      "freeform",
+      "textbox"
+    ],
+    "symmetry": "none",
+    "dominant_effect": "reveal",
+    "transition": "none",
+    "motion_driver": "coordinate_shift",
+    "background": "photo",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.04,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.04,
+    "grouped": 0.02,
+    "component_count": 0.06,
+    "text_orientation": 0.04,
+    "background": 0.2
+  },
+  "discriminators": [
+    "右侧斜切彩色人物+左侧灰度残影",
+    "青色斜带",
+    "红色书法大字",
+    "米白底"
+  ],
+  "discriminators_text": "1. 右侧斜切彩色人物；2. 左侧灰度残影；3. 青色斜纹带；4. 红色书法大字。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E09",
+      "why": "同为人物破格",
+      "how_to_tell": "E09 是彩色斜纹人物+红色小标题；E12 增加灰度残影与青色斜带"
+    }
+  ]
+}

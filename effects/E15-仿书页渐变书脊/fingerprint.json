@@ -1,0 +1,42 @@
+{
+  "id": "E15",
+  "signature": {
+    "primary_component": "rect",
+    "component_family": [
+      "rect",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "mirror",
+    "dominant_effect": "morph_shape",
+    "transition": "morph",
+    "motion_driver": "shape_shift",
+    "background": "solid",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.08,
+    "dominant_effect": 0.2,
+    "motion_driver": 0.16,
+    "transition": 0.12,
+    "grouped": 0.04,
+    "component_count": 0.06,
+    "text_orientation": 0.04,
+    "background": 0.1
+  },
+  "discriminators": [
+    "红色满版背景",
+    "白纸+阴影厚度",
+    "中央黑色渐变书脊",
+    "左文右图"
+  ],
+  "discriminators_text": "1. 红色满版；2. 白色书页带厚度阴影；3. 中央渐变书脊；4. 左文右图。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E02",
+      "why": "同为红/黑强对比",
+      "how_to_tell": "E02 是电影级镂空文字；E15 是书本双页"
+    }
+  ]
+}

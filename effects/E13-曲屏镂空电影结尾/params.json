@@ -1,0 +1,35 @@
+{
+  "id": "E13",
+  "name": "曲屏镂空电影结尾",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7580608612076417765",
+    "duration_s": null,
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7580608612076417765",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 插入矩形，再画个椭圆，在下面也复制一个 | `rect` + 2×`ellipse` |\n| 2 | 先选矩形再选椭圆，合并形状剪除得到曲平 | 布尔剪除 → 上下凹的曲带 |\n| 3 | 再画一个大矩形置于底层，同时选中曲平，合并形状组合，得到镂空形状，填充黑色 | 曲带 + 大矩形组合 → 黑色蒙版 |\n| 4 | 插入视频，调整大小位置并置于底层 | `pic_cover(SNOW)` 置于蒙版下 |\n| 5 | 把开始改成自动，加飞入动画，与上一动画同时持续10秒 | 两张同版式页 + Morph |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 10000,
+    "verified_entry_effect": 3954
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 2,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

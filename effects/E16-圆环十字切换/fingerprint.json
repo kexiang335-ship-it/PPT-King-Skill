@@ -1,0 +1,42 @@
+{
+  "id": "E16",
+  "signature": {
+    "primary_component": "donut",
+    "component_family": [
+      "donut",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "4fold_radial",
+    "dominant_effect": "rotation",
+    "transition": "morph",
+    "motion_driver": "group_rotation_increment",
+    "background": "photo_darkened",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.2,
+    "motion_driver": 0.2,
+    "transition": 0.14,
+    "grouped": 0.04,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.04
+  },
+  "discriminators": [
+    "深蓝湖景",
+    "左侧四段断开圆环",
+    "右侧Final Touches",
+    "平滑旋转连招"
+  ],
+  "discriminators_text": "1. 深蓝湖景；2. 左侧四段带缝圆环；3. 右侧英文大标题；4. 平滑旋转。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E11",
+      "why": "同为圆环+Morph",
+      "how_to_tell": "E11 是单个巨大黑环+雪山；E16 是四段环+湖景"
+    }
+  ]
+}

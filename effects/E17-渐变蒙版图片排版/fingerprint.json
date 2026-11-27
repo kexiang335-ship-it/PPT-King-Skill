@@ -1,0 +1,41 @@
+{
+  "id": "E17",
+  "signature": {
+    "primary_component": "image",
+    "component_family": [
+      "image",
+      "rect",
+      "textbox"
+    ],
+    "symmetry": "none",
+    "dominant_effect": "reveal",
+    "transition": "none",
+    "motion_driver": "coordinate_shift",
+    "background": "photo",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.18,
+    "symmetry": 0.04,
+    "dominant_effect": 0.24,
+    "motion_driver": 0.16,
+    "transition": 0.04,
+    "grouped": 0.04,
+    "component_count": 0.1,
+    "text_orientation": 0.04,
+    "background": 0.16
+  },
+  "discriminators": [
+    "金色麦田人物照片",
+    "左侧5层递减橙色透明蒙版",
+    "白色书法大字"
+  ],
+  "discriminators_text": "1. 麦田人像；2. 左侧5层橙色递减透明块；3. 白色书法标题。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E09",
+      "why": "都解决图片不够宽",
+      "how_to_tell": "E09 是斜切破格；E17 是多层渐变蒙版"
+    }
+  ]
+}

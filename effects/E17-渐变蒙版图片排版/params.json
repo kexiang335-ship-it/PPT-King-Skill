@@ -1,0 +1,35 @@
+{
+  "id": "E17",
+  "name": "渐变蒙版图片排版",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7681501588464737466",
+    "duration_s": null,
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7681501588464737466",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 图片不够宽，拉伸人物就长胖，文字放哪都不合适 | 插入 `wheat_farmer.jpg` 铺满 |\n| 2 | 画个矩形，点击吸管工具吸取图片颜色，无线条 | 取主色 `D98A16` |\n| 3 | 复制一个矩形压扁，多复制几个 | 5 个递减宽度矩形 |\n| 4 | 第一个透明度80，第二个60，第三个40，第四个20，第五个10 | `rect(alpha=80/60/40/20/10)` |\n| 5 | 加入文案 | 白色书法标题 + 正文 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

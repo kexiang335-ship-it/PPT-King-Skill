@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-27",
   "root": "D:/PPT-Order-Studio/library/effects",
   "techniques": [
     {
@@ -359,6 +359,261 @@
         "slides": 3
       },
       "source": "@猫创PPT / 7698951349879580323"
+    },
+    {
+      "id": "E12",
+      "folder": "E12-斜纹人物破格",
+      "name": "斜纹人物破格",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "image",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "结尾",
+        "目录"
+      ],
+      "keywords": [
+        "斜纹",
+        "人物破格",
+        "灰度残影",
+        "窄图"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "@猫创PPT / 7708723463423366629"
+    },
+    {
+      "id": "E13",
+      "folder": "E13-曲屏镂空电影结尾",
+      "name": "曲屏镂空电影结尾",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 2,
+      "engine": "python-pptx+COM",
+      "effect": "reveal",
+      "transition": "morph",
+      "primary_component": "image",
+      "symmetry": "mirror",
+      "scene": [
+        "封面",
+        "结尾",
+        "目录"
+      ],
+      "keywords": [
+        "曲屏",
+        "镂空",
+        "电影结尾",
+        "THANK YOU"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true
+      },
+      "source": "@猫创PPT / 7580608612076417765"
+    },
+    {
+      "id": "E14",
+      "folder": "E14-三角镂空展示",
+      "name": "三角镂空展示",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "mirror",
+      "scene": [
+        "封面",
+        "结尾",
+        "目录"
+      ],
+      "keywords": [
+        "三角镂空",
+        "白色斜线",
+        "山景"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "@猫创PPT / 7576891519882803813"
+    },
+    {
+      "id": "E15",
+      "folder": "E15-仿书页渐变书脊",
+      "name": "仿书页渐变书脊",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 2,
+      "engine": "python-pptx+COM",
+      "effect": "morph_shape",
+      "transition": "morph",
+      "primary_component": "rect",
+      "symmetry": "mirror",
+      "scene": [
+        "封面",
+        "结尾",
+        "目录"
+      ],
+      "keywords": [
+        "仿书页",
+        "书脊渐变",
+        "红色背景"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true
+      },
+      "source": "@猫创PPT / 7579842710157410161"
+    },
+    {
+      "id": "E16",
+      "folder": "E16-圆环十字切换",
+      "name": "圆环十字切换",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 4,
+      "engine": "python-pptx+COM",
+      "effect": "rotation",
+      "transition": "morph",
+      "primary_component": "donut",
+      "symmetry": "4fold_radial",
+      "scene": [
+        "封面",
+        "结尾",
+        "目录"
+      ],
+      "keywords": [
+        "圆环",
+        "十字剪除",
+        "平滑切换"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true
+      },
+      "source": "@猫创PPT / 7581750914375191857"
+    },
+    {
+      "id": "E17",
+      "folder": "E17-渐变蒙版图片排版",
+      "name": "渐变蒙版图片排版",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 1,
+      "engine": "python-pptx+COM",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "image",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "结尾",
+        "目录"
+      ],
+      "keywords": [
+        "渐变蒙版",
+        "透明度",
+        "麦田"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true
+      },
+      "source": "@猫创PPT / 7681501588464737466"
+    },
+    {
+      "id": "E18",
+      "folder": "E18-菱形镂空金边",
+      "name": "菱形镂空金边",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 2,
+      "engine": "python-pptx+COM",
+      "effect": "reveal",
+      "transition": "morph",
+      "primary_component": "freeform",
+      "symmetry": "4fold_radial",
+      "scene": [
+        "封面",
+        "结尾",
+        "目录"
+      ],
+      "keywords": [
+        "菱形镂空",
+        "草原",
+        "金边"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true
+      },
+      "source": "@猫创PPT / 7652166660166195441"
+    },
+    {
+      "id": "E19",
+      "folder": "E19-2026镂空数字结尾",
+      "name": "2026镂空数字结尾",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 2,
+      "engine": "python-pptx+COM",
+      "effect": "scale",
+      "transition": "morph",
+      "primary_component": "textbox",
+      "symmetry": "none",
+      "scene": [
+        "封面",
+        "结尾",
+        "目录"
+      ],
+      "keywords": [
+        "2026",
+        "数字镂空",
+        "图片填充"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true
+      },
+      "source": "@猫创PPT / 7592400040464813233"
+    },
+    {
+      "id": "E20",
+      "folder": "E20-紫色花瓣目录",
+      "name": "紫色花瓣目录",
+      "status": "done",
+      "difficulty": 2,
+      "pages": 2,
+      "engine": "python-pptx+COM",
+      "effect": "morph_shape",
+      "transition": "morph",
+      "primary_component": "freeform",
+      "symmetry": "6fold_radial",
+      "scene": [
+        "封面",
+        "结尾",
+        "目录"
+      ],
+      "keywords": [
+        "花瓣",
+        "莲花",
+        "目录",
+        "平滑"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true
+      },
+      "source": "@猫创PPT / 7619662804057281211"
     }
   ]
 }

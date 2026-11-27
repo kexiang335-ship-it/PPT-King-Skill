@@ -1,0 +1,41 @@
+{
+  "id": "E14",
+  "signature": {
+    "primary_component": "freeform",
+    "component_family": [
+      "freeform",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "mirror",
+    "dominant_effect": "reveal",
+    "transition": "none",
+    "motion_driver": "coordinate_shift",
+    "background": "photo",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.22,
+    "symmetry": 0.08,
+    "dominant_effect": 0.2,
+    "motion_driver": 0.16,
+    "transition": 0.04,
+    "grouped": 0.02,
+    "component_count": 0.06,
+    "text_orientation": 0.04,
+    "background": 0.18
+  },
+  "discriminators": [
+    "绿色山景",
+    "白色三角负形+两条白色斜线",
+    "左侧英文标题"
+  ],
+  "discriminators_text": "1. 山景照片；2. 白色三角负形与交叉斜线；3. 左侧英文大标题。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E18",
+      "why": "同为几何镂空+风景",
+      "how_to_tell": "E14 是三角+斜线；E18 是菱形网格+中文书法"
+    }
+  ]
+}

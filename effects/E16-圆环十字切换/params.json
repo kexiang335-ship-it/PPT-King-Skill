@@ -1,0 +1,35 @@
+{
+  "id": "E16",
+  "name": "圆环十字切换",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7581750914375191857",
+    "duration_s": null,
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7581750914375191857",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 剪切图片，图片或纹理填充剪贴板 | `pic_cover(LAKE)` |\n| 2 | 画个矩形渐变填充右侧透明度30，无线条 | `gradient` 透明 navy 蒙版 |\n| 3 | 插入圆环，再加一个十字形，拖动黄点调整粗细 | 4×`donut_sector`（留5°缝） |\n| 4 | 对齐水平居中、垂直居中；按住Shift先选圆环再选十字合并形状剪除 | 半径 r=218/136，圆心 (248,270) |\n| 5 | 旋转拉大移到左侧，阴影模糊30透明度20 | `shadow(blur=30,opacity=20)` |\n| 6 | 复制页旋转圆环换图片，后三页加平滑 | Morph 1400ms |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 1400,
+    "verified_entry_effect": 3954
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 4,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

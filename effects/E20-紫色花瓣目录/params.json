@@ -1,0 +1,35 @@
+{
+  "id": "E20",
+  "name": "紫色花瓣目录",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7619662804057281211",
+    "duration_s": null,
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7619662804057281211",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 插入圆形水平复制一个，合并形状相交 | 两椭圆相交得到花瓣轮廓 |\n| 2 | 渐变填充右侧透明度100，无线条 | `petal_points` + `gradient` |\n| 3 | 复制5个，第一个旋转-60°，第二个-30°，第四30°，第五60° | `petal_points` 绕 (480,350) 旋转 |\n| 4 | 把它们组合变成完整花朵，加入目录文字 | 5 花瓣扇形排布 + 文字 |\n| 5 | 复制这页，花瓣角度都归零，对齐水平/垂直居中 | 第二页 stack 模式 |\n| 6 | 第二页加金边平滑展示 | Morph |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 1400,
+    "verified_entry_effect": 3954
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 2,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

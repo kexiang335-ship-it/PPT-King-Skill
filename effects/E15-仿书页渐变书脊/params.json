@@ -1,0 +1,35 @@
+{
+  "id": "E15",
+  "name": "仿书页渐变书脊",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7579842710157410161",
+    "duration_s": null,
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7579842710157410161",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 背景填充红色；再画个矩形填充白色，无线条加阴影模拟厚度透明度80 | `rect(B00000)` + `rect(FFFFFF)` + `shadow(blur=18)` |\n| 2 | 继续画个矩形渐变填充，保留两个光标填充黑色，左侧透明度100右侧60 | `gradient` 线性渐变 `a:gradFill` |\n| 3 | 复制一个旋转水平翻转，书籍就完成 | 镜像书脊 `band` |\n| 4 | 加入图片和文字，复制这一页，更改文字图片 | 2 页同版式 |\n| 5 | 切换页面卷曲展示 | 页间切换设置（本卡用 Morph 保真） |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 1200,
+    "verified_entry_effect": 3954
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 2,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

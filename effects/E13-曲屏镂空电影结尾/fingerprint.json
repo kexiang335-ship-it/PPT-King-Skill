@@ -1,0 +1,42 @@
+{
+  "id": "E13",
+  "signature": {
+    "primary_component": "image",
+    "component_family": [
+      "image",
+      "freeform",
+      "textbox"
+    ],
+    "symmetry": "mirror",
+    "dominant_effect": "reveal",
+    "transition": "morph",
+    "motion_driver": "coordinate_shift",
+    "background": "solid",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.18,
+    "symmetry": 0.06,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.16,
+    "transition": 0.14,
+    "grouped": 0.04,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.12
+  },
+  "discriminators": [
+    "纯黑背景",
+    "左侧上下内凹曲带照片",
+    "右侧THANK YOU英文",
+    "电影级结尾"
+  ],
+  "discriminators_text": "1. 纯黑背景；2. 左侧上下内凹曲带照片；3. 右侧白色 THANK YOU。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E19",
+      "why": "同为电影级黑底结尾",
+      "how_to_tell": "E19 是镂空数字2026；E13 是曲带照片+英文感谢"
+    }
+  ]
+}

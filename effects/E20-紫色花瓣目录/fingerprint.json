@@ -1,0 +1,42 @@
+{
+  "id": "E20",
+  "signature": {
+    "primary_component": "freeform",
+    "component_family": [
+      "freeform",
+      "textbox",
+      "rect"
+    ],
+    "symmetry": "6fold_radial",
+    "dominant_effect": "morph_shape",
+    "transition": "morph",
+    "motion_driver": "group_rotation_increment",
+    "background": "solid",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "黑底",
+    "5片紫色渐变花瓣扇形莲花",
+    "粉色目录文字",
+    "花瓣归零平滑"
+  ],
+  "discriminators_text": "1. 纯黑背景；2. 5片紫色渐变花瓣组成莲花；3. 粉色目录文字；4. 归零平滑。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E10",
+      "why": "同为花朵造型",
+      "how_to_tell": "E10 是四角鲜花三层错位；E20 是5瓣紫色莲花+目录文字"
+    }
+  ]
+}

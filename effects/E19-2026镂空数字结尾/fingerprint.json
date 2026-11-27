@@ -1,0 +1,42 @@
+{
+  "id": "E19",
+  "signature": {
+    "primary_component": "textbox",
+    "component_family": [
+      "textbox",
+      "image",
+      "rect"
+    ],
+    "symmetry": "none",
+    "dominant_effect": "scale",
+    "transition": "morph",
+    "motion_driver": "coordinate_shift",
+    "background": "solid",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.04,
+    "dominant_effect": 0.2,
+    "motion_driver": 0.2,
+    "transition": 0.14,
+    "grouped": 0.02,
+    "component_count": 0.06,
+    "text_orientation": 0.04,
+    "background": 0.1
+  },
+  "discriminators": [
+    "黑底",
+    "超大2026数字内填雪山照片",
+    "上下黑色横条",
+    "电影结尾"
+  ],
+  "discriminators_text": "1. 纯黑背景；2. 超大数字内填照片；3. 上下黑条。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E13",
+      "why": "同为黑底电影结尾",
+      "how_to_tell": "E13 是曲带照片；E19 是镂空数字"
+    }
+  ]
+}

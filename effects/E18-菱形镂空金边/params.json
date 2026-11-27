@@ -1,0 +1,35 @@
+{
+  "id": "E18",
+  "name": "菱形镂空金边",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7652166660166195441",
+    "duration_s": null,
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7652166660166195441",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 复制多个菱形 | `polygon` 四点菱形 ×3 |\n| 2 | 插入矩形，按CTRL先选矩形再选菱形，合并形状剪除 | 等效：草坪照上叠半透明白色菱形 |\n| 3 | 填充白色透明度20，无线条，再加阴影 | `alpha=20` + `shadow` |\n| 4 | 插入视频素材，开始改自动，置于底层做背景 | `pic_cover(GREEN)` |\n| 5 | 再加入文字 | 绿色书法标题 + 胶囊标签 |\n| 6 | 平滑切换到下一页 | Morph |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 1200,
+    "verified_entry_effect": 3954
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 2,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

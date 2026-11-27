@@ -1,0 +1,35 @@
+{
+  "id": "E12",
+  "name": "斜纹人物破格",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7708723463423366629",
+    "duration_s": null,
+    "replicated_at": "2026-11-27",
+    "narration": true,
+    "video_id": "7708723463423366629",
+    "note": ""
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话 | PPT 操作 |\n|---|---|---|\n| 1 | 图片不够宽，拉伸人物就长胖 | 插入窄图 `person_worker.jpg` |\n| 2 | 插入斜纹形状，向右旋转90°两次挪到右侧 | `build_freeform` 画平行四边形 [(600,0),(960,0),(960,540),(340,540)] |\n| 3 | 按CTRL先选图片再选形状，合并形状相交 | 原生路线：图片上叠左侧同背景色多边形完成剪除；等价几何结果 |\n| 4 | 再次插入原图，饱和度0，透明度80 | `pic_cover(GRAY, alpha=26)` + 灰度素材 |\n| 5 | 加入文案 | 红色书法标题 + 正文 + 胶囊标签 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "assets": {
+    "generated": false
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}
