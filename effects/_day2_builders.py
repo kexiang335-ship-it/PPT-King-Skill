@@ -26,7 +26,7 @@ PURPLE = os.path.join(LIB, "bg6.jpg")
 
 
 def finish2(prs, out_dir, eid, name, vid, narration, steps, pitfalls, indicators,
-            variants, fp, transition="none", morph_ms=0, src_note=""):
+            variants, fp, transition="none", morph_ms=0, src_note="", author="@猫创PPT"):
     card_dir = os.path.join(EFFECTS, out_dir)
     ref_dir = os.path.join(card_dir, "ref")
     cmp_dir = os.path.join(card_dir, "compare")
@@ -65,7 +65,7 @@ def finish2(prs, out_dir, eid, name, vid, narration, steps, pitfalls, indicators
         json.dump(fp, f, ensure_ascii=False, indent=2)
     md = f"""# {eid} · {name}
 
-> 教程还原：@猫创PPT · https://www.douyin.com/video/{vid} · 旁白：{'有' if narration else '无旁白，步骤为推断'}。
+> 教程还原：{author} · https://www.douyin.com/video/{vid} · 旁白：{'有' if narration else '无旁白，步骤为推断'}。
 
 ## 一、一眼识别
 {fp['discriminators_text']}

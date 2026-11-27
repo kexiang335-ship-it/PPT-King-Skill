@@ -262,42 +262,164 @@ def build_E36():
         src_note="无旁白，步骤为推断（联系表显示：金色渐变图填充文字）")
 
 
-# ---------------- E37 镂空文字电影开场 ----------------
+# ---------------- E37 环绕式文字排版 ----------------
+def _grad_el(stops, angle=0):
+    """构造 a:gradFill 元素；stops=[(pos,color,opacity)]。"""
+    gf = etree.Element(qn("a:gradFill"))
+    gf.set("flip", "none"); gf.set("rotWithShape", "1")
+    gsl = etree.SubElement(gf, qn("a:gsLst"))
+    for pos, color, op in stops:
+        gs = etree.SubElement(gsl, qn("a:gs"))
+        gs.set("pos", str(int(pos)))
+        sr = etree.SubElement(gs, qn("a:srgbClr"))
+        sr.set("val", color)
+        if op < 100:
+            al = etree.SubElement(sr, qn("a:alpha"))
+            al.set("val", str(int(op * 1000)))
+    lin = etree.SubElement(gf, qn("a:lin"))
+    lin.set("ang", str(int(angle * 60000))); lin.set("scaled", "0")
+    return gf
+
+
+def line_gradient(shp, stops, angle=0, width=1.25):
+    """形状描边渐变（a:ln/a:gradFill），教程里"线条改渐变线"用。"""
+    ln = shp.line._get_or_add_ln()
+    for tag in ("a:solidFill", "a:noFill", "a:gradFill", "a:pattFill"):
+        for old in ln.findall(qn(tag)):
+            ln.remove(old)
+    ln.insert(0, _grad_el(stops, angle))
+    ln.set("w", str(int(width * PT)))
+
+
+def run_gradient(run, stops, angle=0):
+    """文字渐变填充（a:rPr/a:gradFill），小标题跟进主色用。"""
+    rPr = run.font._rPr
+    for tag in ("a:solidFill", "a:gradFill", "a:noFill", "a:pattFill"):
+        for old in rPr.findall(qn(tag)):
+            rPr.remove(old)
+    gf = _grad_el(stops, angle)
+    lat = rPr.find(qn("a:latin"))
+    if lat is not None:
+        lat.addprevious(gf)
+    else:
+        rPr.append(gf)
+
+
+def shape_blip_fill(shp, img_path):
+    """形状图片或纹理填充（教程第 6 步：剪切图片 → 剪贴板填充）。"""
+    rid = shp.part.get_or_add_image_part(img_path)[1]
+    spPr = shp._element.spPr
+    for tag in ("a:solidFill", "a:noFill", "a:gradFill", "a:blipFill", "a:pattFill"):
+        for old in spPr.findall(qn(tag)):
+            spPr.remove(old)
+    bf = etree.Element(qn("a:blipFill"))
+    bf.set("dpi", "0"); bf.set("rotWithShape", "1")
+    blip = etree.SubElement(bf, qn("a:blip"))
+    blip.set(qn("r:embed"), rid)
+    etree.SubElement(bf, qn("a:stretch")).append(etree.Element(qn("a:fillRect")))
+    ln = spPr.find(qn("a:ln"))
+    if ln is not None:
+        ln.addprevious(bf)
+    else:
+        spPr.append(bf)
+
+
 def build_E37():
+    """环绕式文字排版：中心渐变圆 + 渐变细圆环 + 环绕圆点 + 放射文字块。"""
+    # 中心圆的图片填充要按方形裁一次，否则 stretch 拉伸会把人像压扁
+    sq = os.path.join(LIB, "e37_portrait_square.jpg")
+    if not os.path.exists(sq):
+        from PIL import Image as _Im
+        _im = _Im.open(os.path.join(LIB, "person_worker.jpg")).convert("RGB")
+        _s = min(_im.size)
+        _l = (_im.width - _s) // 2
+        _t = int((_im.height - _s) * 0.35)
+        _im.crop((_l, _t, _l + _s, _t + _s)).resize((600, 600), _Im.LANCZOS).save(sq, "JPEG", quality=92)
     prs = Presentation(); prs.slide_width, prs.slide_height = Pt(W), Pt(H)
-    for idx, off in enumerate([0, -40]):
+    BLUE = [(0, "59A5E8", 100), (100000, "1B4FA8", 100)]
+    CX, CY, R = 480, 235, 160
+    heads = [("突发性极强", "致死人数多，存活率低（不足 1%）。\n多发于中老年群体，年轻人也\n并非高枕无忧。", 110, 132, PP_ALIGN.RIGHT),
+             ("死亡率极高", "心脏骤停发生后，抢救成功率\n不足 1%，黄金 4 分钟是唯一\n窗口期。", 110, 286, PP_ALIGN.RIGHT),
+             ("诱因多为日常场景", "过度劳累、情绪激动、暴饮\n暴食、寒冷刺激，都是常见\n触发因素。", 645, 132, PP_ALIGN.LEFT),
+             ("可预防性突出", "控制三高、戒烟限酒、规律\n作息，能显著降低发病风险。", 645, 286, PP_ALIGN.LEFT)]
+    for mode in ("icon", "photo"):
         s = blank(prs)
-        rect(s, 0, 0, W, H, "0A0E12")
-        # 蓝色错位条（矩形剪除文字的近似：蓝条+黑字）
-        rect(s, 60 + off, 200, 520, 90, "1C5A78", name="bar1")
-        rect(s, 230 - off, 270, 520, 90, "1C5A78", name="bar2")
-        t = text(s, 100 + off, 215, 600, 80, "POWERPOINT", 54, "0A0E12", True,
-                 font="Arial Black", name="cutword")
-        if idx == 1:
-            # 图片填充文字（镂空透出风景）
-            try:
-                text_picture_fill(t, NIGHT)
-            except Exception:
-                pass
-        text(s, 60, 60, 200, 30, "FILM OPENING", 13, "88AABB", font="Arial")
-        text(s, 60, 430, 500, 40, "镂空文字 · 电影感开场", 18, "DDDDDD", font="STKaiti")
+        rect(s, 0, 0, W, H, "FFFFFF", name="bg")
+        # 装饰圆环：无线条 + 渐变填充（左端全透明 → 右端淡淡可见）
+        deco = ellipse(s, 730, 60, 300, 300, "2D6FB8", name="deco_ring")
+        gradient(deco, [(0, "7FB3E8", 0), (100000, "2D6FB8", 5)], angle=0)
+        text(s, 60, 32, 840, 30, "预防心源性猝死：读懂身体预警，守住生命防线", 24, "1A1A1A",
+             True, align=PP_ALIGN.CENTER, name="title")
+        # 主干：细渐变圆环
+        ring = ellipse(s, CX - R, CY - R, 2 * R, 2 * R, None, name="thin_ring")
+        ring.fill.background()
+        line_gradient(ring, [(0, "1B4FA8", 18), (60000, "59A5E8", 85), (100000, "1B4FA8", 18)],
+                      angle=45, width=1.25)
+        # 放射文字块 + 连接短线
+        for head, body, x, y, al in heads:
+            w = 205
+            tb = text(s, x, y, w, 18, head, 12.5, "2D6FB8", True, align=al, name="head")
+            run_gradient(tb.text_frame.paragraphs[0].runs[0], BLUE, angle=0)
+            text(s, x, y + 21, w, 58, body, 7.5, "8A9099", align=al, spacing=1.25, name="body")
+        # 底部一块
+        tb = text(s, 355, 398, 250, 18, "病因隐蔽性高", 12.5, "2D6FB8", True,
+                  align=PP_ALIGN.CENTER, name="head_bottom")
+        run_gradient(tb.text_frame.paragraphs[0].runs[0], BLUE, angle=0)
+        text(s, 355, 419, 250, 40, "多数患者无明确心脏病史，首发即猝死，\n预警信号微弱到常被忽略。",
+             7.5, "8A9099", align=PP_ALIGN.CENTER, spacing=1.25, name="body_bottom")
+        # 四个环绕圆点（直径 9，压在圆环上，45° 方位）
+        for ang in (150, 30, 210, 330):
+            dx = CX + (R + 4) * math.cos(math.radians(ang))
+            dy = CY - (R + 4) * math.sin(math.radians(ang))
+            d = ellipse(s, dx - 5.5, dy - 5.5, 11, 11, "1B4FA8", name="dot")
+            d.line.fill.background()
+        # 中心圆
+        core = ellipse(s, CX - 95, CY - 95, 190, 190, "1B4FA8", name="core")
+        gradient(core, BLUE, angle=0)
+        shadow(core, blur=22, dist=7, opacity=16)
+        if mode == "icon":
+            rect(s, CX - 9, CY - 40, 18, 62, "FFFFFF", name="cross_v")
+            rect(s, CX - 34, CY - 18, 68, 18, "FFFFFF", name="cross_h")
+            text(s, CX - 95, CY + 26, 190, 30, "5 大要点", 16, "FFFFFF", True,
+                 align=PP_ALIGN.CENTER, name="core_label")
+        else:
+            shape_blip_fill(core, sq)
     steps = """| 步 | 教程原话 | PPT 操作 |
 |---|---|---|
-| 1 | 画长条矩形对齐画布 | bar1/bar2 错位蓝条 |
-| 2 | 插入文本框输入 POWERPOINT | `text` Arial Black |
-| 3 | 矩形剪除文字改变文字填充 | 文字图片填充近似镂空 |
-| 4 | 调整无轮廓，插入图片置底 | NIGHT 风景填充文字 |
-| 5 | 加平滑切换 | Morph |"""
-    return finish2(prs, "E37-镂空文字电影开场", "E37", "镂空文字电影开场",
-        "7680547043051375881", False, steps,
-        "| 现象 | 真因 | 解法 |\n|---|---|---|\n| 剪除无法脚本化 | COM 布尔不稳定 | 文字图片填充近似 |\n| 黑字看不见 | 蓝条太深 | 亮蓝 1C5A78 |",
-        "| 指标 | 区间 | 测量 |\n|---|---|---|\n| 错位条 | 2 | rect 计数 |\n| 文字图填充 | 1处 | blipFill |\n| 页数 | 2 | PNG 数 |",
-        "换文字、换风景图、改条颜色。",
-        fp_make("E37", "textbox", ["textbox", "rect", "picture"], "none",
-                "typography", "cutout_text", "morph", "solid",
-                ["深色底", "错位蓝条", "镂空文字透出风景", "电影开场氛围"]),
-        transition="morph", morph_ms=1400,
-        src_note="无旁白，步骤为推断（联系表显示：矩形剪除文字+图片填充+平滑）")
+| 1 | 先画一个正圆，改为无线条，选择渐变填充，左边光圈浅蓝色，右边光圈深蓝色 | `ellipse` + `gradient` 0°→90° 双色 |
+| 2 | 按住 Ctrl 拖动复制并放大圆形，选择无填充、线条改为渐变线，只保留首尾两个光圈，左右光圈同色；左边光圈透明度 100、位置 20 | `line_gradient`（a:ln/a:gradFill，1.25pt） |
+| 3 | 选中两个形状点击中心对齐，把形状移动到页面中间 | 圆环与中心圆同心，圆心 (480,235) |
+| 4 | 再复制大圆并缩小小圆叠放在线条上，多复制几个小圆围绕线条平均分散 | 4 个 11px `dot`，45° 方位贴在环上（按 R+4 极坐标算） |
+| 5 | 放上文字内容，选中每段话的小标题，填充跟圆形相同的渐变色 | 小标题 `run_gradient`，正文 7.5pt 灰 |
+| 6 | 圆形中间很空：复制一个圆、插入图片，右键剪切图片，选中圆形点图片或纹理填充剪贴板，重叠再置于底层 | `shape_blip_fill`（a:blipFill/stretch） |
+| 7 | 把上方圆形透明度拉高，放上图标提升可视化 | 第 1 页中心圆放白色十字图标 + "5 大要点" |
+| 8 | 绘制圆环装饰，无线条、渐变填充，左光圈透明度 100、右 90，先水平居中再垂直居中 | `deco_ring` 300px，透明度 0→5% |"""
+    pitfalls = """| 现象 | 真因 | 解法 |
+|---|---|---|
+| 圆环描述不出来 | 教程说"线条改渐变线"，实际是 `a:ln` 下挂 `a:gradFill`，不是给线条换纯色 | `line_gradient()` 在 `a:ln` 首位插 `a:gradFill` |
+| 圆环两端发灰 | 只给首尾两个光圈且都 100% 不透明 | 两端各给 18% 透明度，中段 85% |
+| 小标题渐变不生效 | 渐变写在 `a:solidFill` 位置，被 `a:latin` 挤到非法顺序 | `run_gradient()` 插在 `a:latin` 之前 |
+| 图片填充后圆变扁 | 只给 `a:blipFill` 没给 `a:stretch/fillRect` | `shape_blip_fill()` 补 stretch 拉伸 |
+| 环绕点不在圆上 | 按像素硬摆，径不对 | 按 `R+4` 极坐标算 4 个 45° 方位 |"""
+    indicators = """| 指标 | 区间 | 测量 |
+|---|---|---|
+| 中心圆直径 | 190px（占画布宽 19.8%） | 导出图量像素 |
+| 细圆环直径 | 320px，与圆心同心（偏差 0） | 圆心坐标比对 |
+| 环绕圆点数 | 4 个 11px，45° 方位均布 | 极坐标计算 |
+| 文字块数 | 5（左 2 / 右 2 / 下 1） | textbox 计数 |
+| 标题字号 | 24pt 加粗；中心字 16pt | rPr sz |
+| 装饰圆环 | 300px，透明度 0→5% | gradFill alpha |
+| 页数 | 2（图标版 / 图片填充版） | PNG 数 |"""
+    variants = "换主色（深蓝→墨绿/酒红）、换中心图、圆点改 6 个（60° 均布）、文字块减到 4 块做四象限版式。"
+    return finish2(prs, "E37-环绕式文字排版", "E37", "环绕式文字排版",
+        "7630815053314428187", True, steps, pitfalls, indicators, variants,
+        fp_make("E37", "ellipse", ["ellipse", "textbox", "line"], "radial",
+                "radial_layout", "static", "none", "solid",
+                ["白色底", "中心渐变圆", "细渐变圆环", "环绕小圆点", "放射状文字块"],
+                conf=["E23", "E39"]),
+        transition="none", morph_ms=0,
+        author="@WPS PPT办公技巧",
+        src_note="作者 @WPS PPT办公技巧（WPS 演示录制）；旁白逐步讲完全部操作，无 AI/插件/网站转换步骤。")
 
 
 # ---------------- E38 古风文字浮动 ----------------

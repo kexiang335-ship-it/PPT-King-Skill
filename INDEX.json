@@ -1065,31 +1065,34 @@
     },
     {
       "id": "E37",
-      "folder": "E37-镂空文字电影开场",
-      "name": "镂空文字电影开场",
+      "folder": "E37-环绕式文字排版",
+      "name": "环绕式文字排版",
       "status": "done",
       "difficulty": 2,
       "pages": 2,
-      "engine": "python-pptx+COM",
-      "effect": "typography",
-      "transition": "morph",
-      "primary_component": "textbox",
-      "symmetry": "none",
+      "engine": "python-pptx",
+      "effect": "radial_layout",
+      "transition": "none",
+      "primary_component": "ellipse",
+      "symmetry": "radial",
       "scene": [
-        "封面",
-        "文字特效",
-        "过渡"
+        "纯文字信息页",
+        "5大要点",
+        "健康/科普",
+        "结构说明"
       ],
       "keywords": [
-        "深色底",
-        "错位蓝条",
-        "镂空文字透出风景"
+        "白色底",
+        "中心渐变圆",
+        "细渐变圆环",
+        "环绕小圆点",
+        "放射文字块",
+        "图片填充中心圆"
       ],
       "verified": {
-        "entry_effect": 3954,
         "render_checked": true
       },
-      "source": "https://www.douyin.com/video/7680547043051375881"
+      "source": "@WPS PPT办公技巧 / 7630815053314428187"
     },
     {
       "id": "E38",

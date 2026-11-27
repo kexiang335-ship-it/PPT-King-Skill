@@ -144,7 +144,12 @@ def gradient(shape, stops, angle=0):
     lin = etree.SubElement(gf, qn("a:lin"))
     lin.set("ang", str(int(angle * 60000)))
     lin.set("scaled", "0")
-    spPr.insert(1, gf)
+    # 必须落在几何之后、a:ln 之前，否则 PowerPoint 判为非法顺序而丢填充
+    ln = spPr.find(qn("a:ln"))
+    if ln is not None:
+        ln.addprevious(gf)
+    else:
+        spPr.append(gf)
 
 
 def shadow(shape, blur=20, dist=6, direction=5400000, opacity=30):

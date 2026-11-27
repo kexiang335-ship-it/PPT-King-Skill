@@ -1,0 +1,40 @@
+{
+  "id": "E37",
+  "signature": {
+    "primary_component": "ellipse",
+    "component_family": [
+      "ellipse",
+      "textbox",
+      "line"
+    ],
+    "symmetry": "radial",
+    "dominant_effect": "radial_layout",
+    "transition": "none",
+    "motion_driver": "static",
+    "background": "solid",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "白色底",
+    "中心渐变圆",
+    "细渐变圆环",
+    "环绕小圆点",
+    "放射状文字块"
+  ],
+  "discriminators_text": "白色底；中心渐变圆；细渐变圆环；环绕小圆点；放射状文字块。命中3条即判定。",
+  "confusable_with": [
+    "E23",
+    "E39"
+  ]
+}
