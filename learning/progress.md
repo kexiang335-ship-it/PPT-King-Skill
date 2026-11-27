@@ -55,3 +55,9 @@
 - 每页已用 PowerPoint COM 导出 1600×900 PNG，存于各卡 `compare/pNN.png`，并与 `ref/ref_final.jpg` 目视比对。
 - 全部素材来自教程干净帧/库内素材，避开文字区；无 AI 生图、无 SVG 编译、无整页贴图。
 - 索引 INDEX.md / INDEX.json 已追加至 E20（共 20 卡）。
+
+### day1 同步回执（2026-11-27）
+
+- **GitHub**：私有仓库 `kexiang335-ship-it/PPT-King-Skill` main 分支，增量推送 commit `029be98`（E12–E20 + INDEX + 共用构建器 + 比对图）。
+- **IMA**：知识库「PPT接单」→ `PPTKING` 文件夹已写入 `PPTKING-效果库-day1-E12-E20-完整复刻手册.md`（17373 字节，media_type=7 已验证）。
+- **本地**：`library/effects/_shared_day1.py` + `_day1_builders.py` 为共用原生构建器；9 张卡的 build.py 均可独立重放。
