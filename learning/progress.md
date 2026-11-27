@@ -105,7 +105,7 @@
 
 ## 知识回写 · 字体/排版/动效（2026-11-27 14:55）
 
-当天从订单A 三页重制里提炼的结论，已回写进体系（**尚未推送 GitHub / IMA，待下次同步**）：
+当天从订单A 三页重制里提炼的结论，已回写进体系并完成双通道同步：
 
 | 文件 | 变更 |
 |---|---|
@@ -119,3 +119,10 @@
 | `skills/ppt-quality-check/` | 新增 `font_anim_audit.py`、`fix_font_anim.py`；SKILL.md 加专项章节 |
 
 验证：`final_before_polish.pptx` FAIL（6 页无转场 + STSong）→ `fix_font_anim.py` 后 PASS → COM 回读 `entry=3954 dur=1.2 anims=1`。
+
+### 同步回执（2026-11-27 14:58）
+
+- **GitHub**：main 提交 `4cbbf4c` —— `docs/07-文字与字体.md`（新增）、`docs/05`、`docs/03`、`README.md`、4 个 agents、`learning/progress.md`，以及新增的 `skills/ppt-quality-check/`（SKILL.md + 3 个脚本）。远端 blob 已核验：docs/07 = 8977B，skills 目录 4 文件齐全。
+- **IMA**：知识库「PPT接单」→ `PPTKING` 文件夹新增 `07-文字与字体.md`(8977B)、`05-动效与切换.md`(9976B)、`03-环境部署.md`(6299B)，`media_state=2 / parse_progress=100`。
+- **专家包副本**：`plugins/marketplaces/my-experts/ppt-order-studio` 与 `plugins/cache/my-experts/ppt-order-studio/2.6.0` 下的 agents、skills 已同步，md5 四处一致。
+- 口径提醒：GitHub/IMA 是**知识快照**；真正被加载的是插件目录的 agents/skills。重打包 `ppt-order-studio.zip` 前，先把这两处副本回灌，否则重装会覆盖回旧版。
