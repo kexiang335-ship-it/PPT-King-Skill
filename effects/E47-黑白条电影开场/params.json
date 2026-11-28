@@ -1,0 +1,36 @@
+{
+  "id": "E47",
+  "name": "黑白条电影开场",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7680013689794125754",
+    "replicated_at": "2026-11-28",
+    "narration": true,
+    "video_id": "7680013689794125754",
+    "note": "旁白完整；两页对应黑条在内/移出画板两个状态。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 矩形就在眼下填充改为黑色无线条 | 上下两条黑色矩形 `rect(fill=000000)` |\n| 2 | 按住CTRL复制一个到下半 | 复制下黑条 |\n| 3 | 插入图片把它拉大，右键置于底层做背景 | 晨雾山景满版置于底层 |\n| 4 | 复制这一页恢复图片大小，矩形上下移出画板 | 第二页黑条移出画板 |\n| 5 | 再加入标题 | 白色书法 `新时代的追梦人` |\n| 6 | 给第二页添加切换平滑 | `morph(prs, 1000)` |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 1000,
+    "verified_entry_effect": 3954
+  },
+  "native_animation": "",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 2,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

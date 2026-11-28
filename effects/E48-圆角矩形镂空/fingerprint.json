@@ -1,0 +1,42 @@
+{
+  "id": "E48",
+  "signature": {
+    "primary_component": "freeform",
+    "component_family": [
+      "freeform",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "4fold_radial",
+    "dominant_effect": "reveal",
+    "transition": "none",
+    "motion_driver": "scale",
+    "background": "photo",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "山湖照片满版",
+    "X形白色镂空框",
+    "左上角深棕衬线英文",
+    "半透明白幕"
+  ],
+  "discriminators_text": "山湖照片满版；X形白色镂空框；左上角深棕衬线英文；半透明白幕。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E29",
+      "why": "都是镂空框",
+      "how_to_tell": "E29 是缺角矩形网格；E48 是X形白框+荷叶"
+    }
+  ]
+}

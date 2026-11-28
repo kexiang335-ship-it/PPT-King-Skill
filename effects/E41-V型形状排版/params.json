@@ -1,0 +1,36 @@
+{
+  "id": "E41",
+  "name": "V型形状排版",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7589472145416300794",
+    "replicated_at": "2026-11-28",
+    "narration": true,
+    "video_id": "7589472145416300794",
+    "note": "旁白完整：饱和度0+透明度80+剪贴板填充；素材从成品帧裁切，避开字幕。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 图片不够宽，拉伸人物就长胖，V型形状来救场 | 用 `pic_cover` 满版放木工照片 |\n| 2 | 先选图片再选形状，合并形状相交放入原图 | `polygon()` 画右向 V 形 `a:custGeom`，再 `shape_blip_fill()` 把原图填进 V 形 |\n| 3 | 在图片格式里饱和度调整为0，透明度80 | 底层副本 `a:satMod=0` + `pic_alpha(20)` 得到灰度残影 |\n| 4 | 右键剪切图片或纹理填充剪贴板抠出人物重叠 | 形状图片填充 = 剪贴板填充的原生等价实现 |\n| 5 | 最后加入文案展示 | 左上棕色书法标题 + 两行说明 + 两枚橙色按钮 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

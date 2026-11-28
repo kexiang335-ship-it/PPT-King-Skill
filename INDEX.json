@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-28",
   "root": "D:/PPT-Order-Studio/library/effects",
   "techniques": [
     {
@@ -1177,6 +1177,285 @@
         "render_checked": true
       },
       "source": "https://www.douyin.com/video/7670467506616323195"
+    },
+    {
+      "id": "E41",
+      "folder": "E41-V型形状排版",
+      "name": "V型形状排版",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "none",
+      "scene": [
+        "V型形状排版",
+        "封面/目录/转场"
+      ],
+      "keywords": [
+        "V形",
+        "斜切",
+        "人物",
+        "灰度残影",
+        "文案",
+        "木工"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7589472145416300794"
+    },
+    {
+      "id": "E42",
+      "folder": "E42-三图弧形轮播",
+      "name": "三图弧形轮播",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "image",
+      "symmetry": "mirror",
+      "scene": [
+        "三图弧形轮播",
+        "封面/目录/转场"
+      ],
+      "keywords": [
+        "三图",
+        "轮播",
+        "弧形",
+        "白色弧带",
+        "旅行",
+        "直线路径"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7579072450232863353"
+    },
+    {
+      "id": "E43",
+      "folder": "E43-数字条动态抽拉",
+      "name": "数字条动态抽拉",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 2,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "morph",
+      "primary_component": "rect",
+      "symmetry": "none",
+      "scene": [
+        "数字条动态抽拉",
+        "封面/目录/转场"
+      ],
+      "keywords": [
+        "数字条",
+        "抽拉",
+        " Annual Plan",
+        "平滑",
+        "雪山",
+        "编号"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7644969307450022065"
+    },
+    {
+      "id": "E44",
+      "folder": "E44-三角镂空封面",
+      "name": "三角镂空封面",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "none",
+      "scene": [
+        "三角镂空封面",
+        "封面/目录/转场"
+      ],
+      "keywords": [
+        "三角",
+        "镂空",
+        "白色负形",
+        "斜线",
+        "星空",
+        "封面"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7590739322238154993"
+    },
+    {
+      "id": "E45",
+      "folder": "E45-红色渐变遮罩",
+      "name": "红色渐变遮罩",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "rect",
+      "symmetry": "none",
+      "scene": [
+        "红色渐变遮罩",
+        "封面/目录/转场"
+      ],
+      "keywords": [
+        "红色",
+        "渐变蒙版",
+        "舞狮",
+        "非遗",
+        "书法字",
+        "放大缩小"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7660323389957177009"
+    },
+    {
+      "id": "E46",
+      "folder": "E46-双半圆多图分隔",
+      "name": "双半圆多图分隔",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "image",
+      "symmetry": "mirror",
+      "scene": [
+        "双半圆多图分隔",
+        "封面/目录/转场"
+      ],
+      "keywords": [
+        "半圆",
+        "多图",
+        "社区",
+        "红弧",
+        "照片排版",
+        "路径动画"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7632538421965454449"
+    },
+    {
+      "id": "E47",
+      "folder": "E47-黑白条电影开场",
+      "name": "黑白条电影开场",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 2,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "morph",
+      "primary_component": "rect",
+      "symmetry": "mirror",
+      "scene": [
+        "黑白条电影开场",
+        "封面/目录/转场"
+      ],
+      "keywords": [
+        "黑条",
+        "电影开场",
+        "山景",
+        "平滑",
+        "书法字",
+        "转场"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7680013689794125754"
+    },
+    {
+      "id": "E48",
+      "folder": "E48-圆角矩形镂空",
+      "name": "圆角矩形镂空",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "4fold_radial",
+      "scene": [
+        "圆角矩形镂空",
+        "封面/目录/转场"
+      ],
+      "keywords": [
+        "圆角矩形",
+        "镂空",
+        "X形",
+        "山湖",
+        "白框",
+        "衬线"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7628034780357738417"
+    },
+    {
+      "id": "E49",
+      "folder": "E49-渐变文字镂空",
+      "name": "渐变文字镂空",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "rect",
+      "symmetry": "none",
+      "scene": [
+        "渐变文字镂空",
+        "封面/目录/转场"
+      ],
+      "keywords": [
+        "渐变",
+        "文字镂空",
+        "荷叶",
+        "盛夏",
+        "飞入",
+        "右半组合"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7662562332639408369"
     }
   ]
 }

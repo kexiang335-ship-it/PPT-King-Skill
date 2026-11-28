@@ -1,0 +1,36 @@
+{
+  "id": "E42",
+  "name": "三图弧形轮播",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7579072450232863353",
+    "replicated_at": "2026-11-28",
+    "narration": true,
+    "video_id": "7579072450232863353",
+    "note": "旁白完整；路径动画在 params 中记录，成品帧取终态。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 全选图片，右键把它们组合，图片拉大效果更佳 | 三张风景裁切后并排铺满中部，视作一个组合 |\n| 2 | 左侧画板对齐，给它添加一个直线动画靠左，与上一动画同时，持续10秒 | 原生路径动画参数写入 `params.json/native_animation`；静态帧取终态 |\n| 3 | 拖动红点调整动画路径 | 路径终点为图片组左移一个画幅 |\n| 4 | 画个椭圆，再画个矩形，同时选中它们合并形状相交，填充白色无线条 | `polygon()` 用 28 段折线近似椭圆∩矩形 → 上下白色弧形带 |\n| 5 | 加个阴影，复制一个旋转，垂直翻转底部对齐 | `shadow()` + 底部弧带垂直翻转 |\n| 6 | 最后加入文字展示 | 顶部绿色斜体 `My travel diary` + 底部说明 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "直线路径：图片组靠左，与上一动画同时，持续10000ms",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

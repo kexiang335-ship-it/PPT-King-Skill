@@ -1,0 +1,42 @@
+{
+  "id": "E42",
+  "signature": {
+    "primary_component": "image",
+    "component_family": [
+      "image",
+      "freeform",
+      "textbox"
+    ],
+    "symmetry": "mirror",
+    "dominant_effect": "reveal",
+    "transition": "none",
+    "motion_driver": "coordinate_shift",
+    "background": "solid",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "三张风景并排",
+    "上下白色弧形带",
+    "绿色斜体英文标题",
+    "底部细线"
+  ],
+  "discriminators_text": "三张风景并排；上下白色弧形带；绿色斜体英文标题；底部细线。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E14",
+      "why": "都有风景与白色曲线",
+      "how_to_tell": "E42 是三图横滑+上下弧；E14 是单图+三角负形"
+    }
+  ]
+}

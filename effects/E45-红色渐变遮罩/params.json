@@ -1,0 +1,36 @@
+{
+  "id": "E45",
+  "name": "红色渐变遮罩",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7660323389957177009",
+    "replicated_at": "2026-11-28",
+    "narration": true,
+    "video_id": "7660323389957177009",
+    "note": "旁白完整；素材裁自教程帧，避开字幕区。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 图片不够宽，拉伸人物不好看 | 舞狮照满版裁切 |\n| 2 | 画个大矩形，渐变填充颜色改为红色，右侧光标透明度拉满，左侧光标向右拉 | `gradient()` 红→透明，角度 0°（左到右） |\n| 3 | 遮住图片边缘无线条 | 矩形 `line.fill.background()`，覆盖图片左侧 |\n| 4 | 加入文案 | 白色书法 `英歌舞` + 说明 + 印章块 |\n| 5 | 给图片添加放大缩小动画，与上一动画同时持续10秒 | 原生缩放动画参数写入 `params.json/native_animation` |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "放大缩小：与上一动画同时，持续10000ms",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

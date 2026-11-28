@@ -1,0 +1,42 @@
+{
+  "id": "E41",
+  "signature": {
+    "primary_component": "freeform",
+    "component_family": [
+      "freeform",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "none",
+    "dominant_effect": "reveal",
+    "transition": "none",
+    "motion_driver": "coordinate_shift",
+    "background": "photo",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "V形右向白边",
+    "彩色人物嵌在V形内",
+    "左侧灰度残影",
+    "棕色书法中文标题"
+  ],
+  "discriminators_text": "V形右向白边；彩色人物嵌在V形内；左侧灰度残影；棕色书法中文标题。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E30",
+      "why": "都用人物破格",
+      "how_to_tell": "E30 是倒V灰阶；E41 是右向V+灰度残影+中文标题"
+    }
+  ]
+}

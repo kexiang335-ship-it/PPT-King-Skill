@@ -1,0 +1,36 @@
+{
+  "id": "E48",
+  "name": "圆角矩形镂空",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7628034780357738417",
+    "replicated_at": "2026-11-28",
+    "narration": true,
+    "video_id": "7628034780357738417",
+    "note": "旁白完整；X形白框由剪除后的最终几何直接构建。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 插入圆角矩形，拖动黄点调整弧度旋转，按CTRL复制一个两个 | 三个圆角矩形旋转 45° / -45° 构成 X 骨架 |\n| 2 | 再画个大矩形，先选矩形再选圆角矩形，合并形状剪除镂空它 | `polygon()` 直接生成镂空后的 X 形白框（custGeom） |\n| 3 | 填充白色，透明度10，无线条，再给它添加一个阴影 | `polygon(alpha=10)` + `shadow()` |\n| 4 | 加入图片和文字，图片置于底层做背景 | 山湖图满版置底，左侧半透明白幕+深棕衬线标题 |\n| 5 | 添加放大缩小动画，与上一动画同时持续10秒 | 原生缩放动画参数写入 `params.json/native_animation` |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "放大缩小：与上一动画同时，持续10000ms",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

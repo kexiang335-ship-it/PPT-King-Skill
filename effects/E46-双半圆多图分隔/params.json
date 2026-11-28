@@ -1,0 +1,36 @@
+{
+  "id": "E46",
+  "name": "双半圆多图分隔",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7632538421965454449",
+    "replicated_at": "2026-11-28",
+    "narration": true,
+    "video_id": "7632538421965454449",
+    "note": "旁白完整；六张社区照从教程首帧无字幕区逐个裁出。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 图片太多，不小心排成一排，全选右键组合 | 六张社区照按顺序排成一条横带 |\n| 2 | 画个大矩形，再插入一个椭圆，复制一个，同时选中矩形和椭圆合并形状拆分，删除多余部分 | `polygon()` 用椭圆弧折线近似上下两个半圆片 |\n| 3 | 两个半圆复制一份，拉大一点置于底层做层次，填充红色无线条 | 底层红色弧带 + 上层白色弧带 |\n| 4 | 上面半圆填白无线条，图片拉回来置于底层 | 白弧置顶，图片在弧带之间露出 |\n| 5 | 添加直线路径动画靠左，与上一动画同时持续18秒 | 原生路径动画参数写入 `params.json/native_animation` |\n| 6 | 最后加入文本完成展示 | 顶部红色标题 + 五个标签 + 底部说明 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "直线路径：图片组靠左，与上一动画同时，持续18000ms",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

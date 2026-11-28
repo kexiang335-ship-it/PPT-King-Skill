@@ -1,0 +1,42 @@
+{
+  "id": "E47",
+  "signature": {
+    "primary_component": "rect",
+    "component_family": [
+      "rect",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "mirror",
+    "dominant_effect": "reveal",
+    "transition": "morph",
+    "motion_driver": "coordinate_shift",
+    "background": "photo",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "晨雾山景满版",
+    "上下黑色电影条",
+    "白色书法中文标题",
+    "平滑切换黑条移出"
+  ],
+  "discriminators_text": "晨雾山景满版；上下黑色电影条；白色书法中文标题；平滑切换黑条移出。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E13",
+      "why": "都是电影级黑条",
+      "how_to_tell": "E13 是黑底曲带照片+英文；E47 是照片+上下黑条+中文"
+    }
+  ]
+}

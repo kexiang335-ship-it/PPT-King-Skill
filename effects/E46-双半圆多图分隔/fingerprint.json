@@ -1,0 +1,42 @@
+{
+  "id": "E46",
+  "signature": {
+    "primary_component": "image",
+    "component_family": [
+      "image",
+      "freeform",
+      "textbox"
+    ],
+    "symmetry": "mirror",
+    "dominant_effect": "reveal",
+    "transition": "none",
+    "motion_driver": "coordinate_shift",
+    "background": "solid",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "六张社区照片横排",
+    "上下红色弧形带",
+    "红色标题与五个标签",
+    "白底说明"
+  ],
+  "discriminators_text": "六张社区照片横排；上下红色弧形带；红色标题与五个标签；白底说明。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E42",
+      "why": "都是多图+弧形带",
+      "how_to_tell": "E42 是三张风景+白弧；E46 是六张社区照+红弧"
+    }
+  ]
+}

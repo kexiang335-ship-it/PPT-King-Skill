@@ -1,0 +1,42 @@
+{
+  "id": "E43",
+  "signature": {
+    "primary_component": "rect",
+    "component_family": [
+      "rect",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "none",
+    "dominant_effect": "reveal",
+    "transition": "morph",
+    "motion_driver": "coordinate_shift",
+    "background": "photo_darkened",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "深色山景满版",
+    "左侧竖线与1-4编号块",
+    "右侧白色大标题",
+    "平滑切换抽拉"
+  ],
+  "discriminators_text": "深色山景满版；左侧竖线与1-4编号块；右侧白色大标题；平滑切换抽拉。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E16",
+      "why": "都有数字/平滑切换",
+      "how_to_tell": "E43 是1-4编号块+抽拉；E16 是四段圆环旋转"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "E43",
+  "name": "数字条动态抽拉",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7644969307450022065",
+    "replicated_at": "2026-11-28",
+    "narration": true,
+    "video_id": "7644969307450022065",
+    "note": "旁白完整；两页对应教程的前后两个抽拉状态。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 图片或纹理填充，插入提前准备好的图片 | 雪山照 `pic_cover` 满版作背景 |\n| 2 | 画个大矩形渐变填充，再画个椭圆填充黑色无线条柔化边缘20剪切它，把它粘贴为图片格式 | `gradient()` 做左侧暗化，`ellipse()`+柔化近似柔边遮罩 |\n| 3 | 裁剪保留一半，移到左侧 | 左侧保留 1/2 宽的编号条 |\n| 4 | 画个矩形幻灯片背景填充实现白色透明度50；插入文本框输入数字1加大它，移到矩形右侧填充白色，同时选中它俩组合，CTRL 水平复制多个更改数字 | `rect(alpha=50)` + 四个 `text3()` 数字组成 1/2/3/4 编号组 |\n| 5 | 再次选中它们，下移一层，插入矩形幻灯片背景，填充无线条，加入文字 | 编号组置于底层，右侧加 `Annual Plan` 等标题 |\n| 6 | 复制这一页更改文案；再替换掉背景图片，选中134向左移动回第一页，把234向左移动 | 第二页换湖景并错开编号，形成抽拉感 |\n| 7 | 给第二页添加切换动画，平滑 | `morph(prs, 1400)`，p159:morph |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 1400,
+    "verified_entry_effect": 3954
+  },
+  "native_animation": "",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 2,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

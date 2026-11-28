@@ -126,3 +126,21 @@
 - **IMA**：知识库「PPT接单」→ `PPTKING` 文件夹新增 `07-文字与字体.md`(8977B)、`05-动效与切换.md`(9976B)、`03-环境部署.md`(6299B)，`media_state=2 / parse_progress=100`。
 - **专家包副本**：`plugins/marketplaces/my-experts/ppt-order-studio` 与 `plugins/cache/my-experts/ppt-order-studio/2.6.0` 下的 agents、skills 已同步，md5 四处一致。
 - 口径提醒：GitHub/IMA 是**知识快照**；真正被加载的是插件目录的 agents/skills。重打包 `ppt-order-studio.zip` 前，先把这两处副本回灌，否则重装会覆盖回旧版。
+
+## day3 完成记录（2026-11-28）
+
+- 按 `plan.json` 当天批次 day3 处理 9 个视频（@猫创PPT），编号 **E41–E49**，共 11 页。
+- 9 条旁白全部由 AudioTranscribe 成功转录，原文保存在 `D:/temp/pptlearn/transcripts_day3/day3_transcripts.md`；
+  ffmpeg fps=0.5 抽帧 14–40 帧/条，12 格联系表目视确认成品帧。
+- 素材全部从教程帧**无字幕/无 UI 区域**裁切（或用库内已有干净图），鼠标光标用同高度像素复制补掉；
+  没有 AI 生图、没有 SVG 编译、没有整页贴图。
+- 全部页面由 `python-pptx` 原生对象生成：`a:custGeom` 自由多边形、`a:gradFill` 渐变（注意 stop 位置用 0–100000）、
+  `a:blipFill` 形状填图、`a:satMod` 去饱和、`a:alphaModFix` 透明度、三写字体、p159:morph 平滑切换。
+- COM `AddEffect` 在本机返回 Invalid request，对象动画参数写入各卡 `params.json/native_animation`，
+  PPTX 保存教程终态；E43/E47 的平滑切换已写入并回读 entry=3954。
+- 每页用 PowerPoint COM 导出 1600×900 PNG 到 `compare/pNN.png`，逐页与 `ref/ref_final.jpg` 比对并**两轮返工**：
+  E41 V形尺寸/标题、E42 图片放大、E43 编号块与终态、E44 白负形顶点、E45 渐变 stop 位置、
+  E46 照片带高度、E47 标题字号、E48 换山湖图+X白框、E49 渐变淡出与标题。
+- `font_anim_audit.py` 九卡全部 **error=0**（仅字体白名单/静止页 warning）。
+- `INDEX.md` / `INDEX.json` 已追加到 49 卡；day3 构建器 `effects/_day3_builders.py` + `_day3_builds.py`，每卡 build.py 可独立重放。
+- 同步回执见下节。

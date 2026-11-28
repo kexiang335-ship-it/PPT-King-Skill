@@ -1,0 +1,36 @@
+{
+  "id": "E44",
+  "name": "三角镂空封面",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7590739322238154993",
+    "replicated_at": "2026-11-28",
+    "narration": true,
+    "video_id": "7590739322238154993",
+    "note": "旁白完整；成品帧 f_020 无UI，直接作 ref。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 三角形直接拿下，复制一个旋转，再复制一个继续旋转，压扁它，拉大对齐 | 三角形经旋转/压扁后得到白色左负形与交叉白线的几何骨架 |\n| 2 | 画个矩形，按住CTRL先选矩形再选三角形，合并形状剪除，填充白色无线条 | `polygon()` 直接画剪除后的白色多边形（custGeom），无贴片 |\n| 3 | 插入图片，移动右侧置于底层 | 星空湖照置于白色负形之下 |\n| 4 | 粘贴文案 | 左侧 `Starry Night` + 说明 + 日期 |\n| 5 | 给图片添加直线动画靠左，与上一动画同时持续8秒 | 原生路径动画参数写入 `params.json/native_animation`；终态取成品帧 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "直线动画：图片靠左，与上一动画同时，持续8000ms",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

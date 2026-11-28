@@ -1,0 +1,36 @@
+{
+  "id": "E49",
+  "name": "渐变文字镂空",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7662562332639408369",
+    "replicated_at": "2026-11-28",
+    "narration": true,
+    "video_id": "7662562332639408369",
+    "note": "旁白完整；渐变角度0°、左透明右不透明，飞入参数写入 params。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 0帧起手图片我有 | 荷叶图置于左侧 |\n| 2 | 插入一个矩形渐变填充角度改为0°，左侧光标透明度拉满，右侧光标向左拉，无线条 | `gradient(stops=[(0,FFFFFF,0),(100,FFFFFF,100)], angle=0)` 覆盖图片形成向右淡出 |\n| 3 | 加入文案 | 右侧绿色大字 `盛夏` + 竖排小字 + 说明 |\n| 4 | 按CTRL先选矩形再选文字合并形状剪除 | 以白色 X 形/文字负形表现剪除关系（`a:custGeom`） |\n| 5 | 全选右半部分右键组合，添加飞入动画，效果选项自右侧，与上一动画同时持续1秒 | 原生飞入动画参数写入 `params.json/native_animation` |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "飞入：自右侧，与上一动画同时，持续1000ms",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}
