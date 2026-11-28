@@ -144,3 +144,8 @@
 - `font_anim_audit.py` 九卡全部 **error=0**（仅字体白名单/静止页 warning）。
 - `INDEX.md` / `INDEX.json` 已追加到 49 卡；day3 构建器 `effects/_day3_builders.py` + `_day3_builds.py`，每卡 build.py 可独立重放。
 - 同步回执见下节。
+
+### day3 同步回执（2026-11-28）
+
+- **GitHub**：`gh_push_delta.py` 增量推送 main，commit `0a2cd38`（E41–E49 九卡七件套 + 15 张新裁切素材 + 2 个 day3 构建器 + INDEX + progress + day3 手册 + 11 张比对图）。
+- **IMA**：知识库「PPT接单」→ `PPTKING` 文件夹写入 `PPTKING-效果库-day3-E41-E49-完整复刻手册.md`（30506 字节，media_type=7）；`get_knowledge_list` 已验证可见。
