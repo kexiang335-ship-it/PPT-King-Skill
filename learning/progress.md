@@ -160,3 +160,9 @@
 - 逐页 COM 导出 1600×900 PNG 到 compare/pNN.png，与 ref/ref_final.jpg 并排比对：E51 补淡背景层、E53 ref 改用成品帧 f08、E54 重做“白 THANKS + 山景透字”双层结构并修正文字换行（返工 2 轮）。
 - 平滑切换 p159:morph 写入 E50（1400ms）/ E54（1200ms）；其余线性/浮入/缩放/螺旋参数写入 params.json/native_animation（本机 COM AddEffect 返回 Invalid request，成品保存终态静态帧）。
 - INDEX.md / INDEX.json 追加到 58 卡；同步回执见下节。
+
+
+### day4 同步回执（2026-11-29）
+
+- **GitHub**：`gh_push_delta.py` 增量推送 main，commit `27828f5`（E50–E58 九卡七件套 + 11 张比对图 + `_day4_builders.py`/`_day4_builds.py` + 6 张新裁切素材 + INDEX 到 58 卡 + progress + day4 手册）。
+- **IMA**：知识库「PPT接单」→ PPTKING 文件夹写入 `PPTKING-效果库-day4-E50-E58-完整复刻手册.md`（24228 字节，media_type=7）；`get_knowledge_list` 已验证可见（列表首位）。
