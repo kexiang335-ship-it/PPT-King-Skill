@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "root": "D:/PPT-Order-Studio/library/effects",
   "techniques": [
     {
@@ -1456,6 +1456,283 @@
         "compare_dir": "compare/"
       },
       "source": "@猫创PPT / 7662562332639408369"
+    },
+    {
+      "id": "E50",
+      "folder": "E50-立体三维旋转图",
+      "name": "立体三维旋转图",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 2,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "morph",
+      "primary_component": "image",
+      "symmetry": "none",
+      "scene": [
+        "立体三维旋转图",
+        "封面/结尾/转场"
+      ],
+      "keywords": [
+        "三维旋转",
+        "透视面",
+        "麦田老人",
+        "振兴乡村",
+        "放大缩小",
+        "平滑切换"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7658650805055286641"
+    },
+    {
+      "id": "E51",
+      "folder": "E51-圆角矩形镂空",
+      "name": "圆角矩形镂空",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "rounded_rect",
+      "symmetry": "4fold_radial",
+      "scene": [
+        "圆角矩形镂空",
+        "封面/结尾/转场"
+      ],
+      "keywords": [
+        "圆角矩形",
+        "胶囊",
+        "布达拉宫",
+        "镂空",
+        "西藏印象",
+        "直线路径"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7578688393078050937"
+    },
+    {
+      "id": "E52",
+      "folder": "E52-梯形镂空折面",
+      "name": "梯形镂空折面",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "none",
+      "scene": [
+        "梯形镂空折面",
+        "封面/结尾/转场"
+      ],
+      "keywords": [
+        "梯形",
+        "折面",
+        "手风琴",
+        "奔赴旷野",
+        "阴影",
+        "放大缩小"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7690070008336365817"
+    },
+    {
+      "id": "E53",
+      "folder": "E53-矩形剪除渐变遮罩",
+      "name": "矩形剪除渐变遮罩",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "rect",
+      "symmetry": "none",
+      "scene": [
+        "矩形剪除渐变遮罩",
+        "封面/结尾/转场"
+      ],
+      "keywords": [
+        "矩形剪除",
+        "渐变白条",
+        "罗马角斗场",
+        "文字清晰",
+        "浮入"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7694135501007494009"
+    },
+    {
+      "id": "E54",
+      "folder": "E54-电影式镂空谢幕",
+      "name": "电影式镂空谢幕",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 2,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "morph",
+      "primary_component": "textbox",
+      "symmetry": "mirror",
+      "scene": [
+        "电影式镂空谢幕",
+        "封面/结尾/转场"
+      ],
+      "keywords": [
+        "电影谢幕",
+        "THANKS",
+        "镂空透字",
+        "山景",
+        "黑条",
+        "平滑切换"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7581370758023474097"
+    },
+    {
+      "id": "E55",
+      "folder": "E55-渐变蒙版补宽",
+      "name": "渐变蒙版补宽",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "rect",
+      "symmetry": "none",
+      "scene": [
+        "渐变蒙版补宽",
+        "封面/结尾/转场"
+      ],
+      "keywords": [
+        "渐变蒙版",
+        "补宽",
+        "春景湖畔",
+        "风沐青芜",
+        "放大缩小"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7680747029841493925"
+    },
+    {
+      "id": "E56",
+      "folder": "E56-表格窗格渐隐",
+      "name": "表格窗格渐隐",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "rect",
+      "symmetry": "grid",
+      "scene": [
+        "表格窗格渐隐",
+        "封面/结尾/转场"
+      ],
+      "keywords": [
+        "表格",
+        "7x7",
+        "窗格渐隐",
+        "半隐半显",
+        "花卉",
+        "FLOWER GIFTS"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7685254018155231217"
+    },
+    {
+      "id": "E57",
+      "folder": "E57-波形相交镂空",
+      "name": "波形相交镂空",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "none",
+      "scene": [
+        "波形相交镂空",
+        "封面/结尾/转场"
+      ],
+      "keywords": [
+        "波形相交",
+        "镂空",
+        "THANKS",
+        "花卉",
+        "白幕",
+        "放大缩小"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7593959591173910705"
+    },
+    {
+      "id": "E58",
+      "folder": "E58-唱片金句结尾",
+      "name": "唱片金句结尾",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "ellipse",
+      "symmetry": "radial",
+      "scene": [
+        "唱片金句结尾",
+        "封面/结尾/转场"
+      ],
+      "keywords": [
+        "唱片",
+        "金句",
+        "黑胶",
+        "海上日落",
+        "书法字",
+        "拖螺旋"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7633226911746388089"
     }
   ]
 }

@@ -1,0 +1,36 @@
+{
+  "id": "E57",
+  "name": "波形相交镂空",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7593959591173910705",
+    "replicated_at": "2026-11-29",
+    "narration": true,
+    "video_id": "7593959591173910705",
+    "note": "旁白完整；波形相交以 custGeom 直接生成终态。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 矩形只管拉大，再插入波形，把它旋转拉大，拖动黄点调整弧度 | `arc_band()` 24 段采样波形 + 矩形组合 |\n| 2 | CTRL同时选矩形和波形合并形状相交 | `polygon()` 直接画相交后的波形边白幕（custGeom） |\n| 3 | 插入文本，再次选中它们合并形状组合，填充白色透明度10 | 白幕半透明 + 黑/渐变 THANKS 文字 |\n| 4 | 插入图片置于底层 | 花卉图置于底层 |\n| 5 | 放大缩小动画与上一动画同时持续8秒，再加其他文案 | 原生缩放动画参数写入 `params.json/native_animation` |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "放大缩小：与上一动画同时，持续8000ms",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "E50",
+  "signature": {
+    "primary_component": "image",
+    "component_family": [
+      "image",
+      "freeform",
+      "textbox"
+    ],
+    "symmetry": "none",
+    "dominant_effect": "reveal",
+    "transition": "morph",
+    "motion_driver": "coordinate_shift",
+    "background": "photo_darkened",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "麦田老人清晰人像",
+    "三维倾斜透视截图面",
+    "白色书法标题+绿色按钮",
+    "两页平滑切换"
+  ],
+  "discriminators_text": "麦田老人清晰人像；三维倾斜透视截图面；白色书法标题+绿色按钮；两页平滑切换。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E30",
+      "why": "都用人像破格",
+      "how_to_tell": "E50 是三维透视面+放大人像；E30 是灰度破格"
+    }
+  ]
+}

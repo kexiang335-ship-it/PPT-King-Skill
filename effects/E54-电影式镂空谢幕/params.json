@@ -1,0 +1,36 @@
+{
+  "id": "E54",
+  "name": "电影式镂空谢幕",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7581370758023474097",
+    "replicated_at": "2026-11-29",
+    "narration": true,
+    "video_id": "7581370758023474097",
+    "note": "旁白完整；镂空矩形以文字图片填充等价实现。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 画个画布一半的矩形，CTRL复制一个，插入文本加大放中心 | 上下两条黑带 + 中央大号 THANKS |\n| 2 | 复制一个分身备用；Shift先选矩形再选文字，合并形状剪除；分身拉回来也剪，得到镂空矩形 | `text_picture_fill()` 让山景从 THANKS 字形中透出（镂空等价） |\n| 3 | 填充黑色无线条，插入图片置于底层 | 黑底 + 山景透字 |\n| 4 | 复制这页，第一页矩形上下移出画板，图片拉大 | 第二页山景满版 |\n| 5 | 加文字浮入动画、第二页平滑切换 | 中文标题 + `morph(prs,1200)` |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 1200,
+    "verified_entry_effect": 3954
+  },
+  "native_animation": "浮入 + 平滑切换（黑条移出画板）",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 2,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

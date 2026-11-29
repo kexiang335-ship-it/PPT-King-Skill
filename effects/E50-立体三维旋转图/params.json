@@ -1,0 +1,36 @@
+{
+  "id": "E50",
+  "name": "立体三维旋转图",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7658650805055286641",
+    "replicated_at": "2026-11-29",
+    "narration": true,
+    "video_id": "7658650805055286641",
+    "note": "旁白完整；模糊/亮度/三维旋转参数写入 card.md；素材裁自教程帧。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 插入图片，艺术效果里选择模糊半径50，再调整图片亮度-40 | `pic_cover()` 放麦田老人，`a:blip/a:blur` 近似模糊 + 暗化蒙版 |\n| 2 | 插入原图，给他来个全屏截图，截图插入到PPT里，原图删掉 | 以 `pic_cover()` 满幅原图代表全屏截图 |\n| 3 | 抠出人物把它重叠 | 用同一张清晰原图覆盖在模糊层之上（重叠人像） |\n| 4 | 给截图添加三维旋转角度适度宽松，Y旋转调为0 | `a:custGeom` 画梯形透视面 + `shape_blip_fill()` 填图，表示三维倾斜 |\n| 5 | 复制这一页，Y旋转290°，拉到底部对齐放大人物 | 第二页透视面反向倾斜 + 人像放大，两页交替 |\n| 6 | 再加入文案，最后添加平滑切换 | 白书法标题+绿按钮，`morph(prs,1400)` |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 1400,
+    "verified_entry_effect": 3954
+  },
+  "native_animation": "平滑切换 + 图片放大缩小（Y旋转0→290）",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 2,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

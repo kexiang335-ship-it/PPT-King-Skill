@@ -1,0 +1,42 @@
+{
+  "id": "E55",
+  "signature": {
+    "primary_component": "rect",
+    "component_family": [
+      "rect",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "none",
+    "dominant_effect": "reveal",
+    "transition": "none",
+    "motion_driver": "scale",
+    "background": "photo",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "春景湖畔满版",
+    "左侧白色渐变遮罩",
+    "绿色书法标题",
+    "文字清晰"
+  ],
+  "discriminators_text": "春景湖畔满版；左侧白色渐变遮罩；绿色书法标题；文字清晰。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E49",
+      "why": "都做渐变淡出",
+      "how_to_tell": "E55 是左白渐变补宽；E49 是向右淡出+文字镂空"
+    }
+  ]
+}

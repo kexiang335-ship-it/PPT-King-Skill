@@ -1,0 +1,36 @@
+{
+  "id": "E56",
+  "name": "表格窗格渐隐",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7685254018155231217",
+    "replicated_at": "2026-11-29",
+    "narration": true,
+    "video_id": "7685254018155231217",
+    "note": "旁白完整；逐格透明度调整以固定随机序列表达；素材为竖屏帧花区。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 插入表格7行7列，拉大盖住图片 | 右侧 7×7 个原生矩形格覆盖花图 |\n| 2 | 填充白色，透明度100 | 每格 `rect(fill=FFFFFF, alpha=...)` |\n| 3 | 依次对每个格子透明度调整，跟着感觉随机调整，形成半隐半显 | 伪随机透明度序列（固定种子可复现） |\n| 4 | 最后加入文案 | 左侧粉色「FLOWER GIFTS」+ 英文说明 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

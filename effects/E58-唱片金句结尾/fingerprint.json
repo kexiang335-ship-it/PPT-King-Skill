@@ -1,0 +1,43 @@
+{
+  "id": "E58",
+  "signature": {
+    "primary_component": "ellipse",
+    "component_family": [
+      "ellipse",
+      "image",
+      "textbox",
+      "line"
+    ],
+    "symmetry": "radial",
+    "dominant_effect": "reveal",
+    "transition": "none",
+    "motion_driver": "rotation",
+    "background": "photo_darkened",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "左侧黑胶唱片+唱针",
+    "中心日落图填充",
+    "右侧白色书法金句",
+    "深色海上日落背景"
+  ],
+  "discriminators_text": "左侧黑胶唱片+唱针；中心日落图填充；右侧白色书法金句；深色海上日落背景。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E54",
+      "why": "都是结尾页",
+      "how_to_tell": "E58 是唱片+金句；E54 是山景透字"
+    }
+  ]
+}

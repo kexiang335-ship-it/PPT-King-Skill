@@ -1,0 +1,42 @@
+{
+  "id": "E52",
+  "signature": {
+    "primary_component": "freeform",
+    "component_family": [
+      "freeform",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "none",
+    "dominant_effect": "reveal",
+    "transition": "none",
+    "motion_driver": "scale",
+    "background": "photo",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "右侧四折手风琴梯形图",
+    "左侧黑色大字奔赴旷野",
+    "阴影立体感",
+    "米白纸底"
+  ],
+  "discriminators_text": "右侧四折手风琴梯形图；左侧黑色大字奔赴旷野；阴影立体感；米白纸底。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E51",
+      "why": "都是几何拼图",
+      "how_to_tell": "E52 是梯形折面；E51 是圆角胶囊"
+    }
+  ]
+}

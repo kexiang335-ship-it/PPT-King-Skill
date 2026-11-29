@@ -1,0 +1,42 @@
+{
+  "id": "E56",
+  "signature": {
+    "primary_component": "rect",
+    "component_family": [
+      "rect",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "grid",
+    "dominant_effect": "reveal",
+    "transition": "none",
+    "motion_driver": "none",
+    "background": "photo",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "右侧花图被7×7半透明格覆盖",
+    "粉红大字FLOWER GIFTS",
+    "左侧英文说明",
+    "半隐半显窗格"
+  ],
+  "discriminators_text": "右侧花图被7×7半透明格覆盖；粉红大字FLOWER GIFTS；左侧英文说明；半隐半显窗格。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E24",
+      "why": "都做图片半透明处理",
+      "how_to_tell": "E56 是7×7表格窗格；E24 是拼贴渐变蒙版"
+    }
+  ]
+}

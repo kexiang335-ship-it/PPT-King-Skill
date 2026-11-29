@@ -1,0 +1,36 @@
+{
+  "id": "E58",
+  "name": "唱片金句结尾",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7633226911746388089",
+    "replicated_at": "2026-11-29",
+    "narration": true,
+    "video_id": "7633226911746388089",
+    "note": "旁白完整；唱片由原生椭圆构建，中心图填充；动画参数写入 params。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 插入图片，艺术效果模糊半径50，剪切粘贴回去，玻璃效果亮度-40 | 海上日落图 + 暗化蒙版近似 |\n| 2 | 插入唱片素材，再插入原图，画个圆环，CTRL先选图片再选圆环合并形状相交，白色宽度4磅 | `donut_sector()` 画唱片圆环 + `shape_blip_fill()` 中心填原图 |\n| 3 | 调整大小挪到唱片中心，框选组合，加入唱针和文字 | 多个椭圆叠成唱片 + connector 唱针 |\n| 4 | 文字移到画板上方，加入金句，画矩形渐变填充模拟渐隐，无线条，复制旋转垂直翻转 | `gradient()` 渐隐条 + 白色书法金句 |\n| 5 | 唱片拖螺旋、文字飞入、金句淡化，全选与上一动画同时，第一个15秒重复到幻灯片末尾 | 原生动画参数写入 `params.json/native_animation` |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "唱片拖螺旋(15s重复到末尾)+文字飞入(15s)+金句淡化(1.5s)",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

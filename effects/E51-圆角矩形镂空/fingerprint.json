@@ -1,0 +1,42 @@
+{
+  "id": "E51",
+  "signature": {
+    "primary_component": "rounded_rect",
+    "component_family": [
+      "rounded_rect",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "4fold_radial",
+    "dominant_effect": "reveal",
+    "transition": "none",
+    "motion_driver": "coordinate_shift",
+    "background": "photo",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "四个错落胶囊内嵌布达拉宫",
+    "左侧红色书法标题",
+    "米白纸底",
+    "胶囊错落排列"
+  ],
+  "discriminators_text": "四个错落胶囊内嵌布达拉宫；左侧红色书法标题；米白纸底；胶囊错落排列。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E48",
+      "why": "都用圆角矩形",
+      "how_to_tell": "E51 是四胶囊+布达拉宫；E48 是X形白框"
+    }
+  ]
+}

@@ -149,3 +149,14 @@
 
 - **GitHub**：`gh_push_delta.py` 增量推送 main，commit `0a2cd38`（E41–E49 九卡七件套 + 15 张新裁切素材 + 2 个 day3 构建器 + INDEX + progress + day3 手册 + 11 张比对图）。
 - **IMA**：知识库「PPT接单」→ `PPTKING` 文件夹写入 `PPTKING-效果库-day3-E41-E49-完整复刻手册.md`（30506 字节，media_type=7）；`get_knowledge_list` 已验证可见。
+
+
+### day4 完成记录（2026-11-29）
+
+- 判定：距 plan.json 创建日 2026-11-26 为第 4 天 → day4，处理 plan.json 的 9 个视频，编号 E50–E58，共 11 页。
+- 9 条旁白全部经 AudioTranscribe 成功转录，原话步骤写入各卡 card.md 第三节；ffmpeg fps=0.5 抽帧 + 12 格联系表，逐条目视比对成品帧。
+- 新增 E50–E58 九卡：立体三维旋转图 / 圆角矩形镂空 / 梯形镂空折面 / 矩形剪除渐变遮罩 / 电影式镂空谢幕 / 渐变蒙版补宽 / 表格窗格渐隐 / 波形相交镂空 / 唱片金句结尾。全部原生 PPT 对象（a:custGeom / a:gradFill / a:blipFill / text_picture_fill / p159:morph），无 AI 生图、无 SVG 编译、无整页贴图。
+- 素材从教程帧“加字之前”的干净态裁切，避开字幕/侧栏/光标；罗马角斗场与布达拉宫标题为教程源图自带，属设计一部分。构建器 `_day4_builders.py` + `_day4_builds.py`，每卡 build.py 可独立重放。
+- 逐页 COM 导出 1600×900 PNG 到 compare/pNN.png，与 ref/ref_final.jpg 并排比对：E51 补淡背景层、E53 ref 改用成品帧 f08、E54 重做“白 THANKS + 山景透字”双层结构并修正文字换行（返工 2 轮）。
+- 平滑切换 p159:morph 写入 E50（1400ms）/ E54（1200ms）；其余线性/浮入/缩放/螺旋参数写入 params.json/native_animation（本机 COM AddEffect 返回 Invalid request，成品保存终态静态帧）。
+- INDEX.md / INDEX.json 追加到 58 卡；同步回执见下节。

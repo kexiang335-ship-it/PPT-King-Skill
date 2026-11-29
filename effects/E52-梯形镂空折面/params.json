@@ -1,0 +1,36 @@
+{
+  "id": "E52",
+  "name": "梯形镂空折面",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7690070008336365817",
+    "replicated_at": "2026-11-29",
+    "narration": true,
+    "video_id": "7690070008336365817",
+    "note": "旁白完整；梯形旋转/翻转后的最终几何直接构建。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 梯形旋转90度，复制多两个，选中右侧两个梯形排列对齐，水平翻转 | `a:custGeom` 画梯形折面（手风琴四折） |\n| 2 | 画个大矩形，先选矩形再选梯形，合并形状剪除，填充白色透明度10无线条 | 白色折面 + `shape_blip_fill()` 填布达拉宫图表达剪除 |\n| 3 | 再添加一个阴影模糊20磅 | `shadow(blur=20)` |\n| 4 | 插入图片和文字，选中图片右键置于底层 | 图置底、左侧黑色大字「奔赴旷野」 |\n| 5 | 添加动画放大缩小与上一动画同时持续9秒 | 原生缩放动画参数写入 `params.json/native_animation` |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "放大缩小：与上一动画同时，持续9000ms",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "E51",
+  "name": "圆角矩形镂空",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7578688393078050937",
+    "replicated_at": "2026-11-29",
+    "narration": true,
+    "video_id": "7578688393078050937",
+    "note": "旁白完整；胶囊填充图片表达合并形状剪除。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 插入圆角矩形，拖动黄点圆角拉最大，按CTRL拖动复制3个 | 四个 `ROUNDED_RECTANGLE` 调 adjustment=0.5 成胶囊状 |\n| 2 | 把它们错落排列 | 右侧四个胶囊错落高度排列 |\n| 3 | 插入一个矩形，先选矩形再选圆角矩形合并形状剪除镂空，填充白色透明度10无线条 | 以白色底 + 四个 `shape_blip_fill()` 胶囊表达剪除镂空 |\n| 4 | 插入图片置于底层，再加入文字 | 布达拉宫图置于胶囊底层，左侧红色书法「西藏印象」 |\n| 5 | 给图片添加直线动画靠左，与上一动画同时持续8秒 | 原生路径动画参数写入 `params.json/native_animation` |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "直线路径：图片组靠左，与上一动画同时，持续8000ms",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

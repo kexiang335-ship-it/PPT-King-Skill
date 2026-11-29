@@ -1,0 +1,36 @@
+{
+  "id": "E53",
+  "name": "矩形剪除渐变遮罩",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7694135501007494009",
+    "replicated_at": "2026-11-29",
+    "narration": true,
+    "video_id": "7694135501007494009",
+    "note": "旁白完整；渐变左透明右不透；素材裁自教程帧。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 画面太满，插入矩形盖住下半文字置于顶层 | 罗马角斗场图满版，下半置矩形 |\n| 2 | 按CTRL先选矩形再选标题，合并形状剪除 | 以渐变白条承载标题（剪除关系的原生表达） |\n| 3 | 渐变填充，左侧光标透明度100，右侧光标向左拉，文字更清晰无线条 | `gradient()` 白→透明，angle=0 |\n| 4 | 选中下半元素右键组合，添加浮入动画与上一动画同时 | 原生浮入动画参数写入 `params.json/native_animation` |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "浮入：与上一动画同时",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}
