@@ -167,7 +167,23 @@
 - **GitHub**：`gh_push_delta.py` 增量推送 main，commit `27828f5`（E50–E58 九卡七件套 + 11 张比对图 + `_day4_builders.py`/`_day4_builds.py` + 6 张新裁切素材 + INDEX 到 58 卡 + progress + day4 手册）。
 - **IMA**：知识库「PPT接单」→ PPTKING 文件夹写入 `PPTKING-效果库-day4-E50-E58-完整复刻手册.md`（24228 字节，media_type=7）；`get_knowledge_list` 已验证可见（列表首位）。
 
-## 2026-12-01 ѧϰ��ִ
-- �����μ��������̳� 7656445545343722609������ E59 ����֤�黡��չǽ��ϰ����
-- ����ɿɱ༭��̬��ϰ����Ԥ������ά͸�Ӻ�������Ч�Դ����롣
-- IMA/GitHub ����δͬ��������Ѳ��ָ��̱��Ϊ������Ʒ��
+## 2026-12-01 ѧϰ��ִ
+- �����μ��������̳� 7656445545343722609������ E59 ����֤�黡��չǽ��ϰ����
+- ����ɿɱ༭��̬��ϰ����Ԥ������ά͸�Ӻ�������Ч�Դ����롣
+- IMA/GitHub ����δͬ��������Ѳ��ָ��̱��Ϊ������Ʒ��
+
+
+## day10 完成记录（2026-12-06）
+
+- 判定：plan.json 创建日 2026-11-26，今天为第 10 天 → 处理 day10 批次 8 个视频（编号 E60–E67，共 10 页）；本轮不提前处理后续内容。
+- 8 条旁白全部由 AudioTranscribe 成功转录，原文存于 `D:/temp/pptlearn/transcripts_day10/day10_transcripts.md`；ffmpeg fps=0.5 抽帧 15–24 张/条，12 格联系表逐张目视确认成品帧。
+- 新增 E60 镂空渐变文字 / E61 斜纹形状高级运用 / E62 波形层次感 / E63 波形镂空结尾 / E64 弧形黑带轮播 / E65 撕纸创意排版 / E66 万能目录页公式 / E67 毛玻璃滑动效果，共 8 卡 10 页。全部为原生 PPT 对象：`a:custGeom` 自由多边形、`a:gradFill` 渐变、`a:blipFill` 图片填充、`text_picture_fill` 文字镂空、`p159:morph` 平滑切换；无 AI 生图、无 SVG 编译、无整页贴图。
+- 素材从教程帧的纯图片区域裁切并避开字幕/侧栏/黄色光标/选择手柄（睡莲、匠人、狮子、鹿、汉服、故宫与红墙），统一落 `library/assets/`；构建器 `effects/_day10_builders.py` + `_day10_builds.py`，每卡 build.py 可独立重放。
+- 每页由 PowerPoint COM 导出 1600×900 PNG 到 `compare/pNN.png`，与 `ref/ref_final.jpg` 并排比对并返工一轮：E60 标题对比度与白幕、E62 白幕不透明度、E63 波形白幕与 THANKS 拆分、E65 标题字号、E66 面板弧度与编号、E67 毛玻璃宽度与竖排文字。
+- E64/E67 已写入 `p159:morph`（1400ms），XML 回读两页均含 morph；其余动画参数写入 `params.json/native_animation`（本机 COM AddEffect 仍返回 Invalid request）。本轮 `font_anim_audit.py` 脚本在已知路径未找到，改以 XML 回读 + 逐页 PNG 目检替代，未发现字体/切换静默失败。
+- INDEX.md / INDEX.json 追加至 66 卡（E59 仍是 12-01 的未完成练习卡，未纳入索引）；day10 手册 `PPTKING-效果库-day10-E60-E67-完整复刻手册.md`（25224 字节）已生成。
+
+### day10 同步回执（2026-12-06）
+
+- **GitHub**：`gh_push_delta.py` 增量推送 main，commit `56409d2`（八卡七件套 + 10 张比对图 + 两个 day10 构建器 + 7 张新裁切素材 + INDEX + progress）；本回执追加后需再推一次增量。
+- **IMA**：知识库「PPT接单」→ PPTKING 文件夹写入 `PPTKING-效果库-day10-E60-E67-完整复刻手册.md`（media_type=7）；`get_knowledge_list` limit=50 已验证可见（列表首位）。
