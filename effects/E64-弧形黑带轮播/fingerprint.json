@@ -1,0 +1,42 @@
+{
+  "id": "E64",
+  "signature": {
+    "primary_component": "freeform",
+    "component_family": [
+      "freeform",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "symmetric",
+    "dominant_effect": "reveal",
+    "transition": "morph",
+    "motion_driver": "coordinate_shift",
+    "background": "photo_darkened",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "上下对称弧形黑带+金色描边",
+    "中央大图与两侧小图",
+    "金色居中标题",
+    "黑底两页平滑轮播"
+  ],
+  "discriminators_text": "上下对称弧形黑带+金色描边；中央大图与两侧小图；金色居中标题；黑底两页平滑轮播。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E42",
+      "why": "都用弧形带+图片",
+      "how_to_tell": "E64 是黑底金边动物轮播；E42 是白色弧形带"
+    }
+  ]
+}

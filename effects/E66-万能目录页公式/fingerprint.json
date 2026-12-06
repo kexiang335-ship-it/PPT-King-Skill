@@ -1,0 +1,36 @@
+{
+  "id": "E66",
+  "signature": {
+    "primary_component": "freeform",
+    "component_family": [
+      "freeform",
+      "textbox",
+      "gradient"
+    ],
+    "symmetry": "horizontal",
+    "dominant_effect": "partition",
+    "transition": "none",
+    "motion_driver": "none",
+    "background": "gradient",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "青绿渐变背景+半透明 CONTENTS",
+    "五块弧形彩色面板",
+    "01–05 编号",
+    "白/深色栏目名"
+  ],
+  "discriminators_text": "青绿渐变背景+半透明 CONTENTS；五块弧形彩色面板；01–05 编号；白/深色栏目名。命中3条即判定。",
+  "confusable_with": []
+}

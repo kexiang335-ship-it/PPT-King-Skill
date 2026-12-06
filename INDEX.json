@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-06",
   "root": "D:/PPT-Order-Studio/library/effects",
   "techniques": [
     {
@@ -1733,6 +1733,238 @@
         "compare_dir": "compare/"
       },
       "source": "@猫创PPT / 7633226911746388089"
+    },
+    {
+      "id": "E60",
+      "folder": "E60-镂空渐变文字",
+      "name": "镂空渐变文字",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "cutout",
+      "transition": "none",
+      "primary_component": "textbox",
+      "symmetry": "asymmetric",
+      "scene": [
+        "镂空渐变文字",
+        "封面/结尾"
+      ],
+      "keywords": [
+        "睡莲",
+        "渐变遮罩",
+        "镂空标题",
+        "春日"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7629534450100466033"
+    },
+    {
+      "id": "E61",
+      "folder": "E61-斜纹形状高级运用",
+      "name": "斜纹形状高级运用",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "diagonal",
+      "scene": [
+        "斜纹形状",
+        "人物展示"
+      ],
+      "keywords": [
+        "斜纹",
+        "灰度残影",
+        "匠人",
+        "相交"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7584991506307009841"
+    },
+    {
+      "id": "E62",
+      "folder": "E62-波形层次感",
+      "name": "波形层次感",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "cutout",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "vertical_wave",
+      "scene": [
+        "波形层次感",
+        "图文封面"
+      ],
+      "keywords": [
+        "波形",
+        "白幕",
+        "青山",
+        "层次"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7579487435438024378"
+    },
+    {
+      "id": "E63",
+      "folder": "E63-波形镂空结尾",
+      "name": "波形镂空结尾",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "cutout",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "wave",
+      "scene": [
+        "波形镂空结尾",
+        "结尾页"
+      ],
+      "keywords": [
+        "波形",
+        "THANKS",
+        "绿色山野",
+        "镂空"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7585920263545752881"
+    },
+    {
+      "id": "E64",
+      "folder": "E64-弧形黑带轮播",
+      "name": "弧形黑带轮播",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 2,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "morph",
+      "primary_component": "freeform",
+      "symmetry": "symmetric",
+      "scene": [
+        "弧形黑带轮播",
+        "图片轮播"
+      ],
+      "keywords": [
+        "黑带",
+        "金边",
+        "动物",
+        "平滑切换"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7592786500661202405"
+    },
+    {
+      "id": "E65",
+      "folder": "E65-撕纸创意排版",
+      "name": "撕纸创意排版",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "cutout",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "asymmetric",
+      "scene": [
+        "撕纸创意排版",
+        "人物介绍"
+      ],
+      "keywords": [
+        "撕纸",
+        "汉服",
+        "锯齿边缘",
+        "红色书法"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7691880934442015737"
+    },
+    {
+      "id": "E66",
+      "folder": "E66-万能目录页公式",
+      "name": "万能目录页公式",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 1,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "partition",
+      "transition": "none",
+      "primary_component": "freeform",
+      "symmetry": "horizontal",
+      "scene": [
+        "万能目录页",
+        "目录"
+      ],
+      "keywords": [
+        "目录",
+        "五连屏",
+        "青绿渐变",
+        "弧形面板"
+      ],
+      "verified": {
+        "entry_effect": null,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7611338186643764401"
+    },
+    {
+      "id": "E67",
+      "folder": "E67-毛玻璃滑动效果",
+      "name": "毛玻璃滑动效果",
+      "status": "done",
+      "difficulty": 3,
+      "pages": 2,
+      "engine": "python-pptx/a:custGeom",
+      "effect": "reveal",
+      "transition": "morph",
+      "primary_component": "freeform",
+      "symmetry": "diagonal",
+      "scene": [
+        "毛玻璃滑动",
+        "封面/转场"
+      ],
+      "keywords": [
+        "毛玻璃",
+        "平行四边形",
+        "故宫",
+        "平滑切换"
+      ],
+      "verified": {
+        "entry_effect": 3954,
+        "render_checked": true,
+        "compare_dir": "compare/"
+      },
+      "source": "@猫创PPT / 7658103165279277041"
     }
   ]
 }

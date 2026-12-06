@@ -1,0 +1,36 @@
+{
+  "id": "E64",
+  "name": "弧形黑带轮播",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7592786500661202405",
+    "replicated_at": "2026-12-06",
+    "narration": true,
+    "video_id": "7592786500661202405",
+    "note": "旁白完整；两张动物图从教程成品帧纯图片区裁切，避开金色标题文字。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 画个矩形，再插入一个椭圆，按住CTRL同时选中它们合并形状相交 | `custGeom` 画上下两条弧形黑带（矩形∩椭圆等价） |\n| 2 | 填充黑色无线条，再加阴影颜色白色透明度40，模糊20 | 黑带 + `shadow()` 白色外发光近似 |\n| 3 | 复制一个旋转垂直翻转，底部对齐；背景也填充黑色 | 上下对称黑带 + 黑底 |\n| 4 | 插入图片右键置于底层，粘贴文案 | 中央狮子/鹿图片 + 两侧小图置底，金色标题 |\n| 5 | 复制这一页，图片向前挪动更改文案，最后加入镶金边的平滑展示 | 第二页换鹿图，`morph(prs,1400)` 写 p159:morph |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 1400,
+    "verified_entry_effect": 3954
+  },
+  "native_animation": "图片向前挪动换页 + 镶金边平滑切换",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 2,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

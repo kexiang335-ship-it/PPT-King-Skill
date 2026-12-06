@@ -1,0 +1,36 @@
+{
+  "id": "E61",
+  "name": "斜纹形状高级运用",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7584991506307009841",
+    "replicated_at": "2026-12-06",
+    "narration": true,
+    "video_id": "7584991506307009841",
+    "note": "旁白完整；斜纹相交以 custGeom 终态表达，灰度层 alpha=20%。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 复制一张旁边备用 | 匠人照复制一份备用 |\n| 2 | 插入斜纹形状旋转垂直翻转，再来个水平翻转，拉到右侧 | `a:custGeom` 平行四边形模拟斜纹形状 |\n| 3 | 按住CTRL同时选中图片和形状合并，形状相交 | `polygon()` 直接画相交后的斜切区域并 `shape_blip_fill()` 填图 |\n| 4 | 选中备用，饱和度调整为0，透明度80 | 备用图去饱和 + `pic_alpha(20)` 做灰度残影 |\n| 5 | 右键剪切图片或纹理，填充剪贴板，抠出人物重叠 | `shape_blip_fill()` 把清晰人像填入斜切形状，形成重叠 |\n| 6 | 最后加入文案展示 | 左上红色书法「匠心筑梦」+ 红色标签 + 说明 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

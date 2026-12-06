@@ -1,0 +1,42 @@
+{
+  "id": "E67",
+  "signature": {
+    "primary_component": "freeform",
+    "component_family": [
+      "freeform",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "diagonal",
+    "dominant_effect": "reveal",
+    "transition": "morph",
+    "motion_driver": "coordinate_shift",
+    "background": "photo",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "斜置平行四边形毛玻璃条",
+    "故宫/红墙照片底",
+    "竖排白色中文标题+红印章",
+    "两页平滑滑动切换"
+  ],
+  "discriminators_text": "斜置平行四边形毛玻璃条；故宫/红墙照片底；竖排白色中文标题+红印章；两页平滑滑动切换。命中3条即判定。",
+  "confusable_with": [
+    {
+      "id": "E60",
+      "why": "都用大图+文字",
+      "how_to_tell": "E67 是斜置玻璃条+竖排标题；E60 是渐变镂空横排标题"
+    }
+  ]
+}

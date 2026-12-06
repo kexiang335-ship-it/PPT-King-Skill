@@ -1,0 +1,36 @@
+{
+  "id": "E67",
+  "name": "毛玻璃滑动效果",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7658103165279277041",
+    "replicated_at": "2026-12-06",
+    "narration": true,
+    "video_id": "7658103165279277041",
+    "note": "旁白完整；两张背景从教程帧无文字区域裁切，避开成品页文字。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 图片复制，在艺术效果里选择模糊半径50 | 故宫照复制一份作为毛玻璃底层素材 |\n| 2 | 插入平行四边形，按CTRL先选图片再选形状，合并形状相交 | `polygon()` 画平行四边形裁片 + `shape_blip_fill()` 填图 |\n| 3 | 再添加一个阴影增加层次 | `shadow(blur=16, dist=5)` |\n| 4 | 加入文案 | 竖排白字「雅韵东方 / 紫禁风华」+ 红印章 + 仙鹤 |\n| 5 | 复制这页回第一页，把文字移出画板；裁剪滑杆移出画板，拉大图片 | 第二页换红色建筑特写，玻璃条移出画板 |\n| 6 | 给第二页添加平滑切换 | `morph(prs,1400)` 写 p159:morph |",
+  "transition": {
+    "type": "morph",
+    "duration_ms": 1400,
+    "verified_entry_effect": 3954
+  },
+  "native_animation": "玻璃条滑出画板 + 图片拉大 + 第二页平滑切换",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 2,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}

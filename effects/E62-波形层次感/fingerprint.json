@@ -1,0 +1,36 @@
+{
+  "id": "E62",
+  "signature": {
+    "primary_component": "freeform",
+    "component_family": [
+      "freeform",
+      "image",
+      "textbox"
+    ],
+    "symmetry": "vertical_wave",
+    "dominant_effect": "cutout",
+    "transition": "none",
+    "motion_driver": "scale",
+    "background": "photo_split",
+    "text_orientation": "horizontal"
+  },
+  "weight": {
+    "primary_component": 0.2,
+    "symmetry": 0.1,
+    "dominant_effect": 0.22,
+    "motion_driver": 0.18,
+    "transition": 0.14,
+    "grouped": 0.06,
+    "component_count": 0.04,
+    "text_orientation": 0.04,
+    "background": 0.02
+  },
+  "discriminators": [
+    "左侧山景被波形边界裁切",
+    "右侧半透明白幕与双层描边",
+    "绿色 My Holiday 标题",
+    "白色背景层次感"
+  ],
+  "discriminators_text": "左侧山景被波形边界裁切；右侧半透明白幕与双层描边；绿色 My Holiday 标题；白色背景层次感。命中3条即判定。",
+  "confusable_with": []
+}

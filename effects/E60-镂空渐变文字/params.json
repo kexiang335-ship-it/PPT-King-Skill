@@ -1,0 +1,36 @@
+{
+  "id": "E60",
+  "name": "镂空渐变文字",
+  "version": "1.0",
+  "source": {
+    "type": "tutorial_replicate",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7629534450100466033",
+    "replicated_at": "2026-12-06",
+    "narration": true,
+    "video_id": "7629534450100466033",
+    "note": "旁白完整；形状剪除用文字图片填充等价表达，渐变参数见 card.md。"
+  },
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "ratio": "16:9",
+    "unit": "px@96dpi"
+  },
+  "tutorial_steps": "| 步 | 教程原话（AudioTranscribe） | PPT 操作 / 复刻 |\n|---|---|---|\n| 1 | 图片拉大铺满页面 | `pic_cover()` 睡莲图满版 |\n| 2 | 插入一个矩形渐变填充左边光圈，透明度100，无线条 | `gradient()` 左白不透明→右白全透明，`line.fill.background()` |\n| 3 | 加入文字 | 右上深绿「春日」+ 英文 Spring + 右下说明 |\n| 4 | 按CTRL先选形状再选文字，标题合并，形状剪除 | `text_picture_fill()` 把睡莲图填进「春日」字形，等价剪除透出底层 |\n| 5 | 完成展示 | 导出终态 PNG 并与教程帧比对 |",
+  "transition": {
+    "type": "none",
+    "duration_ms": 0,
+    "verified_entry_effect": null
+  },
+  "native_animation": "",
+  "assets": {
+    "generated": false,
+    "source": "tutorial_frames_cropped_no_text"
+  },
+  "verified": {
+    "pages": 1,
+    "render_checked": true,
+    "compare_dir": "compare/"
+  }
+}
